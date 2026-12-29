@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KXF Sessiya — 6 ta fan imtihon platformasi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <button class="brand" id="btnHome" title="Bosh sahifa">
+        <span class="brand-badge">KXF</span>
+        <span class="brand-text">
+          <strong>Sessiya Baza</strong>
+          <small>TATU 1-kurs · 6 ta fan</small>
+        </span>
+      </button>
+
+      <div class="topbar-actions">
+        <div class="global-search-wrap">
+          <span class="icon">⌕</span>
+          <input id="globalSearch" type="search" placeholder="Savol yoki mavzu qidirish..." />
+        </div>
+        <button class="icon-btn" id="btnTheme" title="Mavzuni almashtirish">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content" id="app"></main>
+
+  <!-- Lightbox Modal -->
+  <div class="modal" id="lightboxModal" aria-hidden="true">
+    <div class="modal-backdrop" id="lightboxClose"></div>
+    <div class="modal-dialog modal-image">
+      <div class="modal-head">
+        <span id="lightboxTitle">Rasm</span>
+        <div class="modal-head-btns">
+          <button class="btn btn-sm btn-ghost" id="lightboxPrev">← Oldingi</button>
+          <button class="btn btn-sm btn-ghost" id="lightboxNext">Keyingi →</button>
+          <button class="icon-btn" id="lightboxX">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="" />
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Results Modal -->
+  <div class="modal" id="searchModal" aria-hidden="true">
+    <div class="modal-backdrop" id="searchClose"></div>
+    <div class="modal-dialog modal-search">
+      <div class="modal-head">
+        <span>Qidiruv natijalari</span>
+        <button class="icon-btn" id="searchX">✕</button>
+      </div>
+      <div id="searchResults" class="search-results"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <span>KXF Sessiya Platformasi · Offline ishlaydi · Xatolar va natijalar brauzerda saqlanadi</span>
+    </div>
+  </footer>
+
+  <script src="data/bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

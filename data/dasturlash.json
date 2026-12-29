@@ -1,0 +1,4349 @@
+[
+  {
+    "id": "cpp_1",
+    "topic": "Operatorlar",
+    "q": "Quyidagi ifodaning qiymati int x ning qaysi qiymatlarida to‘g‘ri?\n x < 3 && x <= 5 || x > 4",
+    "options": [
+      "x ∈ [INT_MIN; 2] ∪ {5}",
+      "x ∈ [INT_MIN; 2] ∪ [5; INT_MAX]",
+      "x = 5"
+    ],
+    "answer": 1,
+    "explain": "&& amali || dan ustun. (x<3 && x<=5) → x<=2. Yoki x>4 → x>=5. (Diqqat: asl PDFda 1-variant noto‘g‘ri belgilangan.)"
+  },
+  {
+    "id": "cpp_2",
+    "topic": "Operatorlar",
+    "q": "Quyidagi ifodaning qiymatini aniqlang:\n 3 + 15 / 3 * 5",
+    "options": [
+      "28",
+      "1.2",
+      "30"
+    ],
+    "answer": 0,
+    "explain": "Bo‘lish va ko‘paytirish chapdan o‘ngga: 15/3 = 5, 5*5 = 25, 3 + 25 = 28."
+  },
+  {
+    "id": "cpp_3",
+    "topic": "Shart operatori",
+    "q": "Natija nima?\nint x = 3;\nif (x > 7 || x < 5)\n  if (x < 6 && x > 1)\n    if (x > 2) printf(\"1\");\n    else printf(\"2\");\n  else printf(\"3\");\nelse printf(\"4\");",
+    "options": [
+      "1",
+      "14",
+      "hech narsa chiqmaydi"
+    ],
+    "answer": 0,
+    "explain": "x=3: (x<5) rost → (x<6 && x>1) rost → (x>2) rost → ekranga 1 chiqadi."
+  },
+  {
+    "id": "cpp_4",
+    "topic": "Shart operatori",
+    "q": "Natija nima?\nint x = 5;\nif (x < 2 || x > 4)\n  if (x > 4 && x < 6)\n    if (!(x < 5)) printf(\"1\");\n    else printf(\"2\");\n  else printf(\"3\");\nelse printf(\"4\");",
+    "options": [
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": 0,
+    "explain": "x=5: x>4 rost → 4<x<6 rost → !(5<5) = !(false) = true → 1 chiqadi."
+  },
+  {
+    "id": "cpp_5",
+    "topic": "Operatorlar",
+    "q": "Natija nima?\n#include <stdio.h>\nint k;\nint main() {\n  k = 123;\n  printf(\"%d\", k++);\n  return 0;\n}",
+    "options": [
+      "122",
+      "124",
+      "123"
+    ],
+    "answer": 2,
+    "explain": "Postfiks k++ avval eski qiymatni (123) chiqaradi, keyin k ni 124 ga oshiradi."
+  },
+  {
+    "id": "cpp_6",
+    "topic": "Operatorlar",
+    "q": "Natija nima?\nint x = 1, y = 3;\nif (--x && ++y) y += 3;\ncout << \"\\n x+y=\" << x + y << endl;",
+    "options": [
+      "x+y=3",
+      "x+y=7",
+      "x+y=4"
+    ],
+    "answer": 0,
+    "explain": "--x natijasi 0 (false). Short-circuit sabab ++y bajarilmaydi! x=0, y=3 → x+y=3."
+  },
+  {
+    "id": "cpp_7",
+    "topic": "Operatorlar",
+    "q": "Natija nima?\nint x = 1, y = 3;\nif (--x || ++y) y += 3;\ncout << \"\\n x+y=\" << x + y << endl;",
+    "options": [
+      "x+y=6",
+      "x+y=7",
+      "x+y=4",
+      "x+y=9"
+    ],
+    "answer": 1,
+    "explain": "--x → 0 (false), shuning uchun || ning o‘ng tomoni ++y bajariladi → y=4 (true). Keyin y+=3 → y=7. x=0, y=7 → x+y=7! (PDFda x+y=6 xato belgilangan.)"
+  },
+  {
+    "id": "cpp_8",
+    "topic": "Operatorlar",
+    "q": "Natija nima?\nint x = 1, y = 3;\nif (x++ && y++) y += 2;\ncout << \"\\n x+y=\" << x + y << endl;",
+    "options": [
+      "x+y=8",
+      "x+y=4",
+      "x+y=7",
+      "x+y=6"
+    ],
+    "answer": 0,
+    "explain": "x++ (1, keyin x=2) true, y++ (3, keyin y=4) true. Shart rost → y+=2 (y=6). x+y = 2+6 = 8."
+  },
+  {
+    "id": "cpp_9",
+    "topic": "Asoslar",
+    "q": "C++ tilida ko‘p satrlar (operatorlar) qaysi belgi bilan tugatiladi?",
+    "options": [
+      ", (vergul)",
+      ": (nuqta-vergulsiz ikki nuqta)",
+      ". (nuqta)",
+      "; (nuqta-vergul)"
+    ],
+    "answer": 3,
+    "explain": "C/C++ da har bir operator nuqta-vergul (;) bilan tugatiladi."
+  },
+  {
+    "id": "cpp_10",
+    "topic": "Ma’lumot turlari",
+    "q": "Quyidagi ma’lumotlar turlaridan qaysi biri C++ da ma’lumot turi emas?",
+    "options": [
+      "float",
+      "int",
+      "real",
+      "double"
+    ],
+    "answer": 2,
+    "explain": "“real” Pascal tiliga xos; C++ da float, double, long double ishlatiladi."
+  },
+  {
+    "id": "cpp_11",
+    "topic": "Ma’lumot turlari",
+    "q": "2.18e-6 ushbu son quyidagilardan qaysi biriga teng?",
+    "options": [
+      "2.18 * 10^-6",
+      "0.0000218",
+      "2.18 - 6",
+      "2.18 * 10-6"
+    ],
+    "answer": 0,
+    "explain": "Ilmiy yozuvda e-6 bu 10^(-6) degani: 2.18 × 10⁻⁶ = 0.00000218."
+  },
+  {
+    "id": "cpp_12",
+    "topic": "Asoslar",
+    "q": "getch() funksiyasi qaysi sarlavha fayliga (kutubxonasiga) tegishli?",
+    "options": [
+      "<iostream.h>",
+      "<stdlib.h>",
+      "<math.h>",
+      "<conio.h>"
+    ],
+    "answer": 3,
+    "explain": "getch() funksiyasi <conio.h> kutubxonasida joylashgan."
+  },
+  {
+    "id": "cpp_13",
+    "topic": "Asoslar",
+    "q": "cout << setprecision(4) funksiyasi qanday vazifani bajaradi?",
+    "options": [
+      "Ifodani 4 ta ahamiyatli raqam / 4 xonagacha yaxlitlab chiqarish",
+      "4-satrga o‘tish",
+      "4-satrni hisoblash",
+      "4-satrni hisoblamaslik"
+    ],
+    "answer": 0,
+    "explain": "<iomanip> dagi setprecision(n) chiqariladigan sonning aniqligini (fixed bilan kasr qism xonalarini) belgilaydi."
+  },
+  {
+    "id": "cpp_14",
+    "topic": "Ma’lumot turlari",
+    "q": "Qaysi ma’lumotlar tipi suzuvchi vergulli sonlar tipiga kiradi?",
+    "options": [
+      "float",
+      "char",
+      "int",
+      "unsigned int"
+    ],
+    "answer": 0,
+    "explain": "float va double — suzuvchi vergulli (haqiqiy) sonlar turlari."
+  },
+  {
+    "id": "cpp_15",
+    "topic": "Ma’lumot turlari",
+    "q": "Qaysi ma’lumotlar tipi belgili (simvolli) tipga kiradi?",
+    "options": [
+      "char",
+      "float",
+      "int",
+      "bool"
+    ],
+    "answer": 0,
+    "explain": "char — belgilar (ASCII/UTF-8 bayt) saqlash turi."
+  },
+  {
+    "id": "cpp_16",
+    "topic": "Ma’lumot turlari",
+    "q": "Mantiqiy toifani ko‘rsating.",
+    "options": [
+      "bool",
+      "int",
+      "char",
+      "float"
+    ],
+    "answer": 0,
+    "explain": "bool turi faqat true (1) yoki false (0) qiymat oladi."
+  },
+  {
+    "id": "cpp_17",
+    "topic": "Ma’lumot turlari",
+    "q": "Qaysi tipli o‘zgaruvchi bilan razryad (bitwise) bo‘yicha amallarni qo‘llash mumkin emas?",
+    "options": [
+      "float",
+      "char",
+      "short int",
+      "int"
+    ],
+    "answer": 0,
+    "explain": "Bitwise amallar (&, |, ^, ~, <<, >>) faqat butun tiplarga qo‘llaniladi; float/double ga mumkin emas."
+  },
+  {
+    "id": "cpp_18",
+    "topic": "Ma’lumot turlari",
+    "q": "Xotiradagi hajmni (baytlarda) hisoblash amalini ko‘rsating.",
+    "options": [
+      "sizeof",
+      "typedef",
+      "define",
+      "struct"
+    ],
+    "answer": 0,
+    "explain": "sizeof(tur) yoki sizeof(ozgaruvchi) baytlardagi hajmni qaytaradi."
+  },
+  {
+    "id": "cpp_19",
+    "topic": "Ma’lumot turlari",
+    "q": "char a; o‘zgaruvchisi e’lon qilingan. Quyidagi iboralarning qaysi biri to‘g‘ri emas?",
+    "options": [
+      "a = \"3\";",
+      "a = '3';",
+      "a = 3;",
+      "a = 65;"
+    ],
+    "answer": 0,
+    "explain": "\"3\" — satr literali (const char*), uni bitta char ga berish xato! To‘g‘risi: '3' (yakka qo‘shtirnoq). (PDFda b noto‘g‘ri belgilangan edi.)"
+  },
+  {
+    "id": "cpp_20",
+    "topic": "Asoslar",
+    "q": "Dasturda qaysi funksiya bo‘lishi shart?",
+    "options": [
+      "main()",
+      "global()",
+      "inline()",
+      "local()"
+    ],
+    "answer": 0,
+    "explain": "Har bir C/C++ dasturi aynan main() funksiyasidan ishga tushadi."
+  },
+  {
+    "id": "cpp_21",
+    "topic": "Funksiyalar",
+    "q": "Qiymat qaytarmaydigan funksiya qanday nomlanadi / turi nima?",
+    "options": [
+      "void",
+      "int",
+      "bool",
+      "float"
+    ],
+    "answer": 0,
+    "explain": "void — qiymat qaytarmaydigan (protsedura) funksiya turi."
+  },
+  {
+    "id": "cpp_22",
+    "topic": "Ma’lumot turlari",
+    "q": "Haqiqiy toifadagi o‘zgaruvchi float odatda xotiradan qancha bayt egallaydi?",
+    "options": [
+      "4 bayt",
+      "2 bayt",
+      "8 bayt",
+      "10 bayt"
+    ],
+    "answer": 0,
+    "explain": "float = 4 bayt (32 bit), double = 8 bayt (64 bit). (PDFda 8 bayt xato belgilangan edi.)"
+  },
+  {
+    "id": "cpp_23",
+    "topic": "Asoslar",
+    "q": "C++ tilida katta va kichik harflarning...",
+    "options": [
+      "farqi bor (case-sensitive)",
+      "farqi yo‘q",
+      "faqat kichkina harflar ishlatiladi",
+      "faqat katta harflar ishlatiladi"
+    ],
+    "answer": 0,
+    "explain": "C++ katta-kichik harflarni farqlaydi: Sum va sum ikkita alohida nom."
+  },
+  {
+    "id": "cpp_24",
+    "topic": "Operatorlar",
+    "q": "Dastur fragmentining natijasini aniqlang:\ncout << 22 / 5 * 3;",
+    "options": [
+      "12",
+      "13.2",
+      "1.47",
+      "1"
+    ],
+    "answer": 0,
+    "explain": "Butun sonli bo‘lish: 22 / 5 = 4, keyin 4 * 3 = 12! (Diqqat: float bo‘lganda 22.0/5.0*3 = 13.2 bo‘lardi.)"
+  },
+  {
+    "id": "cpp_25",
+    "topic": "Operatorlar",
+    "q": "Dastur fragmentining natijasini aniqlang:\ncout << 22.0 / 5.0 * 3;",
+    "options": [
+      "13.2",
+      "12",
+      "1.47",
+      "1"
+    ],
+    "answer": 0,
+    "explain": "22.0 / 5.0 = 4.4, 4.4 * 3 = 13.2."
+  },
+  {
+    "id": "cpp_26",
+    "topic": "Ma’lumot turlari",
+    "q": "Quyidagi sonlardan qaysi biri sakkizlik (octal) sanoq sistemasiga xos?",
+    "options": [
+      "010, 0204, -076663",
+      "17, 132, -32179",
+      "0xA, 0x84, 0x7db3",
+      "1010, 132, 0x86"
+    ],
+    "answer": 0,
+    "explain": "C/C++ da 0 bilan boshlanuvchi va faqat 0..7 raqamlaridan iborat sonlar sakkizlik (octal), 0x bilan esa o‘n oltilik (hex)."
+  },
+  {
+    "id": "cpp_27",
+    "topic": "Operatorlar",
+    "q": "Quyidagi ifoda qiymatini aniqlang:\n5 + 15 / 5 * 2",
+    "options": [
+      "11",
+      "8",
+      "6.5",
+      "6"
+    ],
+    "answer": 0,
+    "explain": "15 / 5 = 3, 3 * 2 = 6, 5 + 6 = 11."
+  },
+  {
+    "id": "cpp_28",
+    "topic": "Operatorlar",
+    "q": "Quyidagi ifoda qiymatini aniqlang:\n1 - 2 * -3",
+    "options": [
+      "7",
+      "3",
+      "5",
+      "-5"
+    ],
+    "answer": 0,
+    "explain": "Unar minus -3: 2 * (-3) = -6; 1 - (-6) = 7."
+  },
+  {
+    "id": "cpp_29",
+    "topic": "Operatorlar",
+    "q": "Quyidagi ifoda qiymatini aniqlang:\n3 - 4 * -2",
+    "options": [
+      "11",
+      "2",
+      "-14",
+      "-11"
+    ],
+    "answer": 0,
+    "explain": "4 * (-2) = -8; 3 - (-8) = 11."
+  },
+  {
+    "id": "cpp_30",
+    "topic": "Funksiyalar",
+    "q": "Funksiyaga ko‘rsatkichning yozilish sintaksisi quyidagicha:",
+    "options": [
+      "<tur> (*<nom>)(<parametrlar ro‘yxati>);",
+      "<nom> (*<tur>)(<parametrlar ro‘yxati>);",
+      "<parametr> (*<nom>)(<parametrlar ro‘yxati>);",
+      "<adress> (*<nom>)(<parametrlar ro‘yxati>);"
+    ],
+    "answer": 0,
+    "explain": "Masalan: int (*fp)(int, int);"
+  },
+  {
+    "id": "cpp_31",
+    "topic": "Shart operatori",
+    "q": "Quyida keltirilgan dastur qismi natijasida:\nint i = 2;\nswitch (i) {\n  case 1: i += 2; break;\n  case 2: i *= 3; break;\n  case 6: i /= 2; break;\n  default: ;\n}",
+    "options": [
+      "i ning qiymati 6 ga teng bo‘ladi",
+      "i ning qiymati 3 ga teng bo‘ladi",
+      "i o‘zgarmasdan qoladi",
+      "i ning qiymati 1 ga teng bo‘ladi"
+    ],
+    "answer": 0,
+    "explain": "i=2 → case 2 bajariladi (2*3=6), break bilan switch dan chiqiladi."
+  },
+  {
+    "id": "cpp_32",
+    "topic": "Shart operatori",
+    "q": "break bo‘lmaganda natija nima?\nint i = 2;\nswitch (i) {\n  case 1: i += 2;\n  case 2: i *= 3;\n  case 6: i /= 2;\n  default: ;\n}",
+    "options": [
+      "i ning qiymati 3 ga teng bo‘ladi",
+      "i ning qiymati 6 ga teng bo‘ladi",
+      "i o‘zgarmasdan qoladi",
+      "i ning qiymati 1 ga teng bo‘ladi"
+    ],
+    "answer": 0,
+    "explain": "Fall-through! case 2: i=6, break yo‘qligi uchun case 6 ham bajariladi: i=6/2=3!"
+  },
+  {
+    "id": "cpp_33",
+    "topic": "Shart operatori",
+    "q": "break bo‘lmaganda monitorga nima chiqadi?\nchar sim = '2';\nswitch (sim) {\n  case '2': cout << \"qoniqarsiz\";\n  case '3': cout << \"qoniqarli \";\n  case '4': cout << \"yaxshi\";\n  case '5': cout << \"a'lo\";\n  default: cout << \" kiritishda xatolik\";\n}",
+    "options": [
+      "qoniqarsizqoniqarli yaxshia'lo kiritishda xatolik",
+      "qoniqarsiz",
+      "kiritishda xatolik",
+      "kompilyatsiyada xatolik"
+    ],
+    "answer": 0,
+    "explain": "Hech bir case da break bo‘lmagani uchun '2' dan boshlab barcha case va default ketma-ket bajariladi."
+  },
+  {
+    "id": "cpp_34",
+    "topic": "Shart operatori",
+    "q": "Natija nima?\nint x = 2, y = 3;\nif (x = 1) y = x + 1; else y = x - 2;\ncout << \"\\n y=\" << y << endl;",
+    "options": [
+      "y=2",
+      "y=3",
+      "y=0",
+      "kompilyatsiyada xatolik"
+    ],
+    "answer": 0,
+    "explain": "Diqqat: = o‘zlashtirish (== emas)! x=1 rost (1≠0) → y = 1 + 1 = 2."
+  },
+  {
+    "id": "cpp_35",
+    "topic": "Sikl operatorlari",
+    "q": "Sikl tanasi necha marta bajariladi?\nfor (int i = 0; i < 7; i += 2) { ... }",
+    "options": [
+      "4",
+      "1",
+      "7",
+      "8"
+    ],
+    "answer": 0,
+    "explain": "i qiymatlari: 0, 2, 4, 6 — jami 4 marta."
+  },
+  {
+    "id": "cpp_36",
+    "topic": "Sikl operatorlari",
+    "q": "Qaysi operator o‘zidan keyingi amallarni bajarmasdan boshqaruvni takrorlanish (sikl) operatorining boshiga (keyingi iteratsiyaga) uzatadi?",
+    "options": [
+      "break",
+      "return",
+      "while",
+      "To‘g‘ri javob yo‘q (continue)"
+    ],
+    "answer": 3,
+    "explain": "Siklning keyingi qadamiga o‘tkazuvchi operator bu — continue! (break esa sikldan butunlay chiqaradi. PDFda break xato belgilangan edi.)"
+  },
+  {
+    "id": "cpp_37",
+    "topic": "Sikl operatorlari",
+    "q": "break operatori nima uchun ishlatiladi?",
+    "options": [
+      "Strukturadan chiqish",
+      "Sikldan (yoki switch dan) chiqish uchun",
+      "Dasturdan chiqish",
+      "Windows dan chiqish"
+    ],
+    "answer": 1,
+    "explain": "break joriy sikl yoki switch operatorini darhol to‘xtatib chiqadi."
+  },
+  {
+    "id": "cpp_38",
+    "topic": "Sikl operatorlari",
+    "q": "Dastur bo‘lagi bajarilgach x qiymati nima?\nint x = 1, y = 0;\nwhile (y < 12)\n  y = 3 * (++x) + 1;",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "2"
+    ],
+    "answer": 0,
+    "explain": "1) x=2, y=7 (<12); 2) x=3, y=10 (<12); 3) x=4, y=13 (≥12, to‘xtaydi). Natija: x = 4."
+  },
+  {
+    "id": "cpp_39",
+    "topic": "Sikl operatorlari",
+    "q": "Sikl tanasi necha marta bajariladi?\nfor (int i = -8; i % 3 <= -1; ++i) { ... }",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "8"
+    ],
+    "answer": 0,
+    "explain": "i=-8: -8%3=-2 (≤-1) ✓; i=-7: -7%3=-1 (≤-1) ✓; i=-6: -6%3=0 (to‘xtaydi). Jami 2 marta."
+  },
+  {
+    "id": "cpp_40",
+    "topic": "Sikl operatorlari",
+    "q": "So‘ngra shart tekshiruvchi (post-condition) sikl operatorini ko‘rsating.",
+    "options": [
+      "do while",
+      "for",
+      "switch",
+      "while"
+    ],
+    "answer": 0,
+    "explain": "do { ... } while (shart); — tanasi kamida 1 marta bajariladi."
+  },
+  {
+    "id": "cpp_41",
+    "topic": "Sikl operatorlari",
+    "q": "Har qanday sikl tanasi uning sharti qanday bo‘lguncha takrorlanadi?",
+    "options": [
+      "Rost (true) bo‘lib turguncha",
+      "Faqat 10 marta",
+      "Yolg‘on bo‘lganda boshlanadi",
+      "Cheksiz"
+    ],
+    "answer": 0,
+    "explain": "Sikl sharti true (rost) ekan davom etadi, false bo‘lganda to‘xtaydi."
+  },
+  {
+    "id": "cpp_42",
+    "topic": "Sikl operatorlari",
+    "q": "C++ dasturlash tilida takrorlanuvchi operatorlar to‘g‘ri ko‘rsatilgan javobni tanlang.",
+    "options": [
+      "for, while, do while",
+      "while, if, continue",
+      "while, NULL, type",
+      "cin, gets, char"
+    ],
+    "answer": 0,
+    "explain": "C++ ning 3 ta sikl operatori: for, while, do while."
+  },
+  {
+    "id": "cpp_43",
+    "topic": "Sikl operatorlari",
+    "q": "goto operatori boshqaruvni nimaga beradi?",
+    "options": [
+      "nishonga (label)",
+      "satrga",
+      "funksiyaga",
+      "o‘zgaruvchiga"
+    ],
+    "answer": 0,
+    "explain": "goto label; dastur oqimini ko‘rsatilgan nishonga sakratadi."
+  },
+  {
+    "id": "cpp_44",
+    "topic": "Funksiyalar",
+    "q": "inline kalit so‘zi nimani anglatadi?",
+    "options": [
+      "Funksiyaga qilingan chaqiruvlar shu funksiyaning kodi bilan almashtirilishi (tezlik ortadi, hajm oshishi mumkin)",
+      "To‘g‘ri javob yo‘q",
+      "Faqat 1 marta chaqirish",
+      "Xotirani tozalash"
+    ],
+    "answer": 0,
+    "explain": "inline funksiya chaqiruv xarajatini kamaytirish uchun kodni chaqiruv joyiga joylashtirishni taklif qiladi."
+  },
+  {
+    "id": "cpp_45",
+    "topic": "Funksiyalar",
+    "q": "C/C++ tilida funksiya ichida e’lon qilingan o‘zgaruvchilar qanday o‘zgaruvchilar deyiladi?",
+    "options": [
+      "Lokal o‘zgaruvchilar",
+      "Global o‘zgaruvchilar",
+      "Butun o‘zgaruvchilar",
+      "Haqiqiy o‘zgaruvchilar"
+    ],
+    "answer": 0,
+    "explain": "Blok/funksiya ichida e’lon qilingan o‘zgaruvchilar faqat shu blok ichida ko‘rinadi (lokal)."
+  },
+  {
+    "id": "cpp_46",
+    "topic": "Funksiyalar",
+    "q": "Turli funksiyalarda bir-biriga bog‘liq bo‘lmagan bir xil nomdagi lokal o‘zgaruvchilarni ishlatish mumkinmi?",
+    "options": [
+      "Ha, mumkin",
+      "Yo‘q",
+      "Faqat return turiga bog‘liq",
+      "To‘g‘ri javob yo‘q"
+    ],
+    "answer": 0,
+    "explain": "Har bir funksiyaning o‘z ko‘rish sohasi (scope) bo‘ladi, shuning uchun lokal nomlar to‘qnashmaydi."
+  },
+  {
+    "id": "cpp_47",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "Ko‘rsatkich (pointer) — bu...",
+    "options": [
+      "kompyuter xotirasi yacheykasining adresi yozilgan o‘zgaruvchi",
+      "xotirada saqlanadigan oddiy qiymat",
+      "doimiy konstanta",
+      "dasturdagi o‘zgarmaslar ro‘yxati"
+    ],
+    "answer": 0,
+    "explain": "Pointer boshqa o‘zgaruvchining xotiradagi manzilini (adresini) saqlaydi."
+  },
+  {
+    "id": "cpp_48",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "Qaysi belgi yordamida o‘zgaruvchi adresini olish mumkin?",
+    "options": [
+      "&",
+      "*",
+      "::",
+      "$"
+    ],
+    "answer": 0,
+    "explain": "&x — x o‘zgaruvchisining xotira manzili; *p — manzil bo‘yicha qiymat."
+  },
+  {
+    "id": "cpp_49",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "C++ tilida cout << &b; qatorining vazifasi nima?",
+    "options": [
+      "b ning xotira adresini chiqaradi",
+      "b ning qiymatini chiqaradi",
+      "b ni 8-lik sanoq sistemasiga o‘tkazadi",
+      "b dan & belgisini o‘chiradi"
+    ],
+    "answer": 0,
+    "explain": "&b — address-of operatori bo‘lib, b ning manzilini (odatda hex ko‘rinishda) qaytaradi."
+  },
+  {
+    "id": "cpp_50",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "12 & 10 ifodaning bitlar ustidagi amal natijasini aniqlang.",
+    "options": [
+      "8",
+      "6",
+      "14",
+      "1"
+    ],
+    "answer": 0,
+    "explain": "12 = 1100₂, 10 = 1010₂. Bitwise AND: 1000₂ = 8."
+  },
+  {
+    "id": "cpp_51",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "char* a; a = new char[20]; berilgan. Egallab turgan xotirani qanday to‘g‘ri o‘chirish mumkin?",
+    "options": [
+      "delete[] a;",
+      "delete a;",
+      "a = NULL;",
+      "free(a);"
+    ],
+    "answer": 0,
+    "explain": "new[] bilan ajratilgan dinamik massiv albatta delete[] bilan bo‘shatilishi kerak."
+  },
+  {
+    "id": "cpp_52",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "void* (void ko‘rsatkich) qachon ishlatiladi?",
+    "options": [
+      "Obyekt turi oldindan noma’lum bo‘lganda",
+      "Obyekt turi aniq bo‘lganda",
+      "Faqat satrlar uchun",
+      "Hech qachon ishlatilmaydi"
+    ],
+    "answer": 0,
+    "explain": "void* universal ko‘rsatkich bo‘lib, ixtiyoriy turdagi manzilni saqlashi mumkin."
+  },
+  {
+    "id": "cpp_53",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "const int* const cpc = &ci; qanday ko‘rsatkich?",
+    "options": [
+      "Ham qiymati o‘zgarmas (const int), ham ko‘rsatkichning o‘zi o‘zgarmas (const pointer)",
+      "Faqat o‘zgarmas qiymatga ko‘rsatkich",
+      "Faqat o‘zgarmas ko‘rsatkich",
+      "Satrga ko‘rsatkich"
+    ],
+    "answer": 0,
+    "explain": "Ikkita const bor: *p orqali qiymatni ham, p ning manzilini ham o‘zgartirib bo‘lmaydi."
+  },
+  {
+    "id": "cpp_54",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "Dinamik xotiraga qanday murojaat qilish mumkin?",
+    "options": [
+      "Faqat ko‘rsatkichlar (pointer) yordamida",
+      "Faqat konstanta yordamida",
+      "Faqat void yordamida",
+      "Oddiy lokal o‘zgaruvchi nomi bilan"
+    ],
+    "answer": 0,
+    "explain": "new / malloc heap dan joy ajratib manzil qaytaradi — unga pointer orqali murojaat qilinadi."
+  },
+  {
+    "id": "cpp_55",
+    "topic": "Funksiyalar",
+    "q": "Rekursiv funksiya bu...",
+    "options": [
+      "o‘z tanasida o‘zini o‘zi chaqiradigan funksiya",
+      "main() ni chaqiruvchi funksiya",
+      "inline funksiya",
+      "qiymat qaytarmaydigan funksiya"
+    ],
+    "answer": 0,
+    "explain": "Rekursiv funksiya to‘xtash sharti (base case) bilan o‘zini o‘zi chaqiradi."
+  },
+  {
+    "id": "cpp_56",
+    "topic": "Funksiyalar",
+    "q": "int main(int argc, char* argv[]) parametrlariga to‘g‘ri ta’rif qaysi?",
+    "options": [
+      "argc — buyruq satri argumentlari soni, argv — argument satrlari massivi",
+      "argc — xotira hajmi",
+      "argv — faqat bitta belgi",
+      "Barcha javoblar noto‘g‘ri"
+    ],
+    "answer": 0,
+    "explain": "argc (argument count) va argv (argument vector) dasturga terminaldan uzatilgan parametrlarni oladi."
+  },
+  {
+    "id": "cpp_57",
+    "topic": "Funksiyalar",
+    "q": "Global o‘zgaruvchilar qayerda e’lon qilinadi va qachongacha amal qiladi?",
+    "options": [
+      "Barcha funksiyalardan tashqarida; e’lon qilingan joydan dastur oxirigacha",
+      "Funksiya ichida",
+      "Faqat main() ichida",
+      "Faqat bitta sikl ichida"
+    ],
+    "answer": 0,
+    "explain": "Global o‘zgaruvchilar funksiyalardan tashqarida e’lon qilinadi va dastur davomida mavjud bo‘ladi."
+  },
+  {
+    "id": "cpp_58",
+    "topic": "OOP",
+    "q": "Class nomi bilan bir xil e’lon qilinadigan funksiya nima deyiladi?",
+    "options": [
+      "Konstruktor",
+      "Destruktor",
+      "Friend funksiya",
+      "inline funksiya"
+    ],
+    "answer": 0,
+    "explain": "Konstruktor sinf bilan bir xil nomlanadi, qiymat qaytarmaydi va obyekt yaratilganda ishga tushadi."
+  },
+  {
+    "id": "cpp_59",
+    "topic": "OOP",
+    "q": "Destruktor nima?",
+    "options": [
+      "Obyekt yo‘q qilinayotganda avtomatik chaqiriladigan (~ClassName) a’zo funksiya",
+      "Obyekt yaratuvchi funksiya",
+      "Sinfdan tashqari oddiy funksiya",
+      "Dinamik massiv turi"
+    ],
+    "answer": 0,
+    "explain": "Destruktor (~Nomi) parametrsiz va qaytarish turisiz bo‘ladi, resurslarni tozalaydi."
+  },
+  {
+    "id": "cpp_60",
+    "topic": "OOP",
+    "q": "Bir sinfda nechtagacha konstruktor e’lon qilish mumkin?",
+    "options": [
+      "Ixtiyoriy (overload orqali)",
+      "Faqat bitta",
+      "Ikki",
+      "Uchta"
+    ],
+    "answer": 0,
+    "explain": "Parametrlari turlicha bo‘lsa, bir sinfda istalgancha konstruktor yozish mumkin."
+  },
+  {
+    "id": "cpp_61",
+    "topic": "OOP",
+    "q": "Do‘stona (friend) funksiya nima?",
+    "options": [
+      "friend bilan e’lon qilingan, sinf a’zosi bo‘lmagan, ammo private/protected a’zolarga kira oladigan funksiya",
+      "Faqat public a’zolarni o‘qiydigan funksiya",
+      "Har doim static bo‘lgan funksiya",
+      "Destruktorning boshqa nomi"
+    ],
+    "answer": 0,
+    "explain": "friend funksiya sinf a’zosi emas, lekin uning yopiq (private) maydonlariga kirish huquqiga ega."
+  },
+  {
+    "id": "cpp_62",
+    "topic": "OOP",
+    "q": "Obyekt a’zolariga ko‘rsatkich (pointer) orqali murojaat qilish uchun qaysi operator ishlatiladi?",
+    "options": [
+      "->",
+      "::",
+      ".",
+      "&"
+    ],
+    "answer": 0,
+    "explain": "Oddiy obyekt uchun nuqta (.), ko‘rsatkich orqali esa strelka (->) ishlatiladi."
+  },
+  {
+    "id": "cpp_63",
+    "topic": "OOP",
+    "q": "this kalit so‘zi nimani anglatadi?",
+    "options": [
+      "Joriy obyektga ko‘rsatkich",
+      "Ixtiyoriy obyektga ko‘rsatkich",
+      "Global o‘zgaruvchi",
+      "Sinf nomi"
+    ],
+    "answer": 0,
+    "explain": "this — a’zo funksiya ichida shu funksiyani chaqirgan joriy obyektning manzili."
+  },
+  {
+    "id": "cpp_64",
+    "topic": "OOP",
+    "q": "Destruktor parametri yoki qaytaruvchi qiymatga egami?",
+    "options": [
+      "Yo‘q",
+      "Ha, void tipida",
+      "Ha, auto tipida",
+      "Ha, int qaytaradi"
+    ],
+    "answer": 0,
+    "explain": "Destruktor hech qachon parametr olmaydi va qiymat qaytarmaydi."
+  },
+  {
+    "id": "cpp_65",
+    "topic": "OOP",
+    "q": "Konstruktor qanday tip qaytaradi?",
+    "options": [
+      "Hech qanday (hatto void ham emas)",
+      "void",
+      "auto",
+      "int"
+    ],
+    "answer": 0,
+    "explain": "Konstruktorning qaytarish turi umuman yozilmaydi."
+  },
+  {
+    "id": "cpp_66",
+    "topic": "OOP",
+    "q": "Class o‘zgaruvchisini ___ e’lon qilinganda kompilyator uni barcha obyektlar uchun bitta nusxa ko‘rinishida yaratadi.",
+    "options": [
+      "static",
+      "lokal",
+      "array",
+      "pointer"
+    ],
+    "answer": 0,
+    "explain": "static maydon sinfning barcha obyektlari uchun umumiy (bitta xotira joyi) bo‘ladi."
+  },
+  {
+    "id": "cpp_67",
+    "topic": "Satrlar",
+    "q": "Quyidagi dasturda nechta \"Salom\" so‘zi chiqadi?\nfor (int i = 0; i < 2; i++)\n  for (int j = 0; j < -2; j++)\n    puts(\"Salom\");",
+    "options": [
+      "0",
+      "9",
+      "12",
+      "10"
+    ],
+    "answer": 0,
+    "explain": "Ichki siklda j=0 va 0 < -2 sharti darhol false! Shuning uchun puts bir marta ham ishlamaydi → 0."
+  },
+  {
+    "id": "cpp_68",
+    "topic": "Satrlar",
+    "q": "char xotiradan necha bayt joy ajratadi?",
+    "options": [
+      "1 bayt",
+      "2 bayt",
+      "4 bayt",
+      "8 bayt"
+    ],
+    "answer": 0,
+    "explain": "sizeof(char) C/C++ standartida doimo 1 bayt."
+  },
+  {
+    "id": "cpp_69",
+    "topic": "Satrlar",
+    "q": "C-satrning real uzunligini (null terminatorgacha) qaytaruvchi funksiya nomi?",
+    "options": [
+      "getline",
+      "sizeof",
+      "strlen",
+      "strcpy"
+    ],
+    "answer": 2,
+    "explain": "strlen(s) '\\0' gacha bo‘lgan belgilar sonini qaytaradi; sizeof esa butun bufer hajmini."
+  },
+  {
+    "id": "cpp_70",
+    "topic": "Satrlar",
+    "q": "Birinchi satr oxiriga ikkinchi satrni qo‘shuvchi (ulovchi) funksiya?",
+    "options": [
+      "strcat",
+      "strcmp",
+      "strcpy",
+      "strlen"
+    ],
+    "answer": 0,
+    "explain": "strcat(dst, src) — concatenation (satrlarni birlashtirish)."
+  },
+  {
+    "id": "cpp_71",
+    "topic": "Satrlar",
+    "q": "Ikki satrni taqqoslab, farqni qaytaruvchi funksiya?",
+    "options": [
+      "sizeof",
+      "strlen",
+      "strcmp",
+      "strcpy"
+    ],
+    "answer": 2,
+    "explain": "strcmp(s1, s2): teng bo‘lsa 0, s1 < s2 bo‘lsa <0, s1 > s2 bo‘lsa >0 qaytaradi."
+  },
+  {
+    "id": "cpp_72",
+    "topic": "Satrlar",
+    "q": "Satrdan n ta simvolni nusxalashda qanday funksiya ishlatiladi?",
+    "options": [
+      "strncpy",
+      "strcpy",
+      "strcat",
+      "strcmp"
+    ],
+    "answer": 0,
+    "explain": "strncpy(dst, src, n) — ko‘pi bilan n ta belgi nusxalaydi."
+  },
+  {
+    "id": "cpp_73",
+    "topic": "Satrlar",
+    "q": "C++ tilida C-satr oxiri qaysi belgi bilan belgilanadi?",
+    "options": [
+      "'\\0'",
+      "endl",
+      "'\\n'",
+      "'\\t'"
+    ],
+    "answer": 0,
+    "explain": "Null-terminator '\\0' (ASCII kodi 0) satr tugaganini bildiradi."
+  },
+  {
+    "id": "cpp_74",
+    "topic": "Satrlar",
+    "q": "strcpy funksiyasining vazifasi nima?",
+    "options": [
+      "Satrdan nusxa olish",
+      "Satr uzunligini aniqlash",
+      "Satrni satrga ulash",
+      "Satrni o‘chirish"
+    ],
+    "answer": 0,
+    "explain": "strcpy(dest, src) — src satrini dest ga nusxalaydi."
+  },
+  {
+    "id": "cpp_75",
+    "topic": "Fayllar",
+    "q": "Fayl bilan ham o‘qish, ham yozish uchun qaysi sinf ishlatiladi?",
+    "options": [
+      "fstream",
+      "ofstream",
+      "ifstream",
+      "stream"
+    ],
+    "answer": 0,
+    "explain": "ifstream — o‘qish, ofstream — yozish, fstream — ham o‘qish, ham yozish."
+  },
+  {
+    "id": "cpp_76",
+    "topic": "Fayllar",
+    "q": "Fayl ochilganda fayl oqimi obyektining boshlang‘ich “o‘qish holati” qayerda turadi?",
+    "options": [
+      "fayl oxirida",
+      "fayl boshida",
+      "o‘rtasida",
+      "aniqlanmagan"
+    ],
+    "answer": 1,
+    "explain": "Odatiy rejimda ochilganda get pointer fayl boshida (0-bayt) bo‘ladi."
+  },
+  {
+    "id": "cpp_77",
+    "topic": "Fayllar",
+    "q": "Qaysi funksiya faylga bitta belgi yozadi?",
+    "options": [
+      "get",
+      "write",
+      "put",
+      "insert"
+    ],
+    "answer": 2,
+    "explain": "put(ch) — bitta belgi yozadi; get() — bitta belgi o‘qiydi."
+  },
+  {
+    "id": "cpp_78",
+    "topic": "Fayllar",
+    "q": "Fayldan ikkilik (binary) ma’lumotlarni saqlash uchun qaysi a’zo funksiya ishlatiladi?",
+    "options": [
+      "binary.out",
+      "write",
+      "put <<",
+      "dataout(binary)"
+    ],
+    "answer": 1,
+    "explain": "write() ikkilik blok yozish, read() esa ikkilik blok o‘qish uchun ishlatiladi."
+  },
+  {
+    "id": "cpp_79",
+    "topic": "Fayllar",
+    "q": "Fayldagi olish (get) va qo‘yish (put) pozitsiyalarini o‘zgartiruvchi funksiyalar?",
+    "options": [
+      "sg() va sp()",
+      "sekg() va sekp()",
+      "gog() va gop()",
+      "seekg() va seekp()"
+    ],
+    "answer": 3,
+    "explain": "seekg() — o‘qish (get) kursorini, seekp() — yozish (put) kursorini siljitadi."
+  },
+  {
+    "id": "cpp_80",
+    "topic": "Fayllar",
+    "q": "Fayl oxiridan n bayt orqaga qaytishning to‘g‘ri sintaksisi?",
+    "options": [
+      "fileObyekt.seekg(ios::end, n);",
+      "fileObyekt.seekg(n, ios::end);",
+      "fileObyekt.seekg(n, ios::beg);",
+      "fileObyekt.seekg(ios::end, -n);"
+    ],
+    "answer": 1,
+    "explain": "seekg(offset, dir): 1-parametr siljish (n), 2-parametr tayanch nuqta (ios::end)."
+  },
+  {
+    "id": "cpp_81",
+    "topic": "Istisnolar",
+    "q": "Natija nima?\nclass Test {\n  static int count; int id;\npublic:\n  Test() { count++; id = count; cout << id << \" K\\n\"; if (id==4) throw 4; }\n  ~Test() { cout << id << \" D\\n\"; }\n};\nint Test::count = 0;\nint main() { try { Test array[5]; } catch (int i) { cout << i << \" Tutildi\"; } }",
+    "options": [
+      "1K 2K 3K 4K 1D 2D 3D 4D 4 Tutildi",
+      "1K 2K 3K 4K 3D 2D 1D 4 Tutildi",
+      "1K 2K 3K 4K 4D 3D 2D 1D 4 Tutildi",
+      "1K 2K 3K 4K 1D 2D 3D 4 Tutildi"
+    ],
+    "answer": 1,
+    "explain": "4-obyekt konstruktorida throw 4 bo‘lganda 4-obyekt to‘liq yaratilmagan — uning destruktori ishlamaydi! Oldin yaratilgan 3, 2, 1 obyektlar teskari tartibda (stack unwinding) yo‘q qilinadi."
+  },
+  {
+    "id": "cpp_82",
+    "topic": "Istisnolar",
+    "q": "Natija nima?\ntry {\n  try { throw 20; }\n  catch (int n) { cout << \"Ichki Catch\\n\"; throw; }\n} catch (int x) { cout << \"Tashqi Catch\\n\"; }",
+    "options": [
+      "Tashqi Catch",
+      "Ichki Catch",
+      "Ichki Catch\\nTashqi Catch",
+      "Kompilyator xatosi"
+    ],
+    "answer": 2,
+    "explain": "Ichki catch \"Ichki Catch\" chiqaradi va throwsiz qayta tashlash (`throw;`) orqali tashqi catch ga uzatadi."
+  },
+  {
+    "id": "cpp_83",
+    "topic": "Istisnolar",
+    "q": "Natija nima?\ntry { throw 10; }\ncatch (...) { cout << \"Odatiy\\n\"; }\ncatch (int param) { cout << \"int\\n\"; }",
+    "options": [
+      "Odatiy",
+      "int",
+      "Kompilyator xatosi",
+      "Odatiy int"
+    ],
+    "answer": 2,
+    "explain": "catch(...) hamma istisnolar uchun oxirida turishi shart! Undan keyin catch(int) yozish kompilyator xatosi beradi."
+  },
+  {
+    "id": "cpp_84",
+    "topic": "Istisnolar",
+    "q": "Natija nima?\ntry { throw 'a'; }\ncatch (int param) { cout << \"int\\n\"; }\ncatch (...) { cout << \"odatiy\\n\"; }\ncout << \"Keyin\";",
+    "options": [
+      "odatiy\\nKeyin",
+      "int\\nKeyin",
+      "int",
+      "odatiy"
+    ],
+    "answer": 0,
+    "explain": "catch(int) 'a' (char) ni tutmaydi (istisnolarda avtomatik char→int konversiya yo‘q). catch(...) tutadi, so‘ng \"Keyin\" chiqadi."
+  },
+  {
+    "id": "cpp_85",
+    "topic": "Shablonlar",
+    "q": "C++ da shablon (template) e’lon qilishda qaysi kalit so‘z ishlatiladi?",
+    "options": [
+      "template",
+      "function",
+      "shablon",
+      "generic"
+    ],
+    "answer": 0,
+    "explain": "template <typename T> yoki template <class T> orqali umumlashtirilgan funksiya/sinf yoziladi."
+  },
+  {
+    "id": "cpp_86",
+    "topic": "Shablonlar",
+    "q": "Shablonning (template) asosiy necha turi mavjud?",
+    "options": [
+      "2 ta (funksiya va class shablonlari)",
+      "1 ta",
+      "3 ta",
+      "4 ta"
+    ],
+    "answer": 0,
+    "explain": "Asosiy 2 tur: funksiya shabloni (function template) va sinf shabloni (class template)."
+  },
+  {
+    "id": "cpp_87",
+    "topic": "Shablonlar",
+    "q": "Funksiya shablonini qayta yuklash (overload) mumkinmi?",
+    "options": [
+      "Mumkin",
+      "Faqat massiv bilan",
+      "Mumkin emas",
+      "Faqat fayl bilan"
+    ],
+    "answer": 0,
+    "explain": "Ha, turli parametr soni yoki turi bilan funksiya shablonlarini overload qilish mumkin."
+  },
+  {
+    "id": "cpp_88",
+    "topic": "Funksiyalar",
+    "q": "Qaysi funksiya qiymatni konsolga formatlangan holda chiqaradi?",
+    "options": [
+      "printf()",
+      "scanf()",
+      "gets()",
+      "cin"
+    ],
+    "answer": 0,
+    "explain": "C tilida printf() format spetsifikatorlari (%d, %f, %s va h.k.) bilan ekranga chiqaradi."
+  },
+  {
+    "id": "cpp_89",
+    "topic": "Funksiyalar",
+    "q": "scanf() funksiyasi qaysi kutubxonada e’lon qilingan?",
+    "options": [
+      "<stdio.h> / <cstdio>",
+      "<iostream>",
+      "<string.h>",
+      "<math.h>"
+    ],
+    "answer": 0,
+    "explain": "scanf() va printf() funksiyalari <stdio.h> (C++ da <cstdio>) sarlavha fayliga tegishli."
+  },
+  {
+    "id": "cpp_90",
+    "topic": "Asoslar",
+    "q": "Quyidagi operatorlardan qaysi biri izoh (comment) yozish uchun ishlatiladi?",
+    "options": [
+      "// va /* ... */",
+      "# ... #",
+      "-- ...",
+      "<!-- ... -->"
+    ],
+    "answer": 0,
+    "explain": "C++ da bir qatorli izoh // va ko‘p qatorli izoh /* ... */ bilan yoziladi."
+  },
+  {
+    "id": "cpp_91",
+    "topic": "Asoslar",
+    "q": "cout << endl; ifodasidagi endl manipulyatori nima qiladi?",
+    "options": [
+      "Yangi satrga o‘tkazadi va buferni tozalaydi (flush)",
+      "Dasturni to‘xtatadi",
+      "Ekranni tozalaydi",
+      "O‘zgaruvchini o‘chiradi"
+    ],
+    "answer": 0,
+    "explain": "endl '\\n' chiqaradi va chiqish oqimini (buffer) darhol flush qiladi."
+  },
+  {
+    "id": "cpp_92",
+    "topic": "Ma’lumot turlari",
+    "q": "C++ da identifikatorda qaysi belgilardan foydalanish mumkin emas?",
+    "options": [
+      "Bo‘shliq (probel) va maxsus belgilar (-, +, *, /)",
+      "Lotin harflari",
+      "Pastki chiziq (_)",
+      "Oxiridagi raqamlar"
+    ],
+    "answer": 0,
+    "explain": "Identifikator harf yoki _ bilan boshlanadi; bo‘shliq va operator belgilarini ishlata olmaydi."
+  },
+  {
+    "id": "cpp_93",
+    "topic": "Ma’lumot turlari",
+    "q": "O‘zgarmas (konstanta) e’lon qilishda qaysi kalit so‘z ishlatiladi?",
+    "options": [
+      "const",
+      "var",
+      "static",
+      "volatile"
+    ],
+    "answer": 0,
+    "explain": "const int PI = 3; — qiymatini keyin o‘zgartirib bo‘lmaydi."
+  },
+  {
+    "id": "cpp_94",
+    "topic": "Ma’lumot turlari",
+    "q": "0xFF o‘n oltilik sonning o‘nlik sanoq sistemasidagi qiymati qancha?",
+    "options": [
+      "255",
+      "256",
+      "15",
+      "127"
+    ],
+    "answer": 0,
+    "explain": "F = 15. 0xFF = 15 × 16 + 15 = 240 + 15 = 255."
+  },
+  {
+    "id": "cpp_95",
+    "topic": "Ma’lumot turlari",
+    "q": "010 sakkizlik sonning o‘nlik sanoq sistemasidagi qiymati qancha?",
+    "options": [
+      "8",
+      "10",
+      "16",
+      "2"
+    ],
+    "answer": 0,
+    "explain": "0 bilan boshlangan son — sakkizlik (octal): 1 × 8¹ + 0 = 8."
+  },
+  {
+    "id": "cpp_96",
+    "topic": "Operatorlar",
+    "q": "17 % 5 ifodaning natijasi qancha?",
+    "options": [
+      "2",
+      "3",
+      "3.4",
+      "1"
+    ],
+    "answer": 0,
+    "explain": "% — qoldiqli bo‘lish (modulo): 17 = 5 × 3 + 2 → qoldiq 2."
+  },
+  {
+    "id": "cpp_97",
+    "topic": "Operatorlar",
+    "q": "int a = 5; int b = ++a; dan keyin a va b ning qiymatlari nima?",
+    "options": [
+      "a = 6, b = 6",
+      "a = 6, b = 5",
+      "a = 5, b = 6",
+      "a = 5, b = 5"
+    ],
+    "answer": 0,
+    "explain": "Prefiks ++a avval a ni 6 ga oshiradi, keyin yangi qiymatni b ga beradi."
+  },
+  {
+    "id": "cpp_98",
+    "topic": "Operatorlar",
+    "q": "int a = 5; int b = a++; dan keyin a va b ning qiymatlari nima?",
+    "options": [
+      "a = 6, b = 5",
+      "a = 6, b = 6",
+      "a = 5, b = 6",
+      "a = 5, b = 5"
+    ],
+    "answer": 0,
+    "explain": "Postfiks a++ avval eski qiymatni (5) b ga beradi, keyin a ni 6 ga oshiradi."
+  },
+  {
+    "id": "cpp_99",
+    "topic": "Operatorlar",
+    "q": "Ternar shart operatori (shart ? a : b) natijasi:\nint x = 10, y = 20;\nint m = (x > y) ? x : y;",
+    "options": [
+      "20",
+      "10",
+      "0",
+      "1"
+    ],
+    "answer": 0,
+    "explain": "x > y (10 > 20) yolg‘on → ':' dan keyingi qiymat (y = 20) tanlanadi."
+  },
+  {
+    "id": "cpp_100",
+    "topic": "Operatorlar",
+    "q": "5 | 3 bitli OR amalining natijasi nima?",
+    "options": [
+      "7",
+      "1",
+      "6",
+      "8"
+    ],
+    "answer": 0,
+    "explain": "5 = 101₂, 3 = 011₂. Bitli OR: 111₂ = 7."
+  },
+  {
+    "id": "cpp_101",
+    "topic": "Operatorlar",
+    "q": "5 ^ 3 bitli XOR amalining natijasi nima?",
+    "options": [
+      "6",
+      "7",
+      "1",
+      "2"
+    ],
+    "answer": 0,
+    "explain": "5 = 101₂, 3 = 011₂. Har xil bitlar 1 beradi: 110₂ = 6."
+  },
+  {
+    "id": "cpp_102",
+    "topic": "Operatorlar",
+    "q": "1 << 3 chapga siljitish amalining natijasi nima?",
+    "options": [
+      "8",
+      "4",
+      "3",
+      "6"
+    ],
+    "answer": 0,
+    "explain": "1 ni 3 bit chapga siljitish = 1 × 2³ = 8."
+  },
+  {
+    "id": "cpp_103",
+    "topic": "Operatorlar",
+    "q": "16 >> 2 o‘ngga siljitish amalining natijasi nima?",
+    "options": [
+      "4",
+      "8",
+      "2",
+      "64"
+    ],
+    "answer": 0,
+    "explain": "16 ni 2 bit o‘ngga siljitish = 16 / 2² = 4."
+  },
+  {
+    "id": "cpp_104",
+    "topic": "Shart operatori",
+    "q": "switch operatori qaysi turdagi ifodalar bilan ishlay oladi?",
+    "options": [
+      "Butun va belgili turlar (int, char, enum)",
+      "Faqat float va double",
+      "Faqat std::string",
+      "Barcha massivlar"
+    ],
+    "answer": 0,
+    "explain": "switch/case faqat integral (int, short, long, char, enum) turlar bilan ishlaydi."
+  },
+  {
+    "id": "cpp_105",
+    "topic": "Shart operatori",
+    "q": "switch blokida hech bir case mos kelmasa qaysi tarmoq bajariladi?",
+    "options": [
+      "default",
+      "else",
+      "catch",
+      "final"
+    ],
+    "answer": 0,
+    "explain": "default tarmog‘i mos case topilmaganda bajariladi."
+  },
+  {
+    "id": "cpp_106",
+    "topic": "Sikl operatorlari",
+    "q": "while(0) { cout << \"A\"; } necha marta \"A\" chiqaradi?",
+    "options": [
+      "0 marta",
+      "1 marta",
+      "Cheksiz",
+      "Kompilyatsiya xatosi"
+    ],
+    "answer": 0,
+    "explain": "while oldindan shart tekshiradi; 0 = false bo‘lgani uchun tanasi umuman ishlamaydi."
+  },
+  {
+    "id": "cpp_107",
+    "topic": "Sikl operatorlari",
+    "q": "do { cout << \"A\"; } while(0); necha marta \"A\" chiqaradi?",
+    "options": [
+      "1 marta",
+      "0 marta",
+      "Cheksiz",
+      "Kompilyatsiya xatosi"
+    ],
+    "answer": 0,
+    "explain": "do-while shartni oxirida tekshiradi, shuning uchun tanasi kamida 1 marta bajariladi."
+  },
+  {
+    "id": "cpp_108",
+    "topic": "Sikl operatorlari",
+    "q": "for(;;) { ... } qanday sikl hosil qiladi?",
+    "options": [
+      "Cheksiz sikl",
+      "0 marta ishlaydigan sikl",
+      "1 marta ishlaydigan sikl",
+      "Sintaktik xato"
+    ],
+    "answer": 0,
+    "explain": "Shart bo‘sh qolsa har doim true hisoblanadi → break bo‘lmaguncha cheksiz aylanadi."
+  },
+  {
+    "id": "cpp_109",
+    "topic": "Sikl operatorlari",
+    "q": "Natija nima?\nint s = 0;\nfor (int i = 1; i <= 5; i++) {\n  if (i == 3) continue;\n  s += i;\n}\ncout << s;",
+    "options": [
+      "12",
+      "15",
+      "3",
+      "6"
+    ],
+    "answer": 0,
+    "explain": "i=3 o‘tkazib yuboriladi: 1 + 2 + 4 + 5 = 12."
+  },
+  {
+    "id": "cpp_110",
+    "topic": "Sikl operatorlari",
+    "q": "Natija nima?\nint s = 0;\nfor (int i = 1; i <= 5; i++) {\n  if (i == 3) break;\n  s += i;\n}\ncout << s;",
+    "options": [
+      "3",
+      "12",
+      "6",
+      "15"
+    ],
+    "answer": 0,
+    "explain": "i=1 (s=1), i=2 (s=3), i=3 da break sikldan chiqaradi → 3."
+  },
+  {
+    "id": "cpp_111",
+    "topic": "Funksiyalar",
+    "q": "Funksiya prototipi nima uchun kerak?",
+    "options": [
+      "Funksiyani main() dan keyin yozganda kompilyatorga uning imzosini oldindan bildirish uchun",
+      "Xotirani tozalash uchun",
+      "O‘zgaruvchini global qilish uchun",
+      "Faylni yopish uchun"
+    ],
+    "answer": 0,
+    "explain": "Prototip (return_type name(params);) funksiyani e’lon qiladi, ta’rif esa pastda yozilishi mumkin."
+  },
+  {
+    "id": "cpp_112",
+    "topic": "Funksiyalar",
+    "q": "Funksiyalarni qayta yuklash (overloading) nimaga asoslanadi?",
+    "options": [
+      "Bir xil nom, lekin turlicha parametrlar soni yoki turiga",
+      "Faqat qaytarish turi turlicha bo‘lishiga",
+      "Faqat o‘zgaruvchi nomlariga",
+      "Global o‘zgaruvchilarga"
+    ],
+    "answer": 0,
+    "explain": "Overloading uchun parametrlar ro‘yxati (soni yoki turi) farq qilishi shart; faqat return type yetarli emas."
+  },
+  {
+    "id": "cpp_113",
+    "topic": "Funksiyalar",
+    "q": "Parametrni qiymat bo‘yicha (pass by value) uzatishda funksiyaning ichidagi o‘zgarish asl o‘zgaruvchiga ta’sir qiladimi?",
+    "options": [
+      "Yo‘q, chunki nusxasi uzatiladi",
+      "Ha, doimo o‘zgaradi",
+      "Faqat float bo‘lsa",
+      "Faqat void funksiyada"
+    ],
+    "answer": 0,
+    "explain": "Qiymat bo‘yicha uzatilganda lokal nusxa yaratiladi; asl o‘zgaruvchini o‘zgartirish uchun & (reference) yoki * (pointer) kerak."
+  },
+  {
+    "id": "cpp_114",
+    "topic": "Funksiyalar",
+    "q": "Odatiy (default) parametrlar funksiya e’lonida qaysi tomonda yozilishi shart?",
+    "options": [
+      "O‘ng (oxirgi) tomonda",
+      "Chap (birinchi) tomonda",
+      "Istalgan joyda",
+      "Faqat main() da"
+    ],
+    "answer": 0,
+    "explain": "Default qiymatli parametrlar ro‘yxatning oxiriga (o‘ngdan chapga uzluksiz) joylashtiriladi."
+  },
+  {
+    "id": "cpp_115",
+    "topic": "Funksiyalar",
+    "q": "Rekursiv funksiyaning cheksiz ishlamasligi uchun nima bo‘lishi shart?",
+    "options": [
+      "To‘xtash sharti (base case)",
+      "goto operatori",
+      "static o‘zgaruvchi",
+      "catch bloki"
+    ],
+    "answer": 0,
+    "explain": "Base case bo‘lmasa stack overflow xatosi yuz beradi."
+  },
+  {
+    "id": "cpp_116",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "int arr[5]; massivining elementlari indekslari qaysi oraliqda bo‘ladi?",
+    "options": [
+      "0 dan 4 gacha",
+      "1 dan 5 gacha",
+      "0 dan 5 gacha",
+      "1 dan 4 gacha"
+    ],
+    "answer": 0,
+    "explain": "C/C++ da massiv indekslash har doim 0 dan boshlanadi va n-1 da tugaydi."
+  },
+  {
+    "id": "cpp_117",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "int a[3][4]; ikki o‘lchovli massivda jami nechta element bor?",
+    "options": [
+      "12",
+      "7",
+      "6",
+      "16"
+    ],
+    "answer": 0,
+    "explain": "3 qator × 4 ustun = 12 ta element."
+  },
+  {
+    "id": "cpp_118",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "C++ da dinamik xotira ajratish (yagona int uchun) qanday yoziladi?",
+    "options": [
+      "int* p = new int;",
+      "int p = new int;",
+      "int* p = delete int;",
+      "int p = malloc(int);"
+    ],
+    "answer": 0,
+    "explain": "new operatori heap dan joy ajratib ko‘rsatkich (pointer) qaytaradi."
+  },
+  {
+    "id": "cpp_119",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "int* p = new int(10); qanday bo‘shatiladi?",
+    "options": [
+      "delete p;",
+      "delete[] p;",
+      "free p;",
+      "remove p;"
+    ],
+    "answer": 0,
+    "explain": "Bitta obyekt new → delete p; massiv new[] → delete[] p."
+  },
+  {
+    "id": "cpp_120",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "Hech qayerga ishora qilmaydigan xavfsiz bo‘sh ko‘rsatkich qiymati (C++11)?",
+    "options": [
+      "nullptr",
+      "void",
+      "0xFF",
+      "empty"
+    ],
+    "answer": 0,
+    "explain": "C++11 dan boshlab NULL o‘rniga tip-xavfsiz nullptr ishlatish tavsiya etiladi."
+  },
+  {
+    "id": "cpp_121",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "int a = 7; int* p = &a; *p = 15; dan keyin a ning qiymati nima?",
+    "options": [
+      "15",
+      "7",
+      "0",
+      "a ning manzili"
+    ],
+    "answer": 0,
+    "explain": "*p orqali p ko‘rsatayotgan a o‘zgaruvchisining qiymati 15 ga o‘zgartirildi."
+  },
+  {
+    "id": "cpp_122",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "C tilida calloc() va malloc() orasidagi asosiy farq nima?",
+    "options": [
+      "calloc ajratilgan xotirani 0 bilan to‘ldiradi, malloc esa to‘ldirmaydi",
+      "malloc tezroq va xavfsizroq o‘chiradi",
+      "calloc faqat char uchun",
+      "Farqi yo‘q"
+    ],
+    "answer": 0,
+    "explain": "calloc(n, size) nol bilan boshlaydi; malloc(bytes) da avvalgi axlat qiymatlar qoladi."
+  },
+  {
+    "id": "cpp_123",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "struct (struktura) a’zolariga odatiy kirish (access) darajasi qanday?",
+    "options": [
+      "public",
+      "private",
+      "protected",
+      "static"
+    ],
+    "answer": 0,
+    "explain": "struct da standart public, class da esa standart private."
+  },
+  {
+    "id": "cpp_124",
+    "topic": "OOP",
+    "q": "class a’zolariga standart (sukut bo‘yicha) kirish huquqi qanday?",
+    "options": [
+      "private",
+      "public",
+      "protected",
+      "friend"
+    ],
+    "answer": 0,
+    "explain": "class ichida modifikator yozilmasa a’zolar private bo‘ladi."
+  },
+  {
+    "id": "cpp_125",
+    "topic": "OOP",
+    "q": "Vorislikda (inheritance) bola sinf va tashqi koddan ko‘rinmaydigan, lekin voris sinflardan ko‘rinadigan kirish darajasi?",
+    "options": [
+      "protected",
+      "private",
+      "public",
+      "inline"
+    ],
+    "answer": 0,
+    "explain": "protected a’zolar o‘z sinfi va undan voris olgan sinflarga ochiq, tashqi kodga yopiq."
+  },
+  {
+    "id": "cpp_126",
+    "topic": "OOP",
+    "q": "OOP ning asosiy 3 tamoyili qaysilar?",
+    "options": [
+      "Inkapsulyatsiya, vorislik, polimorfizm",
+      "Rekursiya, pointer, fayl",
+      "Sikl, shart, massiv",
+      "Template, macro, inline"
+    ],
+    "answer": 0,
+    "explain": "OOP ustunlari: inkapsulyatsiya (yashirish), vorislik (meros olish) va polimorfizm (ko‘p shakllilik)."
+  },
+  {
+    "id": "cpp_127",
+    "topic": "OOP",
+    "q": "Sof virtual funksiya (pure virtual function) qanday e’lon qilinadi?",
+    "options": [
+      "virtual void show() = 0;",
+      "void show() = null;",
+      "abstract void show();",
+      "virtual void show();"
+    ],
+    "answer": 0,
+    "explain": "= 0 qo‘shilgan virtual funksiya sinfni abstrakt qiladi (obyekt yaratib bo‘lmaydi)."
+  },
+  {
+    "id": "cpp_128",
+    "topic": "OOP",
+    "q": "Sinf tashqarisida a’zo funksiyani aniqlashda qaysi operator ishlatiladi?",
+    "options": [
+      ":: (scope resolution)",
+      "->",
+      ".",
+      "&"
+    ],
+    "answer": 0,
+    "explain": "Masalan: void Student::print() { ... }"
+  },
+  {
+    "id": "cpp_129",
+    "topic": "OOP",
+    "q": "static a’zo funksiya ichida this ko‘rsatkichidan foydalanish mumkinmi?",
+    "options": [
+      "Yo‘q, chunki u obyektga bog‘lanmagan",
+      "Ha, har doim",
+      "Faqat private bo‘lsa",
+      "Faqat konstruktorda"
+    ],
+    "answer": 0,
+    "explain": "static funksiya sinfning o‘ziga tegishli, muayyan obyektga emas — shuning uchun this mavjud emas."
+  },
+  {
+    "id": "cpp_130",
+    "topic": "Satrlar",
+    "q": "std::string obyektining uzunligini qaytaruvchi metod?",
+    "options": [
+      "s.length() yoki s.size()",
+      "s.strlen()",
+      "s.count()",
+      "s.len()"
+    ],
+    "answer": 0,
+    "explain": "C++ std::string da length() va size() bir xil qiymat qaytaradi."
+  },
+  {
+    "id": "cpp_131",
+    "topic": "Satrlar",
+    "q": "std::string ni C-satrga (const char*) o‘giruvchi metod?",
+    "options": [
+      "c_str()",
+      "toChar()",
+      "str()",
+      "to_cstring()"
+    ],
+    "answer": 0,
+    "explain": "s.c_str() '\\0' bilan tugaydigan const char* qaytaradi."
+  },
+  {
+    "id": "cpp_132",
+    "topic": "Satrlar",
+    "q": "strstr(s1, s2) funksiyasining vazifasi nima?",
+    "options": [
+      "s1 ichidan s2 qism satrining birinchi uchrashuvini topadi",
+      "Satrlarni birlashtiradi",
+      "Satr uzunligini topadi",
+      "Satrni nusxalaydi"
+    ],
+    "answer": 0,
+    "explain": "strstr — substring search; topilmasa NULL qaytaradi."
+  },
+  {
+    "id": "cpp_133",
+    "topic": "Satrlar",
+    "q": "strchr(s, ch) funksiyasi nimani topadi?",
+    "options": [
+      "s satridan ch belgisining birinchi uchrashuvini",
+      "Satrning oxirgi so‘zini",
+      "Belgilar sonini",
+      "Raqamlar yig‘indisini"
+    ],
+    "answer": 0,
+    "explain": "strchr — bitta belgini qidiradi va unga ko‘rsatkich qaytaradi."
+  },
+  {
+    "id": "cpp_134",
+    "topic": "Fayllar",
+    "q": "Faylni oxiriga ma’lumot qo‘shish (append) rejimida ochish bayrog‘i?",
+    "options": [
+      "ios::app",
+      "ios::in",
+      "ios::trunc",
+      "ios::beg"
+    ],
+    "answer": 0,
+    "explain": "ios::app — eski ma’lumotni o‘chirmasdan oxiriga qo‘shadi; ios::trunc esa faylni tozalaydi."
+  },
+  {
+    "id": "cpp_135",
+    "topic": "Fayllar",
+    "q": "Fayl oxiriga yetilganligini tekshiruvchi oqim metodi?",
+    "options": [
+      "eof()",
+      "end()",
+      "finish()",
+      "stop()"
+    ],
+    "answer": 0,
+    "explain": "file.eof() o‘qish jarayonida fayl oxiriga yetilganda true qaytaradi."
+  },
+  {
+    "id": "cpp_136",
+    "topic": "Fayllar",
+    "q": "Fayl muvaffaqiyatli ochilganligini tekshiruvchi metod?",
+    "options": [
+      "is_open()",
+      "opened()",
+      "exists()",
+      "check()"
+    ],
+    "answer": 0,
+    "explain": "if (fin.is_open()) — fayl ochilganligini ishonchli tekshiradi."
+  },
+  {
+    "id": "cpp_137",
+    "topic": "Fayllar",
+    "q": "Fayldagi o‘qish/yozish oqimi bayroqlaridan qaysi biri xatolikni bildiradi?",
+    "options": [
+      "ios::failbit / ios::badbit",
+      "ios::beg",
+      "ios::cur",
+      "ios::binary"
+    ],
+    "answer": 0,
+    "explain": "failbit mantiqiy format xatosini, badbit esa jiddiy kirish/chiqish xatosini bildiradi."
+  },
+  {
+    "id": "cpp_138",
+    "topic": "Istisnolar",
+    "q": "C++ da istisnolarni (exception) qayta ishlash bloklari qaysilar?",
+    "options": [
+      "try, throw, catch",
+      "try, except, finally",
+      "if, else, exit",
+      "begin, rescue, end"
+    ],
+    "answer": 0,
+    "explain": "try — xavfli kod, throw — istisno tashlash, catch — tutib olish."
+  },
+  {
+    "id": "cpp_139",
+    "topic": "Istisnolar",
+    "q": "Istalgan turdagi istisnoni tutib olish uchun qaysi sintaksis ishlatiladi?",
+    "options": [
+      "catch (...)",
+      "catch (all)",
+      "catch (void)",
+      "catch (*)"
+    ],
+    "answer": 0,
+    "explain": "catch (...) barcha catch bloklarining eng oxirida yozilishi shart."
+  },
+  {
+    "id": "cpp_140",
+    "topic": "Asoslar",
+    "q": "Dasturlash-1 qo‘lyozma testlaridan: C/C++ da faylga yozish/o‘qishda qaysi sarlavha fayli ulanadi?",
+    "options": [
+      "<fstream>",
+      "<cmath>",
+      "<cstring>",
+      "<ctime>"
+    ],
+    "answer": 0,
+    "explain": "<fstream> kutubxonasi ifstream, ofstream va fstream sinflarini taqdim etadi."
+  },
+  {
+    "id": "cpp_141",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "Dastur bo‘lagida cout << a[2]; nima chiqaradi?\nint a[] = {4, 7, 11, 15, 20};",
+    "options": [
+      "11",
+      "7",
+      "15",
+      "4"
+    ],
+    "answer": 0,
+    "explain": "a[0]=4, a[1]=7, a[2]=11."
+  },
+  {
+    "id": "cpp_142",
+    "topic": "Sikl operatorlari",
+    "q": "Ichma-ich sikl (nested loop) necha marta ichki amalni bajaradi?\nfor (int i = 0; i < 3; i++)\n  for (int j = 0; j < 4; j++)\n    cnt++;",
+    "options": [
+      "12",
+      "7",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "explain": "Tashqi 3 × ichki 4 = 12 marta."
+  },
+  {
+    "id": "cpp_143",
+    "topic": "Shart operatori",
+    "q": "10 == 10 && 5 > 8 mantiqiy ifodaning qiymati nima?",
+    "options": [
+      "false (0)",
+      "true (1)",
+      "10",
+      "Xato"
+    ],
+    "answer": 0,
+    "explain": "true && false = false (0)."
+  },
+  {
+    "id": "cpp_144",
+    "topic": "Shart operatori",
+    "q": "10 == 10 || 5 > 8 mantiqiy ifodaning qiymati nima?",
+    "options": [
+      "true (1)",
+      "false (0)",
+      "5",
+      "Xato"
+    ],
+    "answer": 0,
+    "explain": "true || false = true (1)."
+  },
+  {
+    "id": "cpp_145",
+    "topic": "Ma’lumot turlari",
+    "q": "double turi odatda xotiradan necha bayt joy egallaydi?",
+    "options": [
+      "8 bayt",
+      "4 bayt",
+      "2 bayt",
+      "1 bayt"
+    ],
+    "answer": 0,
+    "explain": "double = 8 bayt (64 bit, ~15–17 aniqlikdagi raqam)."
+  },
+  {
+    "id": "cpp_146",
+    "topic": "Asoslar",
+    "q": "Kvadrat ildiz (√x) va daraja (xʸ) funksiyalari qaysi kutubxonada joylashgan?",
+    "options": [
+      "<cmath> / <math.h>",
+      "<iostream>",
+      "<string>",
+      "<fstream>"
+    ],
+    "answer": 0,
+    "explain": "sqrt(x), pow(x, y), sin(x), cos(x), fabs(x) hammasi <cmath> kutubxonasida."
+  },
+  {
+    "id": "cpp_147",
+    "topic": "Asoslar",
+    "q": "Tasodifiy son hosil qiluvchi rand() funksiyasi qaysi kutubxonada joylashgan?",
+    "options": [
+      "<cstdlib> / <stdlib.h>",
+      "<cmath>",
+      "<fstream>",
+      "<iomanip>"
+    ],
+    "answer": 0,
+    "explain": "rand() va srand(time(0)) — <cstdlib>, time() esa <ctime> kutubxonasida."
+  },
+  {
+    "id": "cpp_148",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "Qabariqli saralash (Bubble sort) algoritmining o‘rtacha va eng yomon vaqt murakkabligi nima?",
+    "options": [
+      "O(n²)",
+      "O(n)",
+      "O(log n)",
+      "O(n log n)"
+    ],
+    "answer": 0,
+    "explain": "Bubble, Selection va Insertion sort algoritmlarining murakkabligi O(n²)."
+  },
+  {
+    "id": "cpp_149",
+    "topic": "Massiv / Ko‘rsatkich",
+    "q": "Ikkilik qidiruv (Binary search) algoritmi qanday massivda ishlaydi?",
+    "options": [
+      "Faqat saralangan (tartiblangan) massivda",
+      "Faqat dinamik massivda",
+      "Istalgan tartibsiz massivda",
+      "Faqat char massivda"
+    ],
+    "answer": 0,
+    "explain": "Binary search O(log n) tezlikda ishlaydi, lekin massiv oldindan saralangan bo‘lishi shart."
+  },
+  {
+    "id": "cpp_150",
+    "topic": "Funksiyalar",
+    "q": "main() funksiyasidagi return 0; nimani bildiradi?",
+    "options": [
+      "Dastur xatosiz (muvaffaqiyatli) tugaganini",
+      "Dasturda xato chiqqanini",
+      "Natija 0 ekanligini",
+      "Xotirani 0 ga tenglaganini"
+    ],
+    "answer": 0,
+    "explain": "Operatsion tizimga 0 kodining qaytishi dastur muvaffaqiyatli yakunlanganini bildiradi."
+  },
+  {
+    "id": "cpp_t1",
+    "topic": "Funksiyalar (2025)",
+    "points": 4,
+    "q": "Dastur qismining bajarilish natijasini aniqlang.\nint get(int n) {\n  return n < 2 ? n : get(n-1) + get(n-2);\n}\nint main() {\n  int n = 6;\n  cout << get(n);\n  return 0;\n}",
+    "options": [
+      "8",
+      "7",
+      "9",
+      "6"
+    ],
+    "answer": 0,
+    "explain": "Fibonachchi: get(0)=0, get(1)=1, get(2)=1, get(3)=2, get(4)=3, get(5)=5, get(6)=8. (Asl rasmdagi 7 xato tanlangan!)"
+  },
+  {
+    "id": "cpp_t2",
+    "topic": "Massiv / Ko‘rsatkich (2025)",
+    "points": 4,
+    "q": "Natijada ekranga qanday qiymat ko‘rsatiladi?\nint sum = 0;\nint array[3][3] = {{2, 1, 2}, {3, 4, 5}, {6, 7, 8}};\nfor (int i = 0; i < 3; ++i)\n  for (int j = 0; j < 3; j++)\n    if (array[i][j] % 3)\n      sum += array[i][j];\ncout << sum << endl;",
+    "options": [
+      "29",
+      "28",
+      "38",
+      "Kompilyatsiyada xatolik"
+    ],
+    "answer": 0,
+    "explain": "3 ga bo‘linmaydigan elementlar yig‘indisi: 2 + 1 + 2 + 4 + 5 + 7 + 8 = 29."
+  },
+  {
+    "id": "cpp_t3",
+    "topic": "Asoslar (2025)",
+    "points": 2,
+    "q": "Qaysi qatorda C++ kalit so‘zlari to‘g‘ri keltirilgan?",
+    "options": [
+      "char, int, float, doubled, short, long, unsigned, signed",
+      "sizeof, const, typedef, static, voided, enum, struct, union",
+      "goto, return, defaulted, extern, private, public, protected",
+      "if, else, for, while, do, switch, continue, break"
+    ],
+    "answer": 3,
+    "explain": "A da doubled, B da voided, C da defaulted — bular C++ kalit so‘zlari emas. To‘g‘risi D."
+  },
+  {
+    "id": "cpp_t4",
+    "topic": "Funksiyalar (2025)",
+    "points": 2,
+    "q": "Quyidagi dastur qismi natijasini aniqlang.\nint funk(int a, int b = 2) {\n  return a++ - b - 1;\n}\nint main() {\n  int x = 25;\n  cout << funk(x);\n}",
+    "options": [
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "answer": 1,
+    "explain": "a++ ifodada 25 qiymatini beradi. b = 2. Natija: 25 - 2 - 1 = 22."
+  },
+  {
+    "id": "cpp_t5",
+    "topic": "Massiv / Ko‘rsatkich (2025)",
+    "points": 2,
+    "q": "Bir o‘lchovli arr[5] = {3, 10, 7, 9, 2}; massiv e’lon qilingan. Qiymati 7 ga teng elementga to‘g‘ri murojaat?",
+    "options": [
+      "arr[3]",
+      "arr[4]",
+      "arr[2]",
+      "arr(3)"
+    ],
+    "answer": 2,
+    "explain": "arr[0]=3, arr[1]=10, arr[2]=7."
+  },
+  {
+    "id": "cpp_t6",
+    "topic": "Shart operatori (2025)",
+    "points": 2,
+    "q": "Ekranda qanday qiymat ko‘rsatiladi?\nint x = 2;\nif (x < 4 || x > 6)\n  if (x > 2 && x < 8)\n    if (!(x < 5)) printf(\"3\");\n    else printf(\"2\");\n  else printf(\"1\");\nelse printf(\"4\");",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "explain": "x=2: (x<4) rost → ichki (x>2) YOLG‘ON → else printf(\"1\") bajariladi."
+  },
+  {
+    "id": "cpp_t7",
+    "topic": "Funksiyalar (2025)",
+    "points": 2,
+    "q": "Quyidagi funksiya qanday qiymat qaytaradi?\nfloat divide(int a, int b) { return (float)a / b; }",
+    "options": [
+      "Ikkala parametrni bo‘lish natijasini haqiqiy son sifatida qaytaradi",
+      "Ikkala parametrni bo‘lish natijasini butun qiymatda qaytaradi",
+      "Hech qanday qiymat qaytarmaydi",
+      "Faqat birinchi parametrni qaytaradi"
+    ],
+    "answer": 0,
+    "explain": "(float)a turga o‘tkazish (type casting) sabab haqiqiy (kasrli) bo‘lish bajariladi."
+  },
+  {
+    "id": "cpp_t8",
+    "topic": "Massiv / Ko‘rsatkich (2025)",
+    "points": 2,
+    "q": "Toq indeksli massiv elementlari ko‘paytmasini topuvchi sikl qaysi?",
+    "options": [
+      "for (i = 0; i < ARRSIZE; i++) if (ary[i] < 0) product *= ary[i];",
+      "for (i = 0; i < ARRSIZE; i += 2) p += i;",
+      "for (i = 1; i < ARRSIZE; i += 2) sum *= ary[i];",
+      "Hech biri"
+    ],
+    "answer": 2,
+    "explain": "i = 1 dan boshlab +2 qadam bilan yursa toq indekslar (1, 3, 5...) olinadi."
+  },
+  {
+    "id": "cpp_t9",
+    "topic": "Massiv / Ko‘rsatkich (2025)",
+    "points": 3,
+    "q": "Natijada ekranga nima chiqadi?\nint *a;\nint b[5] = {1, 2, 3, 4, 5};\na = b;\n*a++;\ncout << a;",
+    "options": [
+      "2",
+      "1",
+      "birinchi indeksli elementning manzili",
+      "ikkinchi indeksli elementning manzili"
+    ],
+    "answer": 2,
+    "explain": "*a++ = *(a++): ++ operator ustunroq, shu sabab ko‘rsatkich a bir qadamga suriladi → b[1] (1-indeksli element) manzili!"
+  },
+  {
+    "id": "cpp_t10",
+    "topic": "Asoslar (2025)",
+    "points": 2,
+    "q": "Algebraik ifodalarni hisoblash uchun qaysi kutubxona (sarlavha fayli) kiritilishi kerak?",
+    "options": [
+      "iostream yoki stdio.h",
+      "string yoki string.h",
+      "cmath yoki math.h",
+      "matematic yoki matematic.h"
+    ],
+    "answer": 2,
+    "explain": "Matematik funksiyalar (sqrt, pow, sin, cos...) <cmath> yoki <math.h> da joylashgan."
+  },
+  {
+    "id": "cpp_t11",
+    "topic": "Operatorlar (2025)",
+    "points": 2,
+    "q": "Natijada qanday qiymat chop etiladi?\ndouble x;\nx = 20 / 3 + pow(8, 2 / 3) - 2 % 4 + 3;\ncout << x << \"\\n\";",
+    "options": [
+      "11",
+      "11.66666",
+      "8.666667",
+      "8"
+    ],
+    "answer": 3,
+    "explain": "Butun sonli bo‘lish: 20/3 = 6, 2/3 = 0 ⇒ pow(8,0) = 1, 2%4 = 2. Jami: 6 + 1 - 2 + 3 = 8!"
+  },
+  {
+    "id": "cpp_t12",
+    "topic": "Sikl operatorlari (2025)",
+    "points": 2,
+    "q": "Ekranda qanday qiymat ko‘rsatiladi?\nint i = 1;\nwhile (i * i <= 81) {\n  i += 4;\n}\ncout << \"\\n i=\" << i << endl;",
+    "options": [
+      "13",
+      "2",
+      "25",
+      "9"
+    ],
+    "answer": 0,
+    "explain": "i=1 (1≤81) → 5 (25≤81) → 9 (81≤81) → 13 (169>81 to‘xtaydi). Natija: 13."
+  },
+  {
+    "id": "cpp_t13",
+    "topic": "Satrlar (2025)",
+    "points": 3,
+    "q": "Natijani aniqlang.\nchar s[] = \"Real Madrid + Real Madrid\";\nint n = (int)strlen(s);\nfor (int i = 0; i < n; i++) {\n  if (s[i] == 'a' || s[i] == 'r') s[i] = 'A';\n  cout << s[i];\n}",
+    "options": [
+      "ReAl MAdAid + ReAl MAdAid",
+      "Re l M d id + Re l M d id",
+      "ReAl MadAid + ReAl MadAid",
+      "ReAl MAdrid + ReAl MAdrid"
+    ],
+    "answer": 0,
+    "explain": "Faqat kichik 'a' va 'r' harflari 'A' ga almashadi (katta 'R' o‘zgarmaydi): ReAl MAdAid + ReAl MAdAid."
+  },
+  {
+    "id": "cpp_t14",
+    "topic": "Satrlar (2025)",
+    "points": 3,
+    "q": "Quyidagi funksiyalardan qaysi biri ikki satrni taqqoslaydi?",
+    "options": [
+      "stringcompare();",
+      "strcmp();",
+      "cmp();",
+      "compare();"
+    ],
+    "answer": 1,
+    "explain": "C-satrlarni taqqoslash uchun <cstring> dagi strcmp(s1, s2) ishlatiladi."
+  },
+  {
+    "id": "cpp_t15",
+    "topic": "Fayllar (2025)",
+    "points": 3,
+    "q": "Fayl nima?",
+    "options": [
+      "Ma’lumotlarni doimiy saqlash uchun mo‘ljallangan tashqi xotira obyekti",
+      "Ma’lumotlarni o‘qish uchun mo‘ljallangan o‘zgaruvchi",
+      "Faqat vaqtinchalik ma’lumotlarni saqlovchi dastur qismi",
+      "Xotirada saqlangan o‘zgaruvchi"
+    ],
+    "answer": 0,
+    "explain": "Fayl — disk/SSD kabi tashqi xotirada nomlangan holda doimiy saqlanadigan ma’lumotlar to‘plami."
+  },
+  {
+    "id": "cpp_t16",
+    "topic": "Fayllar (2025)",
+    "points": 3,
+    "q": "Fayllarni ochishning \"r+\" rejimi vazifasi qanday?",
+    "options": [
+      "Fayl davomiga qo‘shish uchun ochadi",
+      "Faylni yozish uchun hosil qiladi",
+      "Faylni faqat o‘qish uchun ochadi",
+      "Faylni o‘qish va yozish uchun ochadi"
+    ],
+    "answer": 3,
+    "explain": "\"r+\" mavjud faylni ham o‘qish, ham yozish uchun ochadi."
+  },
+  {
+    "id": "cpp_t17",
+    "topic": "Satrlar (2025)",
+    "points": 3,
+    "q": "Ekranda qanday qiymat ko‘rsatiladi?\nstring str1 = \"Testni\";\nstring str2 = \" shoshmasdan, yaxshi topshiring!\";\nstr1 += str2;\ncout << str1 << endl;",
+    "options": [
+      "Testni shoshmasdan, yaxshi topshiring!",
+      "shoshmasdan, yaxshi topshiring!",
+      "Testni",
+      "yaxshi topshiring!"
+    ],
+    "answer": 0,
+    "explain": "+= operatori str2 ni str1 ning oxiriga ulaydi."
+  },
+  {
+    "id": "cpp_t18",
+    "topic": "Satrlar (2025)",
+    "points": 3,
+    "q": "Natija nima?\nstring str1 = \"yaqinda\", str2 = \"imtihonlar\";\nint n1, n2;\nstr1 += str2;\nn1 = str1.find('a');\nn2 = str2.length();\ncout << n1 << \" \" << n2 << \" \" << n1 + n2;",
+    "options": [
+      "2 10 11",
+      "1 9 10",
+      "2 10 12",
+      "1 10 11"
+    ],
+    "answer": 3,
+    "explain": "\"yaqinda\" da birinchi 'a' indeksi 1; \"imtihonlar\" uzunligi 10; 1+10 = 11 → \"1 10 11\"."
+  },
+  {
+    "id": "cpp_t19",
+    "topic": "Massiv / Ko‘rsatkich (2025)",
+    "points": 3,
+    "q": "Ekranga nima chiqadi?\nint M[3][3] = {2, 1, 5, 7, 8, 0, 4, 6, 3};\nint mx = 0;\nfor (int i = 0; i < 3; i++)\n  for (int j = 0; j < 3; j++)\n    mx += M[i][j];\ncout << mx << endl;",
+    "options": [
+      "36",
+      "12",
+      "45",
+      "27"
+    ],
+    "answer": 0,
+    "explain": "Barcha elementlar yig‘indisi: 2+1+5+7+8+0+4+6+3 = 36."
+  },
+  {
+    "id": "cpp_t20",
+    "topic": "Satrlar (2025)",
+    "points": 3,
+    "q": "string tipidagi satrlarda erase() metodi vazifasi nima?",
+    "options": [
+      "Satrni boshqa satrga almashtiradi",
+      "Satrning uzunligini aniqlaydi",
+      "Satrning belgilangan qismini o‘chiradi",
+      "Satrning oxiridan belgi qo‘shadi"
+    ],
+    "answer": 2,
+    "explain": "str.erase(pos, len) ko‘rsatilgan indeksdan boshlab len ta belgini o‘chiradi."
+  },
+  {
+    "id": "cpp_t21",
+    "topic": "Funksiyalar (2025)",
+    "points": 4,
+    "q": "n = 7 kiritilsa natija nima?\nint fib(int n) {\n  if (n == 0 || n == 1) return 1;\n  return fib(n - 1) + fib(n - 2);\n}",
+    "options": [
+      "13",
+      "34",
+      "14",
+      "21"
+    ],
+    "answer": 3,
+    "explain": "Diqqat: fib(0)=1, fib(1)=1! Qator: 1, 1, 2, 3, 5, 8, 13, 21 ⇒ fib(7) = 21! (Rasmdagi 34 xato!)"
+  },
+  {
+    "id": "cpp_t22",
+    "topic": "Satrlar (2025)",
+    "points": 3,
+    "q": "Natijani aniqlang.\nchar s[] = \"Real Madrid Real Madrid\";\nchar c = 'a'; int k = 0;\nfor (int i = 0; i < strlen(s); i++)\n  if (s[i] != 'c') k++;\ncout << k;",
+    "options": [
+      "c",
+      "24",
+      "23",
+      "0"
+    ],
+    "answer": 2,
+    "explain": "Diqqat: if ichida o‘zgaruvchi c emas, 'c' harfi turibdi! Satr uzunligi 23 va unda 'c' yo‘q → k = 23."
+  },
+  {
+    "id": "cpp_t23",
+    "topic": "Fayllar (2025)",
+    "points": 3,
+    "q": "Quyidagi fayl rejimlaridan qaysi biri faqat yozish uchun ishlatiladi?",
+    "options": [
+      "ios::in",
+      "ios::app",
+      "ios::binary",
+      "ios::out"
+    ],
+    "answer": 3,
+    "explain": "ios::in — o‘qish, ios::out — yozish, ios::app — oxiriga qo‘shish, ios::binary — ikkilik."
+  },
+  {
+    "id": "cpp_t24",
+    "topic": "Fayllar (2025)",
+    "points": 3,
+    "q": "Fayllarni ochishning \"rb\" rejimi vazifasi qanday?",
+    "options": [
+      "Ikkilik faylini oxiriga qo‘shish uchun ochadi",
+      "Fayl davomiga qo‘shish uchun ochadi",
+      "Faylni o‘qish va yozish uchun ochadi",
+      "Ikkilik faylini o‘qish uchun ochadi"
+    ],
+    "answer": 3,
+    "explain": "r = read (o‘qish), b = binary (ikkilik)."
+  },
+  {
+    "id": "cpp_t25",
+    "topic": "Massiv / Ko‘rsatkich (2025)",
+    "points": 4,
+    "q": "Natija qanday bo‘ladi?\nint matrix[3][3] = {{1,2,3},{4,5,6},{7,8,9}};\nfor (int i = 0; i < 3; i++)\n  for (int j = 0; j < 3; j++)\n    cout << matrix[1][1] << \" \";",
+    "options": [
+      "4 5 6",
+      "2 5 8",
+      "1 2 3 4 5 6 7 8 9",
+      "5 5 5 5 5 5 5 5 5"
+    ],
+    "answer": 3,
+    "explain": "matrix[1][1] = 5 va ikki sikl 3×3 = 9 marta aylanadi → 5 5 5 5 5 5 5 5 5."
+  },
+  {
+    "id": "cpp_t26",
+    "topic": "Funksiyalar (2025)",
+    "points": 2,
+    "q": "Rekursiv funksiyada oxirgi holat (base case) nima uchun muhim?",
+    "options": [
+      "Rekursiyani to‘xtatish uchun",
+      "Funksiyaning qiymatini o‘zgartirish uchun",
+      "Rekursiyani boshlash uchun",
+      "Funksiyani qayta yozish uchun"
+    ],
+    "answer": 0,
+    "explain": "Base case bo‘lmasa funksiya cheksiz chaqirilib stack overflow beradi."
+  },
+  {
+    "id": "cpp_t27",
+    "topic": "Shart operatori (2025)",
+    "points": 2,
+    "q": "Natija nima?\nint x, y;\nx = 12;\nif (x = 10) y = x + 1; else y = x - 2;\ncout << \"\\n y=\" << y << endl;",
+    "options": [
+      "y=11",
+      "y=2",
+      "y=1",
+      "y=0"
+    ],
+    "answer": 0,
+    "explain": "x=10 o‘zlashtirish (== emas!). Natija 10 (rost) ⇒ y = 10 + 1 = 11."
+  },
+  {
+    "id": "cpp_t28",
+    "topic": "Massiv / Ko‘rsatkich (2025)",
+    "points": 4,
+    "q": "Natija qanday bo‘ladi?\nint matrix[3][3] = {{1,2,3},{4,5,6},{7,8,9}};\nfor (int i = 0; i < 3; i++)\n  for (int j = 0; j < 3; j++)\n    cout << matrix[2][2] << \" \";",
+    "options": [
+      "9 9 9 9 9 9 9 9 (8 marta)",
+      "9 9 9 9 9 9 9 9 9 (9 marta)",
+      "1 2 3 4 5 6 7 8 9",
+      "9 9 9"
+    ],
+    "answer": 1,
+    "explain": "matrix[2][2] = 9, 3×3 = 9 marta chop etiladi."
+  },
+  {
+    "id": "cpp_t29",
+    "topic": "Satrlar (2025)",
+    "points": 3,
+    "q": "Natijani aniqlang.\nstring str = \"Iltimos shoshmasdan javob bering!\";\nif (str.empty()) { cout << \"Satr bo'sh.\" << endl; }\ncout << str;",
+    "options": [
+      "Hech narsa chiqmaydi",
+      "Iltimos shoshmasdan javob bering!",
+      "Satr bo'sh. Iltimos shoshmasdan javob bering!",
+      "Satr bo'sh."
+    ],
+    "answer": 1,
+    "explain": "str bo‘sh emas (empty() = false) → faqat str matni chiqadi."
+  },
+  {
+    "id": "cpp_t30",
+    "topic": "Satrlar (2025)",
+    "points": 3,
+    "q": "string tipidagi satrlarda length() funksiyasi vazifasi nima?",
+    "options": [
+      "Satrning uzunligini aniqlaydi",
+      "Satrni boshqa satrga almashtiradi",
+      "Satrning belgilangan qismini o‘chiradi",
+      "Satrning oxiridan belgi qo‘shadi"
+    ],
+    "answer": 0,
+    "explain": "str.length() satrdagi belgilar sonini qaytaradi."
+  },
+  {
+    "id": "cpp_t31",
+    "topic": "Funksiyalar (2025)",
+    "points": 4,
+    "q": "Natijani aniqlang.\nint get(int n) {\n  return n < 2 ? n : get(n - 1) + get(n - 2);\n}\nint main() { int n = 8; cout << get(n); }",
+    "options": [
+      "22",
+      "23",
+      "21",
+      "0"
+    ],
+    "answer": 2,
+    "explain": "0, 1, 1, 2, 3, 5, 8, 13, 21 ⇒ get(8) = 21."
+  },
+  {
+    "id": "cpp_t32",
+    "topic": "Fayllar (2025)",
+    "points": 3,
+    "q": "Faylni binar rejimda ochish uchun qaysi rejim ishlatiladi?",
+    "options": [
+      "ios::out",
+      "ios::app",
+      "ios::binary",
+      "ios::in"
+    ],
+    "answer": 2,
+    "explain": "ios::binary ikkilik fayl rejimini yoqadi."
+  },
+  {
+    "id": "cpp_t33",
+    "topic": "Fayllar (2025)",
+    "points": 3,
+    "q": "Fayllarni ochishning \"ab\" rejimi vazifasi qanday?",
+    "options": [
+      "Ikkilik faylini oxiriga qo‘shish uchun ochadi",
+      "Ikkilik faylini o‘qish uchun ochadi",
+      "Ikkilik faylini yozish uchun hosil qiladi",
+      "Fayl davomiga qo‘shish uchun ochadi"
+    ],
+    "answer": 0,
+    "explain": "a = append (oxiriga qo‘shish), b = binary (ikkilik)."
+  },
+  {
+    "id": "cpp_t34",
+    "topic": "Operatorlar (2025)",
+    "points": 2,
+    "q": "Natijada ekranga nima chiqadi?\nint x = 11;\n--x;\ncout << x++;",
+    "options": [
+      "12",
+      "10",
+      "1",
+      "11"
+    ],
+    "answer": 1,
+    "explain": "--x dan keyin x = 10. Postfiks x++ avval 10 chiqaradi, keyin x ni 11 qiladi."
+  },
+  {
+    "id": "cpp_t35",
+    "topic": "Operatorlar (2025)",
+    "points": 2,
+    "q": "Natija nima?\nint x = 1, y = 3;\nif (--x || ++y) y += 3;\ncout << \"\\n x=\" << x << endl;",
+    "options": [
+      "x=0",
+      "x=1",
+      "x+y=7",
+      "x+y=6"
+    ],
+    "answer": 0,
+    "explain": "--x operatori x qiymatini 0 ga tushiradi. Ekranga x=0 chiqadi."
+  },
+  {
+    "id": "cpp_t36",
+    "topic": "Ma’lumot turlari (2025)",
+    "points": 2,
+    "q": "int x; deb tavsiflangan x o‘zgaruvchisi odatda necha bayt xotirani egallaydi?",
+    "options": [
+      "32",
+      "4",
+      "2",
+      "64"
+    ],
+    "answer": 1,
+    "explain": "32/64-bitli zamonaviy C++ kompilyatorlarida int = 4 bayt (32 bit)."
+  },
+  {
+    "id": "cpp_t37",
+    "topic": "Funksiyalar (2025)",
+    "points": 2,
+    "q": "Quyidagi kodda qanday xato mavjud?\nint add(int a, int b) { return a + b; }\nint main() {\n  cout << add(5);\n  return 0;\n}",
+    "options": [
+      "Funksiya hech qanday qiymat qaytarmaydi",
+      "Funksiyani chaqirganda parametrlar soni noto‘g‘ri berilgan",
+      "Xato yo‘q",
+      "Funksiya prototipi mavjud emas"
+    ],
+    "answer": 1,
+    "explain": "add() 2 ta parametr (a va b) kutadi, lekin faqat bitta (5) uzatilgan."
+  },
+  {
+    "id": "cpp_b1_1",
+    "topic": "Rekursiya",
+    "q": "Quyidagi dastur qismiga n soniga 9 kiritilsa dastur natijasini toping?\nint fib(int n) {\n  if (n == 0 || n == 1) return 1;\n  return fib(n - 1) + fib(n - 2);\n}\nint main() {\n  int n; cin >> n;\n  cout << fib(n) << endl;\n}",
+    "options": [
+      "21",
+      "55",
+      "34",
+      "61"
+    ],
+    "answer": 1,
+    "explain": "Bazaviy holat: fib(0)=1, fib(1)=1. Ketma-ketlik: fib(2)=2, fib(3)=3, fib(4)=5, fib(5)=8, fib(6)=13, fib(7)=21, fib(8)=34, fib(9)=55. (photo_1)"
+  },
+  {
+    "id": "cpp_b1_2",
+    "topic": "Sikllar",
+    "q": "Dastur qismi bajarilgandan so'ng y o'zgaruvchining qiymatini aniqlang:\nint x=3, y=0;\nwhile ( y<=17 )\n  y=2*(x++)-1;",
+    "options": [
+      "7",
+      "9",
+      "6",
+      "19"
+    ],
+    "answer": 3,
+    "explain": "Postfiks x++ avval eski qiymatni ishlatib, keyin oshiradi: x=3->y=5, x=4->y=7, ..., x=9->y=17 (17<=17 rost, sikl yana bir marta bajariladi), x=10->y=19. 19<=17 yolg'on, sikl tugaydi. Natija: 19. (photo_2)"
+  },
+  {
+    "id": "cpp_b1_3",
+    "topic": "Ko'rsatkichlar",
+    "q": "Quyidagi dastur qismi bajarilgandan so'ng qanday natija chop etiladi?\nint main() {\n  float * x = new float;\n  // x ko'rsatgichi 0x100400700 xotira adresini ko'rsatib turibdi deb hisoblaylik\n  cout << x << \"\\n\" << x+3 << endl;\n  return 0;\n}",
+    "options": [
+      "0x100400700\n0x10040070C",
+      "0x100400700\n0x1004007C0",
+      "0x100400700\n0x100400703",
+      "0x100400700\n0x100400712"
+    ],
+    "answer": 0,
+    "explain": "sizeof(float) = 4 bayt. x + 3 manzilni 3 * 4 = 12 baytga siljitadi. 16-lik sanoq sistemasida 12 = 0xC. Demak: 0x100400700 + 0xC = 0x10040070C. (photo_16)"
+  },
+  {
+    "id": "cpp_b1_4",
+    "topic": "Massivlar (2D)",
+    "q": "Quyidagi dastur qismi natijasini toping:\nint a[3][3] = {2, 1, 5, 7, 8, 0, 4, 6, 3}, m, n, mx;\na[0][0]; n = 3; m = 3; mx = 0;\nfor (int i = 0; i < n; i++)\n  for (int j = 0; j < m; j++)\n    mx += a[i][j];\ncout << mx << endl;",
+    "options": [
+      "32",
+      "35",
+      "36",
+      "27"
+    ],
+    "answer": 2,
+    "explain": "Barcha elementlar yig'indisi: 2 + 1 + 5 + 7 + 8 + 0 + 4 + 6 + 3 = 36. a[0][0]; ifodasi hech qanday o'zgarish qilmaydi. (photo_18, 5-savol)"
+  },
+  {
+    "id": "cpp_b1_5",
+    "topic": "Funksiyaga ko'rsatkich",
+    "q": "Quyidagi dastur natijasini toping:\nint foo(int x, int y) { return y - x; }\ndouble foo(double x, double y) { return x + y; }\nint main() {\n  setlocale(0, \"\");\n  double (*ptr)(double, double);\n  ptr = foo;\n  cout << ptr(1.1, 11.1);\n}",
+    "options": [
+      "10",
+      "12.2",
+      "11.2",
+      "10.0"
+    ],
+    "answer": 1,
+    "explain": "ptr turi double (*)(double, double) bo'lgani uchun double foo(double, double) yuklangan funksiyasi tanlanadi: 1.1 + 11.1 = 12.2. Eslatma: setlocale(0, \"\") C funksiyalariga ta'sir qiladi, std::cout esa klassik lokal bilan nuqta (12.2) chiqaradi. (photo_18, 6-savol)"
+  },
+  {
+    "id": "cpp_b1_6",
+    "topic": "Ko'rsatkichlar",
+    "q": "Quyidagi dastur natijasini toping:\nint f[20], i;\nint *p;\nfor (i = 0; i < 20; i++)\n  f[i] = i + 1;\np = &f[2];\ncout << *p;",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "answer": 3,
+    "explain": "f[0]=1, f[1]=2, f[2]=3, ... p ko'rsatkichi f[2] manzilini saqlaydi, *p esa 3 ga teng. (Daftarda &f[2] o'rniga qisqartirib &[2] yozilgan.) (photo_18, 7-savol)"
+  },
+  {
+    "id": "cpp_b1_7",
+    "topic": "Funksiyaga ko'rsatkich",
+    "q": "Quyidagi dastur natijasini toping (daftardagi yozuvdan tiklangan ko'rinish):\nint summa(int a, int b) { return a + b; }\ndouble summa(double a, double b) { return a - b; }\nint main() {\n  int (*yigindi)(int, int) = summa;\n  cout << yigindi(13.3, 8.7);\n  return 0;\n}",
+    "options": [
+      "22",
+      "4.6",
+      "21",
+      "5"
+    ],
+    "answer": 2,
+    "explain": "yigindi turi int (*)(int, int) bo'lgani uchun int summa(int, int) tanlanadi. 13.3 -> 13 va 8.7 -> 8 ga kesiladi: 13 + 8 = 21. Eslatma: photo_19 (1-savol) da qo'lyozmada sintaksis qisqartirilib 'int (*yigindi(13.3, 8.7));' deb yozilgan, asl holicha kompilyatsiya bo'lmaydi."
+  },
+  {
+    "id": "cpp_b1_8",
+    "topic": "Ko'rsatkichlar",
+    "q": "Quyidagi dastur qismi natijasini toping:\nint *a, b;\na = &b; b = 11; (*a)--;\ncout << b;",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "9"
+    ],
+    "answer": 0,
+    "explain": "a ko'rsatkichi b o'zgaruvchisi manzilini saqlaydi. (*a)-- amali b ning qiymatini 1 ga kamaytiradi: 11 - 1 = 10. (photo_19, 2-savol)"
+  },
+  {
+    "id": "cpp_b1_10",
+    "topic": "Funksiyalar",
+    "q": "Quyidagi dastur natijasini toping:\nint f1(int x1, int x2) { return x1 + x2; }\nint main() {\n  int a = 7, k = 1;\n  k = f1(a, k);\n  cout << a << \" \" << k;\n}",
+    "options": [
+      "8 7",
+      "7 8",
+      "8 8",
+      "7 1"
+    ],
+    "answer": 1,
+    "explain": "Argumentlar qiymat bo'yicha uzatiladi. f1(7, 1) = 8 qaytaradi va k ga yoziladi, a esa 7 bo'lib qoladi. Ekranga '7 8' chiqadi. (photo_19, 4-savol)"
+  },
+  {
+    "id": "cpp_b1_11",
+    "topic": "Ko'rsatkichlar",
+    "q": "Qaysi amal ko'rsatkichda saqlangan manzil bo'yicha yozilgan qiymatni olishga yordam beradi?",
+    "options": [
+      "&",
+      "->",
+      "*",
+      "::"
+    ],
+    "answer": 2,
+    "explain": "* (bilvosita murojaat / dereference) operatori ko'rsatkich ko'rsatayotgan manzildagi qiymatni oladi. & esa manzilni olish uchun ishlatiladi. (photo_20, 21-savol)"
+  },
+  {
+    "id": "cpp_b1_12",
+    "topic": "Ko'rsatkichlar",
+    "q": "Turli dastur obyektlarining manzillarini qiymat sifatida saqlaydigan maxsus turdagi o'zgaruvchilar ... deb ataladi.",
+    "options": [
+      "Massivlar",
+      "Ko'rsatkichlar",
+      "Havolalar",
+      "Funksiyalar"
+    ],
+    "answer": 1,
+    "explain": "Xotira manzillarini qiymat sifatida saqlaydigan o'zgaruvchilar ko'rsatkichlar (pointers) deb ataladi. (photo_20, 22-savol)"
+  },
+  {
+    "id": "cpp_b1_13",
+    "topic": "Dinamik xotira",
+    "q": "Dinamik massiv nima?",
+    "options": [
+      "Hajmi kompilyatsiya vaqtida qat'iy belgilanadigan massiv",
+      "Faqat char tipidagi elementlarni saqlaydigan massiv",
+      "Hajmi dastur bajarilish vaqtida (runtime) aniqlanadigan va o'zgartiriladigan massiv",
+      "Faqat const qiymatlarni saqlaydigan massiv"
+    ],
+    "answer": 2,
+    "explain": "Dinamik massiv heap xotirada new operatori bilan yaratiladi va uning hajmi dastur ishlash vaqtida (runtime) aniqlanadi hamda o'zgartirilishi mumkin. (photo_20, 23-savol)"
+  },
+  {
+    "id": "cpp_b1_14",
+    "topic": "Dinamik xotira",
+    "q": "Qaysi operator dinamik xotirani bo'shatadi?",
+    "options": [
+      "delete",
+      "new",
+      "erase",
+      "remove"
+    ],
+    "answer": 0,
+    "explain": "C++ da new bilan ajratilgan dinamik xotira delete (massivlar uchun delete[]) operatori bilan bo'shatiladi. (photo_20, 24-savol)"
+  },
+  {
+    "id": "cpp_b1_15",
+    "topic": "Dinamik xotira",
+    "q": "Qaysi javobda 2 o'lchovli dinamik massiv to'g'ri e'lon qilingan?",
+    "options": [
+      "double *mass = new double[n][n];",
+      "double **mass = new double[n];",
+      "double mass = new double**[n];",
+      "double **mass; cin >> n;\nmass = new double*[n];\nfor (int i = 0; i < n; i++)\n  mass[i] = new double[n];"
+    ],
+    "answer": 3,
+    "explain": "2D dinamik massiv avval double* turidagi ko'rsatkichlar massivini (new double*[n]) ajratadi, so'ng har bir satr uchun alohida new double[n] ajratiladi. (photo_20, 25-savol)"
+  },
+  {
+    "id": "cpp_b1_16",
+    "topic": "Ko'rsatkichlar",
+    "q": "C++ dasturlash tilida ko'rsatkichni (pointer) e'lon qilish uchun qaysi belgi ishlatiladi?",
+    "options": [
+      "&",
+      "*",
+      "#",
+      "@"
+    ],
+    "answer": 1,
+    "explain": "Ko'rsatkich e'lon qilishda tipdan keyin * belgisi yoziladi, masalan: int *p;. (photo_20, 26-savol)"
+  },
+  {
+    "id": "cpp_b1_17",
+    "topic": "Funksiyalarni qayta yuklash",
+    "q": "Quyidagi dastur natijasini toping:\nint avg(float a, float b) { return (a + b) / 2; }\nint avg(int a, int b) { return a + b; }\nint main() {\n  int a = 30;\n  int b = 25;\n  cout << avg(a, b) << endl;\n}",
+    "options": [
+      "27",
+      "27.5",
+      "55",
+      "5"
+    ],
+    "answer": 2,
+    "explain": "a va b int turida bo'lgani uchun int avg(int, int) chaqiriladi va a + b = 30 + 25 = 55 qaytadi. (photo_21, 17-savol)"
+  },
+  {
+    "id": "cpp_b1_18",
+    "topic": "Funksiyalarni qayta yuklash",
+    "q": "Quyidagi dastur natijasini toping:\nint avg(float a, float b) { return (a + b) / 4; }\nint avg(int a, int b) { return a + b; }\nint main() {\n  float a = 10;\n  float b = 9;\n  cout << avg(a, b) << endl;\n}",
+    "options": [
+      "4",
+      "4.75",
+      "19",
+      "5"
+    ],
+    "answer": 0,
+    "explain": "a va b float bo'lgani uchun int avg(float, float) chaqiriladi. (10 + 9) / 4 = 4.75, lekin funksiyaning qaytarish tipi int bo'lgani uchun kasr qism kesiladi va 4 qaytadi! (Daftarda xato tarzda 4,75 deb yozilgan.) (photo_21, 18-savol)"
+  },
+  {
+    "id": "cpp_b1_19",
+    "topic": "Massivlar",
+    "q": "C++ da yozilgan quyidagi javoblardan qaysi birida massivning 3-elementiga murojaat qilinadi (massivning o'lchami 7)?",
+    "options": [
+      "mass[3]",
+      "mass[2]",
+      "mass[1]",
+      "mass[4]"
+    ],
+    "answer": 1,
+    "explain": "C++ da indekslash 0 dan boshlanadi: 1-element mass[0], 2-element mass[1], 3-element mass[2]. (photo_21, 19-savol)"
+  },
+  {
+    "id": "cpp_b1_20",
+    "topic": "Dinamik xotira",
+    "q": "Dinamik xotirani ajratish uchun qaysi operator ishlatiladi?",
+    "options": [
+      "delete",
+      "alloc",
+      "create",
+      "new"
+    ],
+    "answer": 3,
+    "explain": "C++ da heap dan dinamik xotira ajratish uchun new operatori ishlatiladi. (photo_21, 20-savol)"
+  },
+  {
+    "id": "cpp_b1_21",
+    "topic": "Funksiyalarni qayta yuklash",
+    "q": "Quyidagi dastur natijasini toping:\nint avg(float a, float b) { return (a + b) / 3; }\nint avg(int a, int b) { return a + b; }\nint main() {\n  float a = 30;\n  float b = 25;\n  cout << avg(a, b) << endl;\n}",
+    "options": [
+      "18.33",
+      "55",
+      "18",
+      "27"
+    ],
+    "answer": 2,
+    "explain": "a va b float bo'lgani uchun int avg(float, float) chaqiriladi: (30 + 25) / 3 = 18.333..., int qaytarish tipiga kesilib 18 chiqadi. (photo_22, 13-savol)"
+  },
+  {
+    "id": "cpp_b1_22",
+    "topic": "Funksiyalar va sikllar",
+    "q": "Dastur natijasini toping:\nint funk(int a) { return --a; }\nint main() {\n  int x = 25;\n  do\n    x = funk(x);\n  while (x >= 25);\n  cout << x;\n}",
+    "options": [
+      "25",
+      "24",
+      "23",
+      "Cheksiz sikl"
+    ],
+    "answer": 1,
+    "explain": "funk(25) prefiks --a bilan 24 qaytaradi, x = 24 bo'ladi. 24 >= 25 yolg'on, sikl tugaydi va 24 chop etiladi. (photo_22, 14-savol)"
+  },
+  {
+    "id": "cpp_b1_23",
+    "topic": "Funksiyalar va sikllar",
+    "q": "Dastur natijasini toping:\nint funk(int x) { return ++x; }\nint main() {\n  int a, y = 4;\n  do\n    a = funk(y);\n  while (a < 5);\n  cout << a;\n}",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "Cheksiz sikl"
+    ],
+    "answer": 2,
+    "explain": "y = 4. funk(4) prefiks ++x orqali 5 qaytaradi, a = 5. 5 < 5 yolg'on, sikl to'xtaydi va 5 chop etiladi. (photo_22, 15-savol)"
+  },
+  {
+    "id": "cpp_b1_24",
+    "topic": "Funksiyalar va sikllar",
+    "q": "Dastur natijasini toping:\nint funk(int x) { return ++x; }\nint main() {\n  int a, y = 14;\n  do\n    a = funk(y);\n  while (a < 10);\n  cout << a;\n}",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "10"
+    ],
+    "answer": 1,
+    "explain": "y = 14. funk(14) prefiks ++x orqali 15 qaytaradi, a = 15. 15 < 10 yolg'on, sikl to'xtaydi va 15 chop etiladi. (photo_22, 16-savol)"
+  },
+  {
+    "id": "cpp_b1_25",
+    "topic": "Funksiyalar",
+    "q": "Quyidagi funksiya nima vazifa bajaradi?\nint multiply(int a, int b) {\n  cout << a * b;\n}",
+    "options": [
+      "Ikkita butun sonning ko'paytmasini ekranga chiqaradi",
+      "Ikkita butun sonning yig'indisini qaytaradi",
+      "a ni b-darajaga ko'taradi",
+      "Ikkita haqiqiy sonning bo'linmasini chiqaradi"
+    ],
+    "answer": 0,
+    "explain": "Funksiya a * b ni ekranga chiqaradi. Izoh: qaytarish tipi int bo'lib turib return yozilmagan (agar qaytarilgan qiymat ishlatilsa UB/ogohlantirish beradi, aslida void bo'lishi kerak). (photo_23, yuqori qism)"
+  },
+  {
+    "id": "cpp_b1_26",
+    "topic": "Funksiyalar va sikllar",
+    "q": "Quyidagi dastur qismi natijasini aniqlang:\nint funk(int x) { return x++; }\nint main() {\n  int a, y = 3;\n  do {\n    cout << a;\n    a = funk(y);\n  } while (a < 5);\n}",
+    "options": [
+      "34",
+      "345",
+      "Sikl to'xtamasdan takrorlanadi",
+      "5"
+    ],
+    "answer": 2,
+    "explain": "funk(y) qiymat bo'yicha uzatiladi va postfiks x++ eski qiymat 3 ni qaytaradi. Har safar a = 3 bo'lib qoladi, 3 < 5 doimo rost bo'lgani uchun cheksiz sikl yuzaga keladi. (Shuningdek, birinchi iteratsiyada a boshlang'ich qiymatsiz chop etilgan.) (photo_23, 10-savol)"
+  },
+  {
+    "id": "cpp_b1_27",
+    "topic": "Funksiyalar va tiplar",
+    "q": "Quyidagi funksiya qanday qiymat qaytaradi?\nint divide(int a, int b) {\n  return (float)a / b;\n}",
+    "options": [
+      "Bo'lish natijasini haqiqiy son (float) sifatida qaytaradi",
+      "Bo'lish natijasini butun son (int) ko'rinishida qaytaradi (kasr qism kesiladi)",
+      "Bo'lish qoldig'ini qaytaradi",
+      "Kompilyatsiya xatosi beradi"
+    ],
+    "answer": 1,
+    "explain": "(float)a / b ifodasi float natija bersa ham, funksiyaning qaytarish tipi int bo'lgani uchun natija int ga o'tkazilib (kasr qism kesilib) qaytariladi! (Daftarda xato tarzda 'haqiqiy son sifatida' deb yozilgan.) (photo_24, 4-savol)"
+  },
+  {
+    "id": "cpp_b1_28",
+    "topic": "Funksiyalar",
+    "q": "Quyidagi dastur qismida qanday xato mavjud?\nvoid display() {\n  return 10;\n}",
+    "options": [
+      "display nomini ishlatish mumkin emas",
+      "10 sonini float sifatida yozish kerak",
+      "void tipidagi funksiya qiymat qaytara olmaydi",
+      "Xato mavjud emas"
+    ],
+    "answer": 2,
+    "explain": "void qaytarish tipiga ega funksiya qiymat qaytara olmaydi; return 10; kompilyatsiya xatosini keltirib chiqaradi. (photo_24, 5-savol)"
+  },
+  {
+    "id": "cpp_b1_29",
+    "topic": "Funksiyalar",
+    "q": "void tipidagi misol() nomli funksiya qanday chaqiriladi?",
+    "options": [
+      "int x = misol();",
+      "void misol();",
+      "cout << misol();",
+      "misol();"
+    ],
+    "answer": 3,
+    "explain": "void funksiya qiymat qaytarmagani uchun uni shunchaki nomi va qavslari bilan chaqirish kerak: misol();. (photo_24, 6-savol)"
+  },
+  {
+    "id": "cpp_b1_30",
+    "topic": "Rekursiya",
+    "q": "Rekursiv funksiyada oxirgi holat (base case) nima uchun kerak?",
+    "options": [
+      "Rekursiyani to'xtatish uchun",
+      "Dasturni tezroq kompilyatsiya qilish uchun",
+      "Dinamik xotira ajratish uchun",
+      "O'zgaruvchini global qilish uchun"
+    ],
+    "answer": 0,
+    "explain": "Base case rekursiv chaqiruvlar zanjirini to'xtatib, stack overflow oldini oladi. (photo_24, 7-savol)"
+  },
+  {
+    "id": "cpp_b1_31",
+    "topic": "Funksiyalar",
+    "q": "Funksiya nima?",
+    "options": [
+      "Faqat sonlarni saqlaydigan o'zgaruvchi",
+      "Ma'lum bir vazifani bajaruvchi dastur kodining bir qismi",
+      "Xotira manzilini saqlaydigan ko'rsatkich",
+      "Ma'lumotlarni tartiblash operatori"
+    ],
+    "answer": 1,
+    "explain": "Funksiya — ma'lum bir vazifani bajaruvchi nomlangan va qayta chaqirish mumkin bo'lgan kod bloki. (photo_24, 8-savol)"
+  },
+  {
+    "id": "cpp_b1_32",
+    "topic": "Massivlar",
+    "q": "Quyidagi dastur qismi bajarilgandan so'ng qanday natija chop etiladi?\nint sum = 0;\nint array[] = {0, 1, 2, 3, 4, 5, 6, 7, 4};\nint N = sizeof(array) / sizeof(array[0]);\nfor (int i = 0; i < N; i++)\n  sum += array[i];\ncout << sum << endl;",
+    "options": [
+      "28",
+      "29",
+      "32",
+      "36"
+    ],
+    "answer": 2,
+    "explain": "Elementlar yig'indisi: 0 + 1 + 2 + 3 + 4 + 5 + 6 + 7 + 4 = 28 + 4 = 32. (Daftarda photo_25 da 29 deb yozilgan — agar oxirgi element 1 bo'lganida 29 bo'lar edi, lekin photo_26 da aniq 4 yozilgan.)"
+  },
+  {
+    "id": "cpp_b1_33",
+    "topic": "Satrlar",
+    "q": "Quyidagilardan qaysi biri C-satrni bo'shliqlar bilan to'g'ri kiritish qatori?",
+    "options": [
+      "char matn[15]; cin >> matn[15];",
+      "char matn[15]; cin.getline(matn, 15);",
+      "int matn[15]; cin.getline(matn, 15);",
+      "char matn; getline(cin, matn);"
+    ],
+    "answer": 1,
+    "explain": "char massiv uchun cin.getline(matn, 15); 14 tagacha belgi va '\\0' terminatorini xavfsiz o'qiydi. (photo_25, 9-savol)"
+  },
+  {
+    "id": "cpp_b1_34",
+    "topic": "Funksiyalar",
+    "q": "Quyidagi funksiya qanday qiymat qaytaradi?\nint func(int a, int b) {\n  return a + b;\n}",
+    "options": [
+      "Parametrlarning ko'paytmasini qaytaradi",
+      "Parametrlarning farqini qaytaradi",
+      "Hech narsa qaytarmaydi",
+      "Parametrlarning yig'indisini qaytaradi"
+    ],
+    "answer": 3,
+    "explain": "return a + b; ikkita int parametrning yig'indisini qaytaradi. (photo_25, 13-bo'lim 1-savol)"
+  },
+  {
+    "id": "cpp_b1_35",
+    "topic": "Rekursiya",
+    "q": "Rekursiv funksiya nima?",
+    "options": [
+      "O'z-o'zini chaqiruvchi funksiya",
+      "Parametrsiz funksiya",
+      "Qiymat qaytarmaydigan funksiya",
+      "Faqat main() ichida e'lon qilinadigan funksiya"
+    ],
+    "answer": 0,
+    "explain": "O'z tanasida o'zini (bevosita yoki bilvosita) chaqiradigan funksiya rekursiv funksiya deyiladi. (photo_25, 13-bo'lim 2-savol)"
+  },
+  {
+    "id": "cpp_b1_36",
+    "topic": "Funksiyalar",
+    "q": "Quyidagi dastur qismida qanday xato mavjud?\nint add(int a, int b) { return a + b; }\nint main() {\n  cout << add(5);\n  return 0;\n}",
+    "options": [
+      "add funksiyasida return ortiqcha",
+      "main() da return 0; yozilmasligi kerak",
+      "Funksiyani chaqirganda parametrlar soni noto'g'ri berilgan",
+      "Xato yo'q, 5 chop etiladi"
+    ],
+    "answer": 2,
+    "explain": "add funksiyasi 2 ta int parametr kutadi (default qiymat yo'q), lekin chaqiruvda faqat 1 ta argument berilgan — kompilyatsiya xatosi. (photo_25, 13-bo'lim 3-savol; javob photo_24 tepasida)"
+  },
+  {
+    "id": "cpp_b1_37",
+    "topic": "Massivlar",
+    "q": "Qaysi javobda juft indeksli massiv elementlarining indekslari ko'paytmasini topish qism dasturi keltirilgan?",
+    "options": [
+      "int p = 1;\nfor (int i = 0; i < n; i++) {\n  if (i % 2 == 0) p *= i;\n}\ncout << \"answer \" << p << endl;",
+      "int p = 1;\nfor (int i = 0; i < n; i++) {\n  if (a[i] % 2 == 0) p *= a[i];\n}\ncout << \"answer \" << p << endl;",
+      "int p = 1;\nfor (int i = 0; i < n; i++) {\n  if (i % 2 == 0) p += i;\n}\ncout << \"answer \" << p << endl;",
+      "int p = 1;\nfor (int i = 0; i < n; i++) {\n  if (i % 2 != 0) p *= i;\n}\ncout << \"answer \" << p << endl;"
+    ],
+    "answer": 0,
+    "explain": "i % 2 == 0 juft indekslarni tanlaydi va p *= i indekslarni ko'paytiradi. (Izoh: i=0 dan boshlangani uchun 0%2==0 sababli amalda p natijasi doim 0 chiqadi.) (photo_26, 5-savol)"
+  },
+  {
+    "id": "cpp_b1_38",
+    "topic": "Massivlar",
+    "q": "Massivning modul bo'yicha minimal elementining indeksini topish dasturini ko'rsating:",
+    "options": [
+      "int imin = 0;\nfor (int i = 1; i < n; i++) {\n  if (abs(a[imin]) < abs(a[i]))\n    imin = i;\n}\ncout << \"imin: \" << imin << endl;",
+      "int imin = 0;\nfor (int i = 1; i < n; i++) {\n  if (abs(a[imin]) > abs(a[i]))\n    imin = i;\n}\ncout << \"imin: \" << imin << endl;",
+      "int imin = 0;\nfor (int i = 1; i < n; i++) {\n  if (a[imin] > a[i])\n    imin = i;\n}\ncout << \"imin: \" << imin << endl;",
+      "int imin = 0;\nfor (int i = 1; i < n; i++) {\n  if (abs(a[imin]) > abs(a[i]))\n    imin = a[i];\n}\ncout << \"imin: \" << imin << endl;"
+    ],
+    "answer": 1,
+    "explain": "abs(a[imin]) > abs(a[i]) sharti kichikroq absolut qiymat topilganda imin ni shu indeksga yangilaydi. (photo_26, 6-savol)"
+  },
+  {
+    "id": "cpp_b1_39",
+    "topic": "Massivlar",
+    "q": "Massivning eng katta elementining indeksini topish qism dasturini toping:",
+    "options": [
+      "int max = 0; int n; cin >> n;\nfor (int i = 1; i < n; i++) {\n  if (a[i] < a[max])\n    max = i;\n}\ncout << \"max: \" << max << endl;",
+      "int max = 0; int n; cin >> n;\nfor (int i = 1; i < n; i++) {\n  if (a[i] > max)\n    max = i;\n}\ncout << \"max: \" << max << endl;",
+      "int max = 0; int n; cin >> n;\nfor (int i = 1; i < n; i++) {\n  if (a[i] > a[max])\n    max = i;\n}\ncout << \"max: \" << max << endl;",
+      "int max = 0; int n; cin >> n;\nfor (int i = 1; i < n; i++) {\n  if (a[i] > a[max])\n    max = a[i];\n}\ncout << \"max: \" << max << endl;"
+    ],
+    "answer": 2,
+    "explain": "a[i] > a[max] solishtirishi katta elementni topib, max o'zgaruvchisiga uning indeksini (i) yozadi. (Daftardagi eslatmada imax — indeks, max — element deb ajratib ko'rsatilgan.) (photo_26, 7-savol)"
+  },
+  {
+    "id": "cpp_b1_40",
+    "topic": "Massivlar",
+    "q": "Massivning manfiy va juft indeksli elementlari yig'indisini topish qism dasturi qaysi javobda to'g'ri berilgan?",
+    "options": [
+      "double sum = 0;\nfor (int i = 1; i < n; i += 2) {\n  if (a[i] < 0)\n    sum += a[i];\n}",
+      "double sum = 0;\nfor (int i = 0; i < n; i += 2) {\n  if (a[i] > 0)\n    sum += a[i];\n}",
+      "double sum = 0;\nfor (int i = 0; i < n; i++) {\n  if (a[i] < 0 && a[i] % 2 == 0)\n    sum += a[i];\n}",
+      "double sum = 0;\nfor (int i = 0; i < n; i += 2) {\n  if (a[i] < 0)\n    sum += a[i];\n}"
+    ],
+    "answer": 3,
+    "explain": "i = 0 dan i += 2 qadam bilan faqat juft indekslar ko'riladi, if (a[i] < 0) esa faqat manfiy elementlarni sum ga qo'shadi. (Daftarda if qatorida ortiqcha '}' yopilgan, bu to'g'rilangan ko'rinishi.) (photo_27, 2-savol)"
+  },
+  {
+    "id": "cpp_b1_41",
+    "topic": "Massivlar",
+    "q": "Qaysi javobda massivning eng kichik juft elementini topish va agar bunday element bo'lmasa oxirgi elementini chop etish uchun to'g'ri dastur qismi ko'rsatilgan?",
+    "options": [
+      "int imin = -1;\nfor (int i = 0; i < n; i++) {\n  if (!(a[i] % 2) && (imin == -1 || a[imin] > a[i]))\n    imin = i;\n}\nif (imin == -1)\n  cout << a[n - 1];\nelse\n  cout << a[imin] << endl;",
+      "int imin = -1;\nfor (int i = 0; i < n; i++) {\n  if ((a[i] % 2) && (imin == -1 || a[imin] > a[i]))\n    imin = i;\n}\nif (imin == -1)\n  cout << a[n - 1];\nelse\n  cout << a[imin] << endl;",
+      "int imin = -1;\nfor (int i = 0; i < n; i++) {\n  if (!(a[i] % 2) && a[imin] > a[i])\n    imin = i;\n}\nif (imin == -1)\n  cout << a[n - 1];\nelse\n  cout << a[imin] << endl;",
+      "int imin = -1;\nfor (int i = 0; i < n; i++) {\n  if (!(a[i] % 2) && (imin == -1 || a[imin] < a[i]))\n    imin = i;\n}\nif (imin == -1)\n  cout << a[n - 1];\nelse\n  cout << a[imin] << endl;"
+    ],
+    "answer": 0,
+    "explain": "!(a[i] % 2) juftlikni tekshiradi. Short-circuit (imin == -1 || a[imin] > a[i]) birinchi juft elementda a[-1] ga murojaat qilishdan saqlaydi. Juft element topilmasa oxirgi element a[n - 1] chop etiladi. (Daftarda cout dan keyin << tushib qolgan.) (photo_27, 3-savol)"
+  },
+  {
+    "id": "cpp_b1_42",
+    "topic": "Massivlar",
+    "q": "Toq indeksli massiv elementlarining indekslari ko'paytmasini topish dasturining qismi qaysi javobda to'g'ri keltirilgan?",
+    "options": [
+      "long res = 1;\nfor (unsigned int i = 0; i < ARR_SIZE; i += 2) {\n  res *= i;\n}\ncout << res << endl;",
+      "long res = 1;\nfor (unsigned int i = 1; i < ARR_SIZE; i += 2) {\n  res *= a[i];\n}\ncout << res << endl;",
+      "long res = 1;\nfor (unsigned int i = 1; i < ARR_SIZE; i += 2) {\n  res *= i;\n}\ncout << res << endl;",
+      "long res = 1;\nfor (unsigned int i = 1; i < ARR_SIZE; i += 2) {\n  res += i;\n}\ncout << res << endl;"
+    ],
+    "answer": 2,
+    "explain": "i = 1 dan i += 2 qadam bilan toq indekslar (1, 3, 5, ...) olinadi va res *= i ularning ko'paytmasini hisoblaydi. (photo_27, 4-savol)"
+  },
+  {
+    "id": "cpp_b2_1",
+    "topic": "Kutubxonalar va ma'lumot turlari",
+    "q": "Algebraik ifodalarni (masalan, pow, sqrt) hisoblash uchun qaysi kutubxonadan foydalaniladi?",
+    "options": [
+      "<iostream>",
+      "<cmath>",
+      "<cstdio>",
+      "<string>"
+    ],
+    "answer": 1,
+    "explain": "Matematik funksiyalar (pow, sqrt, sin, cos va h.k.) C++ tilida <cmath> kutubxonasida joylashgan."
+  },
+  {
+    "id": "cpp_b2_2",
+    "topic": "Kutubxonalar va ma'lumot turlari",
+    "q": "Butun sonli o'zgaruvchilarning kalit so'zlari to'g'ri keltirilgan qatorni toping:",
+    "options": [
+      "float, double, long double",
+      "char, string, bool",
+      "int, short, long, long long",
+      "void, auto, const"
+    ],
+    "answer": 2,
+    "explain": "int, short, long va long long C++ tilidagi butun sonli ma'lumot turlaridir."
+  },
+  {
+    "id": "cpp_b2_3",
+    "topic": "Kutubxonalar va ma'lumot turlari",
+    "q": "scanf() va printf() kiritish-chiqarish funksiyalari bilan ishlash uchun qaysi kutubxonani qo'shish kerak?",
+    "options": [
+      "<stdio.h> (yoki <cstdio>)",
+      "<cmath>",
+      "<conio.h>",
+      "<fstream>"
+    ],
+    "answer": 0,
+    "explain": "printf() va scanf() funksiyalari C standart kiritish-chiqarish kutubxonasi <stdio.h> (C++ da <cstdio>) ichida e'lon qilinadi."
+  },
+  {
+    "id": "cpp_b2_4",
+    "topic": "Kutubxonalar va ma'lumot turlari",
+    "q": "Standart 32/64-bitli tizimlarda 'int x;' o'zgaruvchisi xotiradan qancha joy egallaydi?",
+    "options": [
+      "1 bayt (8 bit)",
+      "2 bayt (16 bit)",
+      "4 bayt (32 bit)",
+      "8 bayt (64 bit)"
+    ],
+    "answer": 2,
+    "explain": "Odatiy Windows/Linux komplyatorlarida int tipi 4 bayt (32 bit) joy egallaydi."
+  },
+  {
+    "id": "cpp_b2_5",
+    "topic": "Kutubxonalar va ma'lumot turlari",
+    "q": "Standart tizimlarda 'float x;' o'zgaruvchisi xotirada qancha joy egallaydi?",
+    "options": [
+      "2 bayt",
+      "4 bayt",
+      "8 bayt",
+      "16 bayt"
+    ],
+    "answer": 1,
+    "explain": "IEEE 754 bitta aniqlikdagi float tipi 4 bayt (32 bit) xotira egallaydi."
+  },
+  {
+    "id": "cpp_b2_6",
+    "topic": "Kutubxonalar va ma'lumot turlari",
+    "q": "Quyidagi kod natijasini toping:\nint x = 52;\nshort int y = 7;\ndouble z = 8;\ncout << sizeof(int) << \" \" << sizeof(y) << \" \" << sizeof(z);",
+    "options": [
+      "4 4 8",
+      "2 2 4",
+      "4 2 8",
+      "8 2 8"
+    ],
+    "answer": 2,
+    "explain": "Standart C++ muhitlarida sizeof(int) = 4, sizeof(short int) = 2, sizeof(double) = 8 bayt."
+  },
+  {
+    "id": "cpp_b2_7",
+    "topic": "Kutubxonalar va ma'lumot turlari",
+    "q": "Quyidagi kod natijasini toping:\nfloat y = 7;\ndouble z = 8;\ncout << sizeof(y) << \" \" << sizeof(z);",
+    "options": [
+      "4 4",
+      "8 8",
+      "2 8",
+      "4 8"
+    ],
+    "answer": 3,
+    "explain": "float o'zgaruvchisi 4 bayt, double o'zgaruvchisi esa 8 bayt joy egallaydi."
+  },
+  {
+    "id": "cpp_b2_8",
+    "topic": "Kutubxonalar va ma'lumot turlari",
+    "q": "printf() funksiyasida ishorali butun sonlarni (masalan, %4d) chop etish uchun qanday format spetsifikatoridan foydalaniladi?",
+    "options": [
+      "%f yoki %lf",
+      "%d yoki %i",
+      "%c yoki %s",
+      "%u yoki %x"
+    ],
+    "answer": 1,
+    "explain": "Ishorali o'nlik butun sonlar (signed int) uchun %d yoki %i spetsifikatori ishlatiladi. %4d esa kamida 4 ta pozitsiya ajratadi."
+  },
+  {
+    "id": "cpp_b2_9",
+    "topic": "Kutubxonalar va ma'lumot turlari",
+    "q": "C++ tilida darajaga oshirish uchun qaysi funksiyadan foydalaniladi?",
+    "options": [
+      "exp()",
+      "pow()",
+      "sqrt()",
+      "abs()"
+    ],
+    "answer": 1,
+    "explain": "pow(a, b) funksiyasi a sonining b-darajasini hisoblaydi (<cmath> kutubxonasida)."
+  },
+  {
+    "id": "cpp_b2_10",
+    "topic": "Kutubxonalar va ma'lumot turlari",
+    "q": "Quyidagi qaysi qatorda C++ tilining kalit so'zlari (keywords) keltirilgan?",
+    "options": [
+      "printf, scanf, getch",
+      "decltype, const_cast, const",
+      "main, include, define",
+      "string, vector, cin"
+    ],
+    "answer": 1,
+    "explain": "decltype, const_cast va const C++ tilining kalit so'zlaridir; qolganlari kutubxona funksiyalari/turlari yoki preprotsessor direktivalari."
+  },
+  {
+    "id": "cpp_b2_11",
+    "topic": "Kutubxonalar va ma'lumot turlari",
+    "q": "C++ tilida ':' belgisi qanday nomlanadi?",
+    "options": [
+      "semicolon (nuqta-vergul)",
+      "colon (ikki nuqta)",
+      "comma (vergul)",
+      "apostrophe"
+    ],
+    "answer": 1,
+    "explain": "':' belgisi ingliz tilida 'colon' (ikki nuqta) deb ataladi; ';' esa 'semicolon'."
+  },
+  {
+    "id": "cpp_b2_12",
+    "topic": "Kutubxonalar va ma'lumot turlari",
+    "q": "Qaysi qatorda C++ tilining boshqaruv va sikl kalit so'zlari to'g'ri keltirilgan?",
+    "options": [
+      "if, else, for, while, do, switch, continue, break",
+      "if, then, end, loop, repeat, until",
+      "for, next, select, case, exit, stop",
+      "begin, end, do, while, var, const"
+    ],
+    "answer": 0,
+    "explain": "Bularning barchasi C++ tilining rasmiy boshqaruv va sikl kalit so'zlaridir."
+  },
+  {
+    "id": "cpp_b2_13",
+    "topic": "Operatorlar va ifodalar",
+    "q": "Quyidagi kod natijasini toping:\nint x = 1;\n--x;\ncout << x;",
+    "options": [
+      "1",
+      "-1",
+      "0",
+      "2"
+    ],
+    "answer": 2,
+    "explain": "x boshlang'ich qiymati 1. --x uni 1 ga kamaytirib 0 ga tenglaydi, so'ng 0 chop etiladi."
+  },
+  {
+    "id": "cpp_b2_14",
+    "topic": "Operatorlar va ifodalar",
+    "q": "Quyidagi kod natijasini toping:\ndouble x;\nx = 20 / 8. + pow(8, 2 / 3) - 2 % 4 + 3;",
+    "options": [
+      "7.5",
+      "4.5",
+      "8",
+      "3.5"
+    ],
+    "answer": 1,
+    "explain": "20 / 8. = 2.5 (haqiqiy bo'lish). 2 / 3 = 0 (butun bo'lish), shuning uchun pow(8, 0) = 1. 2 % 4 = 2. Natija: 2.5 + 1 - 2 + 3 = 4.5."
+  },
+  {
+    "id": "cpp_b2_15",
+    "topic": "Operatorlar va ifodalar",
+    "q": "Quyidagi kod natijasini toping:\ndouble x;\nx = 20 / 3 + pow(8, 2. / 3) - 2 % 4 + 3;",
+    "options": [
+      "8",
+      "11",
+      "11.67",
+      "9"
+    ],
+    "answer": 1,
+    "explain": "20 / 3 = 6 (butun bo'lish). 2. / 3 ≈ 0.6667 bo'lgani uchun pow(8, 2. / 3) = 4. 2 % 4 = 2. Natija: 6 + 4 - 2 + 3 = 11."
+  },
+  {
+    "id": "cpp_b2_17",
+    "topic": "Operatorlar va ifodalar",
+    "q": "Quyidagi kod natijasini toping:\ndouble x;\nx = 20 / 3 - pow(8, 2. / 3) - 4 % 4 + 7;",
+    "options": [
+      "17",
+      "9",
+      "12",
+      "5"
+    ],
+    "answer": 1,
+    "explain": "20 / 3 = 6. pow(8, 2. / 3) = 4. 4 % 4 = 0. Natija: 6 - 4 - 0 + 7 = 9."
+  },
+  {
+    "id": "cpp_b2_18",
+    "topic": "Operatorlar va ifodalar",
+    "q": "Quyidagi kod natijasini toping:\ndouble x;\nx = 20 / 3 - pow(27, 2. / 3) - 4 % 4 + 7;",
+    "options": [
+      "12",
+      "4",
+      "10",
+      "-2"
+    ],
+    "answer": 1,
+    "explain": "20 / 3 = 6. pow(27, 2. / 3) = (3)^2 = 9. 4 % 4 = 0. Natija: 6 - 9 - 0 + 7 = 4."
+  },
+  {
+    "id": "cpp_b2_19",
+    "topic": "Operatorlar va ifodalar",
+    "q": "Quyidagi kod natijasini toping:\nint x = 11;\nx--;\ncout << x;",
+    "options": [
+      "11",
+      "10",
+      "9",
+      "12"
+    ],
+    "answer": 1,
+    "explain": "x-- alohida operator sifatida bajarilib, x ni 11 dan 10 ga kamaytiradi, keyin cout << x ekranga 10 chiqaradi."
+  },
+  {
+    "id": "cpp_b2_22",
+    "topic": "Operatorlar va ifodalar",
+    "q": "Quyidagi kod natijasini toping:\nint x = 11;\n--x;\ncout << x++ << \" \";\ncout << x << \"\\n\";",
+    "options": [
+      "10 10",
+      "11 12",
+      "10 11",
+      "9 10"
+    ],
+    "answer": 2,
+    "explain": "--x dan keyin x = 10. Birinchi cout x++ ning eski qiymatini (10) chiqaradi va x ni 11 qiladi. Ikkinchi cout 11 ni chiqaradi."
+  },
+  {
+    "id": "cpp_b2_23",
+    "topic": "Operatorlar va ifodalar",
+    "q": "Quyidagi kod natijasini toping:\nint x = 2, y = 6;\nbool L, L1;\nL = --x > 1;\nL1 = y++ == 6;\ncout << L << \" \" << L1;",
+    "options": [
+      "1 0",
+      "0 0",
+      "1 1",
+      "0 1"
+    ],
+    "answer": 3,
+    "explain": "--x x ni 1 ga tenglaydi, 1 > 1 false (L = 0). y++ avval 6 qiymatini qaytaradi (keyin 7 bo'ladi), 6 == 6 true (L1 = 1). (Eslatma: daftarda L1 = y++ = 6 deb bitta '=' tushib qolgan, to'g'ri C++ yozilishi '=='.)"
+  },
+  {
+    "id": "cpp_b2_24",
+    "topic": "Operatorlar va ifodalar",
+    "q": "Quyidagi kod natijasini toping:\nint x = 1, y = 3;\nbool L1, L2;\nL1 = x = 2 && ++y == 4;\nL2 = x == 2 && ++y == 4;\ncout << L1 << \" \" << L2;",
+    "options": [
+      "1 0",
+      "1 1",
+      "0 1",
+      "0 0"
+    ],
+    "answer": 0,
+    "explain": "Ustuvorlik bo'yicha: && va == operatorlari '=' dan ustun! Shuning uchun L1 = (x = (2 && (++y == 4))): y=4, 2 && true = 1, x = 1, L1 = 1. Keyingi qatorda x == 2 (1 == 2) false, shuning uchun L2 = 0."
+  },
+  {
+    "id": "cpp_b2_25",
+    "topic": "Operatorlar va ifodalar",
+    "q": "C++ tilida 'VA' (&&) mantiqiy operatorining natijasi qachon true bo'ladi?",
+    "options": [
+      "Kamida bitta operand true bo'lsa",
+      "Faqat ikkala operand ham true bo'lganda",
+      "Ikkala operand ham false bo'lganda",
+      "Faqat birinchi operand false bo'lsa"
+    ],
+    "answer": 1,
+    "explain": "Mantiqiy && (VA) operatori faqat har ikkala operand rost (true / 0 dan farqli) bo'lganda true (1) qaytaradi."
+  },
+  {
+    "id": "cpp_b2_26",
+    "topic": "Operatorlar va ifodalar",
+    "q": "C++ tilida 'YOKI' (||) mantiqiy operatorining natijasini to'g'ri tavsiflovchi javobni toping:",
+    "options": [
+      "Faqat ikkala operand true bo'lsa 1 qaytaradi",
+      "Faqat ikkala operand false bo'lsa 0 qaytaradi, aks holda 1",
+      "Har doim 1 qaytaradi",
+      "Operandlar teng bo'lsa 0 qaytaradi"
+    ],
+    "answer": 1,
+    "explain": "Mantiqiy || (YOKI) operatori kamida bitta operand true bo'lsa 1, faqat ikkalasi ham false bo'lsa 0 qaytaradi."
+  },
+  {
+    "id": "cpp_b2_27",
+    "topic": "Shart operatorlari",
+    "q": "Quyidagi kod natijasini toping:\nint x = 1, y = 3;\nif (--x || y) y += 3;\ncout << \"\\nx=\" << x << endl;",
+    "options": [
+      "x=1",
+      "x=0",
+      "x=3",
+      "x=6"
+    ],
+    "answer": 1,
+    "explain": "--x x ni 0 qiladi; 0 || 3 rost bo'lgani uchun y += 3 bajariladi (y = 6), lekin ekranga faqat x chiqariladi: x=0."
+  },
+  {
+    "id": "cpp_b2_28",
+    "topic": "Shart operatorlari",
+    "q": "Quyidagi kod natijasini toping:\nint x = 1, y = 3;\nif (--x && ++y) y += 3;\ncout << \"\\nx+y=\" << x + y << endl;",
+    "options": [
+      "x+y=9",
+      "x+y=3",
+      "x+y=7",
+      "x+y=4"
+    ],
+    "answer": 1,
+    "explain": "--x natijasi 0 (false). Short-circuit (qisqa tutashuv) tufayli ++y ham, y += 3 ham bajarilmaydi. x=0, y=3, x+y=3."
+  },
+  {
+    "id": "cpp_b2_29",
+    "topic": "Shart operatorlari",
+    "q": "Quyidagi kod natijasini toping:\nint k, num = 10;\nk = (num > 5 ? (num <= 10 ? 100 : 200) : 500);\nprintf(\"%d\\n\", k);",
+    "options": [
+      "500",
+      "200",
+      "100",
+      "10"
+    ],
+    "answer": 2,
+    "explain": "num=10: 10 > 5 rost -> 10 <= 10 rost -> k = 100."
+  },
+  {
+    "id": "cpp_b2_30",
+    "topic": "Shart operatorlari",
+    "q": "Quyidagi kod natijasini toping:\nint k, num = 30;\nk = (num > 5 ? (num <= 10 ? 100 : 200) : 500);\nprintf(\"%d\\n\", num);",
+    "options": [
+      "500",
+      "30",
+      "100",
+      "200"
+    ],
+    "answer": 1,
+    "explain": "Diqqat! printf k ni emas, num ni chiqarmoqda. num o'zgarmagan: 30."
+  },
+  {
+    "id": "cpp_b2_31",
+    "topic": "Shart operatorlari",
+    "q": "Quyidagi kod natijasini toping:\nint k, num = 7;\nk = (num > 5 ? (num <= 10 ? 100 : 200) : 500);\nprintf(\"%d\\n\", k);",
+    "options": [
+      "500",
+      "200",
+      "100",
+      "30"
+    ],
+    "answer": 2,
+    "explain": "num=7: 7 > 5 rost -> 7 <= 10 rost -> k = 100."
+  },
+  {
+    "id": "cpp_b2_32",
+    "topic": "Shart operatorlari",
+    "q": "Quyidagi kodda k ning qiymati nechaga teng?\nint k, num = 500;\nk = (num > 5 ? (num <= 10 ? 100 : 200) : 500);",
+    "options": [
+      "500",
+      "200",
+      "100",
+      "30"
+    ],
+    "answer": 1,
+    "explain": "num=500: 500 > 5 rost -> 500 <= 10 yolg'on -> k = 200."
+  },
+  {
+    "id": "cpp_b2_33",
+    "topic": "Shart operatorlari",
+    "q": "Quyidagi kod natijasini toping (diqqat: if ichida '=' operatori):\nint x, y;\nx = 12;\nif (x = 10) y = x + 1; else y = x - 2;\ncout << \"\\ny=\" << y << endl;",
+    "options": [
+      "y=10",
+      "y=11",
+      "y=2",
+      "y=1"
+    ],
+    "answer": 1,
+    "explain": "C++ da 'if (x = 10)' tenglikni tekshirmaydi, x ga 10 ni o'zlashtiradi va 10 (rost) qiymat qaytaradi -> y = 10 + 1 = 11. (Agar imtihon 'x == 10' ni nazarda tutgan bo'lsa, unda y = 12 - 2 = 10 bo'ladi.)"
+  },
+  {
+    "id": "cpp_b2_34",
+    "topic": "Shart operatorlari",
+    "q": "Quyidagi kod natijasini toping:\nint x = 2;\nif (x < 4 || x > 6)\n    if (x > 2 && x < 8)\n        if (!(x < 5))\n            printf(\"1\");\n        else printf(\"2\");\n    else printf(\"3\");\nelse printf(\"4\");",
+    "options": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "answer": 2,
+    "explain": "x=2: x<4 || x>6 rost (2<4). Ichki x>2 && x<8 yolg'on (2>2 false). Uning else qismi printf(\"3\") ni bajaradi."
+  },
+  {
+    "id": "cpp_b2_35",
+    "topic": "Shart operatorlari",
+    "q": "Quyidagi kod natijasini toping:\nint x = 2;\nif (x < 4 || x > 6)\n    if (x > 2 && x < 8)\n        if (!(x < 5))\n            printf(\"3\");\n        else printf(\"2\");\n    else printf(\"1\");\nelse printf(\"4\");",
+    "options": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "answer": 1,
+    "explain": "x=2: x<4 rost, x>2 yolg'on -> ikkinchi if ning else tarmog'i bajariladi: printf(\"1\")."
+  },
+  {
+    "id": "cpp_b2_36",
+    "topic": "Shart operatorlari",
+    "q": "Quyidagi kod natijasini toping:\nchar sim = '3';\nswitch (sim) {\n    case '2': cout << \"qoniqarsiz\"; break;\n    case '3': cout << \"qoniqarli\"; break;\n    case '4': cout << \"yaxshi\"; break;\n    case '5': cout << \"a'lo\"; break;\n    default: cout << \"kiritishda xatolik\";\n}",
+    "options": [
+      "qoniqarsiz",
+      "qoniqarli",
+      "yaxshi",
+      "kiritishda xatolik"
+    ],
+    "answer": 1,
+    "explain": "sim = '3' bo'lgani uchun case '3' ishlaydi, \"qoniqarli\" chop etiladi va break bilan switch dan chiqiladi."
+  },
+  {
+    "id": "cpp_b2_37",
+    "topic": "Shart operatorlari",
+    "q": "Shartli operator qaysi kalit so'z bilan boshlanadi?",
+    "options": [
+      "switch",
+      "if",
+      "for",
+      "while"
+    ],
+    "answer": 1,
+    "explain": "Shartli operator if (shart_ifoda) { ... } else { ... } konstruksiyasi bilan boshlanadi."
+  },
+  {
+    "id": "cpp_b2_38",
+    "topic": "Shart operatorlari",
+    "q": "Qaysi operator bir nechta muqobil tanlov uchun ishlatiladi?",
+    "options": [
+      "for",
+      "while",
+      "switch",
+      "goto"
+    ],
+    "answer": 2,
+    "explain": "switch ... case operatori bir nechta muqobil tanlovlardan mosini bajarish uchun mo'ljallangan."
+  },
+  {
+    "id": "cpp_b2_39",
+    "topic": "Shart operatorlari",
+    "q": "switch konstruksiyasida case yorlig'idan (qiymatidan) keyin qaysi belgi qo'yiladi?",
+    "options": [
+      "; (nuqta-vergul)",
+      ": (ikki nuqta)",
+      ", (vergul)",
+      ". (nuqta)"
+    ],
+    "answer": 1,
+    "explain": "Har bir case qiymatidan keyin ikki nuqta (:) qo'yiladi, masalan: case 1: ..."
+  },
+  {
+    "id": "cpp_b2_40",
+    "topic": "Shart operatorlari",
+    "q": "break operatoridan keyin qaysi belgi qo'yiladi?",
+    "options": [
+      ": (ikki nuqta)",
+      "; (nuqta-vergul)",
+      "() (qavslar)",
+      "{}"
+    ],
+    "answer": 1,
+    "explain": "break; operatori nuqta-vergul (;) bilan yakunlanadi."
+  },
+  {
+    "id": "cpp_b2_41",
+    "topic": "Shart operatorlari",
+    "q": "C++ tilida shartsiz o'tish operatori qaysi?",
+    "options": [
+      "if",
+      "break",
+      "continue",
+      "goto"
+    ],
+    "answer": 3,
+    "explain": "goto operatori boshqaruvni belgilangan yorliqqa shartsiz o'tkazadi."
+  },
+  {
+    "id": "cpp_b2_42",
+    "topic": "Shart operatorlari",
+    "q": "C++ tilida shartli o'tish/tanlash operatorlari qaysi qatorda keltirilgan?",
+    "options": [
+      "for, while, do-while",
+      "if, else, switch, ?:",
+      "goto, break, return",
+      "new, delete, sizeof"
+    ],
+    "answer": 1,
+    "explain": "if, else, switch va ternar operatori (?:) shartli o'tish va tanlash operatorlaridir."
+  },
+  {
+    "id": "cpp_b2_43",
+    "topic": "Sikllar",
+    "q": "C++ tilida ishlatiladigan sikl operatorlarining to'g'ri qatorini ko'rsating:",
+    "options": [
+      "if, switch, goto",
+      "for, while, do-while",
+      "for, repeat, until",
+      "while, foreach, loop"
+    ],
+    "answer": 1,
+    "explain": "C++ tilida uchta asosiy sikl operatori mavjud: for, while va do-while."
+  },
+  {
+    "id": "cpp_b2_44",
+    "topic": "Sikllar",
+    "q": "Quyidagilardan qaysi biri C++ tilida sikl operatori EMAS?",
+    "options": [
+      "do-while",
+      "while",
+      "goto",
+      "for"
+    ],
+    "answer": 2,
+    "explain": "goto shartsiz o'tish operatoridir, sikl operatori emas."
+  },
+  {
+    "id": "cpp_b2_45",
+    "topic": "Sikllar",
+    "q": "So'nggi shartli sikl operatori qaysi?",
+    "options": [
+      "for",
+      "while",
+      "do-while",
+      "switch"
+    ],
+    "answer": 2,
+    "explain": "do { ... } while (shart); siklida shart tana bajarilgandan keyin tekshiriladi, shuning uchun u so'nggi shartli sikl deyiladi."
+  },
+  {
+    "id": "cpp_b2_46",
+    "topic": "Sikllar",
+    "q": "Parametrli (sanoqli) sikl operatori qaysi?",
+    "options": [
+      "while",
+      "do-while",
+      "for",
+      "if"
+    ],
+    "answer": 2,
+    "explain": "for operatori parametrli sikl operatori hisoblanadi."
+  },
+  {
+    "id": "cpp_b2_47",
+    "topic": "Sikllar",
+    "q": "\"while (takrorlash_sharti) { ... }\" konstruksiyasi nimani anglatadi?",
+    "options": [
+      "So'nggi shartli sikl",
+      "Oldindan shartni tekshirish sikli (old shartli sikl)",
+      "Parametrli sikl",
+      "Shartsiz o'tish operatori"
+    ],
+    "answer": 1,
+    "explain": "while sikli har bir iteratsiyadan oldin shartni tekshiradi."
+  },
+  {
+    "id": "cpp_b2_48",
+    "topic": "Sikllar",
+    "q": "Qaysi operator siklni tugatadi va boshqaruvni sikldan tashqaridagi keyingi buyruqqa o'tkazadi?",
+    "options": [
+      "continue",
+      "break",
+      "goto",
+      "else"
+    ],
+    "answer": 1,
+    "explain": "break operatori sikl (yoki switch) bajarilishini darhol to'xtatib, undan tashqariga chiqaradi."
+  },
+  {
+    "id": "cpp_b2_49",
+    "topic": "Sikllar",
+    "q": "Agar continue operatori sikl ichida uchrasa, u holda:",
+    "options": [
+      "Siklni butunlay tugatadi",
+      "Dasturni to'xtatadi",
+      "Boshqaruvni siklning keyingi iteratsiyasining boshiga o'tkazadi",
+      "O'zgaruvchini nolga tenglaydi"
+    ],
+    "answer": 2,
+    "explain": "continue joriy iteratsiyaning qolgan qismini tashlab ketib, keyingi iteratsiyaga o'tkazadi."
+  },
+  {
+    "id": "cpp_b2_50",
+    "topic": "Sikllar",
+    "q": "Quyidagi sikldan keyin y ning qiymati nechaga teng bo'ladi?\nint x = 3, y = 0;\nwhile (y <= 7)\n    y = 2 * (x++) - 1;",
+    "options": [
+      "7",
+      "9",
+      "5",
+      "11"
+    ],
+    "answer": 1,
+    "explain": "x=3 -> y=5 (5<=7); x=4 -> y=7 (7<=7); x=5 -> y=9 (9<=7 false). Sikl to'xtaydi, y = 9."
+  },
+  {
+    "id": "cpp_b2_51",
+    "topic": "Sikllar",
+    "q": "Quyidagi sikldan keyin y ning qiymati nechaga teng bo'ladi?\nint x = 3, y = 0;\nwhile (y <= 17)\n    y = 2 * (x++) - 1;",
+    "options": [
+      "17",
+      "15",
+      "19",
+      "21"
+    ],
+    "answer": 2,
+    "explain": "y ketma-ket 5, 7, 9, 11, 13, 15, 17 (17<=17 hali rost!), 19 qiymatlarini oladi. 19 <= 17 yolg'on -> y = 19."
+  },
+  {
+    "id": "cpp_b2_52",
+    "topic": "Sikllar",
+    "q": "Sikl tanasi necha marta bajariladi?\nint i = 0;\ndo { /* ... */ }\nwhile (i / 2 > 0);",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "Cheksiz"
+    ],
+    "answer": 1,
+    "explain": "do-while tanasi avval 1 marta bajariladi, so'ng 0 / 2 > 0 (0 > 0) yolg'on bo'lgani uchun to'xtaydi."
+  },
+  {
+    "id": "cpp_b2_53",
+    "topic": "Sikllar",
+    "q": "Sikl tanasi necha marta bajariladi?\nint i = 0;\ndo { i++; }\nwhile (i / 3 > 0);",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "Cheksiz"
+    ],
+    "answer": 1,
+    "explain": "Tana 1 marta ishlaydi, i = 1. Butun bo'lishda 1 / 3 = 0, 0 > 0 yolg'on -> sikl to'xtaydi."
+  },
+  {
+    "id": "cpp_b2_54",
+    "topic": "Sikllar",
+    "q": "Sikl tanasi necha marta bajariladi?\nint i = -2;\nwhile (i * (i + 2)) {\n    i *= -3;\n}",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "Cheksiz"
+    ],
+    "answer": 0,
+    "explain": "i = -2 da i * (i + 2) = (-2) * 0 = 0 (false). Shart boshidanoq yolg'on bo'lgani uchun sikl 0 marta ishlaydi."
+  },
+  {
+    "id": "cpp_b2_55",
+    "topic": "Sikllar",
+    "q": "Quyidagi kod natijasini toping:\nint i;\nfor (i = 8; i % 2 != 0; ++i) ;\ncout << \"\\ni=\" << i << endl;",
+    "options": [
+      "i=9",
+      "i=8",
+      "i=7",
+      "i=0"
+    ],
+    "answer": 1,
+    "explain": "i = 8 da 8 % 2 == 0, ya'ni i % 2 != 0 sharti yolg'on. Sikl umuman kirmaydi, i = 8 chop etiladi."
+  },
+  {
+    "id": "cpp_b2_56",
+    "topic": "Sikllar",
+    "q": "Quyidagi koddan keyin x ning qiymatini toping:\nint x = 0, y = 0;\nwhile (y <= 10)\n    y = 3 * (++x) + 1;",
+    "options": [
+      "3",
+      "4",
+      "1",
+      "Cheksiz sikl"
+    ],
+    "answer": 1,
+    "explain": "(x=1, y=4), (x=2, y=7), (x=3, y=10 -> 10<=10 rost!), (x=4, y=13 -> 13<=10 yolg'on). Natija: x = 4."
+  },
+  {
+    "id": "cpp_b2_57",
+    "topic": "Sikllar",
+    "q": "Quyidagi kod natijasini toping:\nint i = 1;\nwhile (i * i <= 81) {\n    i += 4;\n}\ncout << \"\\ni=\" << i << endl;",
+    "options": [
+      "9",
+      "10",
+      "13",
+      "81"
+    ],
+    "answer": 2,
+    "explain": "i=1 (1<=81) -> 5; i=5 (25<=81) -> 9; i=9 (81<=81) -> 13; 13*13=169>81 to'xtaydi. Natija: 13."
+  },
+  {
+    "id": "cpp_b2_58",
+    "topic": "Sikllar",
+    "q": "Sikl necha marta takrorlanadi?\nint i = 1;\nwhile (i * i <= 81) {\n    i++;\n}",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "81"
+    ],
+    "answer": 1,
+    "explain": "i = 1, 2, 3, 4, 5, 6, 7, 8, 9 qiymatlari uchun shart bajariladi (jami 9 marta). i = 10 da to'xtaydi."
+  },
+  {
+    "id": "cpp_b2_59",
+    "topic": "Sikllar",
+    "q": "Sikl tanasi necha marta ishlaydi?\nfor (int i = 8; i % 3 <= -2; ++i) { /* ... */ }",
+    "options": [
+      "0 (ishlamaydi)",
+      "1",
+      "2",
+      "Cheksiz"
+    ],
+    "answer": 0,
+    "explain": "8 % 3 = 2. 2 <= -2 sharti yolg'on bo'lgani uchun sikl 0 marta ishlaydi."
+  },
+  {
+    "id": "cpp_b2_60",
+    "topic": "Funksiyalar va rekursiya",
+    "q": "Quyidagi qaysi biri to'liq funksiya prototipi EMAS?",
+    "options": [
+      "double funct(char x);",
+      "int sum(int a, int b);",
+      "void print(void);",
+      "double funct(char x)"
+    ],
+    "answer": 3,
+    "explain": "C++ tilida funksiya prototipi (e'loni) nuqta-vergul (;) bilan tugashi shart. 'double funct(char x)' da ';' yetishmaydi."
+  },
+  {
+    "id": "cpp_b2_61",
+    "topic": "Funksiyalar va rekursiya",
+    "q": "Funksiya prototipiga nimalar kiradi?",
+    "options": [
+      "Faqat funksiya nomi va tanasi",
+      "Qaytish turi, funksiya nomi va parametrlar ro'yxati",
+      "Faqat return operatori",
+      "Faqat lokal o'zgaruvchilar"
+    ],
+    "answer": 1,
+    "explain": "Funksiya prototipi qaytish turi, funksiya nomi va parametrlar ro'yxatidan (turlari bilan) iborat bo'ladi."
+  },
+  {
+    "id": "cpp_b2_63",
+    "topic": "Funksiyalar va rekursiya",
+    "q": "float divide(int a, int b) { return (float)a / b; } funksiyasi qanday natija qaytaradi?",
+    "options": [
+      "Faqat butun son",
+      "Kasrli (float) son",
+      "Belgili qiymat",
+      "Hech narsa qaytarmaydi"
+    ],
+    "answer": 1,
+    "explain": "(float)a tur o'zgartirishi tufayli haqiqiy bo'lish bajariladi va natija kasrli (float) son bo'ladi."
+  },
+  {
+    "id": "cpp_b2_65",
+    "topic": "Funksiyalar va rekursiya",
+    "q": "Quyidagi funksiyadagi xatoni toping:\nint multiply(int a, int b) {\n    cout << a * b;\n}",
+    "options": [
+      "Parametrlar noto'g'ri",
+      "return operatori yo'q (masalan, return a * b;)",
+      "cout ishlatish mumkin emas",
+      "Funksiya nomi noto'g'ri"
+    ],
+    "answer": 1,
+    "explain": "Funksiya int qaytarish turi bilan e'lon qilingan, ammo unda return operatori mavjud emas."
+  },
+  {
+    "id": "cpp_b2_66",
+    "topic": "Funksiyalar va rekursiya",
+    "q": "Quyidagi kod natijasini toping:\nint avg(float a, float b) { return (a + b) / 3; }\nint avg(int a, int b) { return a + b; }\nint main() {\n    float a = 30, b = 25;\n    cout << avg(a, b) << endl;\n}",
+    "options": [
+      "55",
+      "18",
+      "18.33",
+      "27"
+    ],
+    "answer": 1,
+    "explain": "a va b float tipida bo'lgani uchun avg(float, float) chaqiriladi: (30 + 25) / 3 = 18.333..., int tipiga kesilib 18 qaytadi."
+  },
+  {
+    "id": "cpp_b2_67",
+    "topic": "Funksiyalar va rekursiya",
+    "q": "Quyidagi kod natijasini toping:\nint avg(float a, float b) { return (a + b) / 2; }\nint avg(int a, int b) { return a + b; }\nint main() {\n    int a = 30, b = 25;\n    cout << avg(a, b) << endl;\n}",
+    "options": [
+      "27",
+      "27.5",
+      "55",
+      "18"
+    ],
+    "answer": 2,
+    "explain": "a va b int tipida bo'lgani uchun overload avg(int, int) tanlanadi: 30 + 25 = 55."
+  },
+  {
+    "id": "cpp_b2_68",
+    "topic": "Funksiyalar va rekursiya",
+    "q": "Quyidagi dasturga 5 soni kiritilsa, natija nima bo'ladi?\nint fib(int n) {\n    if (n == 0 || n == 1) return 1;\n    return fib(n - 1) + fib(n - 2);\n}\nint main() { int n; cin >> n; cout << fib(n) << endl; }",
+    "options": [
+      "5",
+      "8",
+      "13",
+      "3"
+    ],
+    "answer": 1,
+    "explain": "fib(0)=1, fib(1)=1, fib(2)=2, fib(3)=3, fib(4)=5, fib(5)=8."
+  },
+  {
+    "id": "cpp_b2_69",
+    "topic": "Funksiyalar va rekursiya",
+    "q": "Quyidagi dastur natijasini toping:\nint get(int n) {\n    return n < 2 ? n : get(n - 1) + get(n - 2);\n}\nint main() {\n    int n = 11;\n    cout << get(n);\n    return 0;\n}",
+    "options": [
+      "55",
+      "89",
+      "144",
+      "34"
+    ],
+    "answer": 1,
+    "explain": "Standart Fibonachchi ketma-ketligi: F(0)=0, F(1)=1, ..., F(9)=34, F(10)=55, F(11)=89."
+  },
+  {
+    "id": "cpp_b2_70",
+    "topic": "Algoritmlar nazariyasi",
+    "q": "Algoritmning ommaviylik xossasining ta'rifini toping:",
+    "options": [
+      "Har bir buyruq aniq va bir ma'noli bo'lishi",
+      "Algoritm chekli qadamda tugashi kerak",
+      "Algoritm boshlang'ich ma'lumotlari bilan farqlanadigan bir xil tipdagi masalalarni yechish uchun mo'ljallangan",
+      "Algoritm alohida qadamlardan iborat bo'lishi"
+    ],
+    "answer": 2,
+    "explain": "Ommaviylik xossasi bir algoritmning bir turdagi barcha masalalarni (turli boshlang'ich qiymatlar uchun) yechishga yaroqliligini bildiradi."
+  },
+  {
+    "id": "cpp_b2_71",
+    "topic": "Massivlar",
+    "q": "Quyidagi javoblardan qaysi birida mas massivining 3-elementiga murojaat qilinadi?",
+    "options": [
+      "mas(2);",
+      "mas[2]",
+      "mas 3",
+      "mas[6]"
+    ],
+    "answer": 1,
+    "explain": "C++ da indekslash 0 dan boshlanadi: 1-element [0], 2-element [1], 3-element [2]."
+  },
+  {
+    "id": "cpp_b2_72",
+    "topic": "Massivlar",
+    "q": "Qaysi javobda 2 o'lchovli massiv to'g'ri e'lon qilingan?",
+    "options": [
+      "int array[20][20];",
+      "array array[20][20];",
+      "char array[20];",
+      "int array[20];"
+    ],
+    "answer": 0,
+    "explain": "2 o'lchovli massiv 'tip nomi[qator][ustun];' ko'rinishida e'lon qilinadi."
+  },
+  {
+    "id": "cpp_b2_73",
+    "topic": "Massivlar",
+    "q": "Massiv to'g'ri e'lon qilingan qatorni toping:",
+    "options": [
+      "array an array[10];",
+      "anarray[10];",
+      "int anarray;",
+      "int anarray[10];"
+    ],
+    "answer": 3,
+    "explain": "1 o'lchovli statik massiv to'g'ri e'lon qilinishi: int anarray[10];"
+  },
+  {
+    "id": "cpp_b2_74",
+    "topic": "Massivlar",
+    "q": "C++ da N ta elementdan iborat 1 o'lchovli massiv e'lon qilingan bo'lsa, uning indeksi qanday qiymatlarni qabul qiladi?",
+    "options": [
+      "[1; N]",
+      "[0; N]",
+      "[0; N-1]",
+      "[1; N-1]"
+    ],
+    "answer": 2,
+    "explain": "0 dan boshlab N ta element indekslari 0, 1, ..., N-1 oraliqda bo'ladi."
+  },
+  {
+    "id": "cpp_b2_75",
+    "topic": "Massivlar",
+    "q": "3 o'lchovli e'lon qilingan array[N][M][L] massivda jami nechta element bor?",
+    "options": [
+      "N + M + L",
+      "N * M * L",
+      "N * M + L",
+      "2 * (N + M + L)"
+    ],
+    "answer": 1,
+    "explain": "Ko'p o'lchovli massiv elementlari soni barcha o'lchamlar ko'paytmasiga teng: N * M * L."
+  },
+  {
+    "id": "cpp_b2_76",
+    "topic": "Massivlar",
+    "q": "int arr[][3] = {{10, 3, 7}, {5, 9, 2}}; massivda qiymati 7 ga teng elementga qanday murojaat qilinadi?",
+    "options": [
+      "arr[0][1]",
+      "arr[0][2]",
+      "arr[1][2]",
+      "arr[2][0]"
+    ],
+    "answer": 1,
+    "explain": "7 soni 0-qatorda (birinchi ichki massiv) va 2-ustunda (3-element) joylashgan: arr[0][2]."
+  },
+  {
+    "id": "cpp_b2_77",
+    "topic": "Massivlar",
+    "q": "Quyidagi kod nimani chop etadi?\nint arr[7] = {1, 2, 3, 4, 5, 6, 7};\ncout << arr[2];",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": 1,
+    "explain": "arr[0]=1, arr[1]=2, arr[2]=3 (3-element)."
+  },
+  {
+    "id": "cpp_b2_78",
+    "topic": "Massivlar",
+    "q": "Quyidagi dastur natijasini toping (juft indeksli elementlar ko'paytmasi):\nint arr[5] = {1, 2, 3, 4, 5};\nint product = 1;\nfor (int i = 0; i < 5; i++)\n    if (i % 2 == 0) product *= arr[i];\ncout << product;",
+    "options": [
+      "3",
+      "8",
+      "15",
+      "120"
+    ],
+    "answer": 2,
+    "explain": "Juft indekslar: i=0 (arr[0]=1), i=2 (arr[2]=3), i=4 (arr[4]=5). Ko'paytma: 1 * 3 * 5 = 15. (Daftarda i=4 unutib qoldirilgan va 3 deb yozilgan — to'g'ri C++ natijasi 15!)"
+  },
+  {
+    "id": "cpp_b2_79",
+    "topic": "Massivlar",
+    "q": "Quyidagi dastur natijasini toping (toq indeksli elementlar yig'indisi):\nint arr[5] = {1, 2, 3, 4, 5};\nint sum = 0;\nfor (int i = 0; i < 5; i++)\n    if (i % 2 != 0) sum += arr[i];\ncout << sum;",
+    "options": [
+      "9",
+      "6",
+      "5",
+      "15"
+    ],
+    "answer": 1,
+    "explain": "Toq indekslar: i=1 (arr[1]=2) va i=3 (arr[3]=4). Yig'indi: 2 + 4 = 6."
+  },
+  {
+    "id": "cpp_b2_80",
+    "topic": "Massivlar",
+    "q": "Massivning toq indeksli elementlari yig'indisini hisoblovchi to'g'ri sikl qaysi?",
+    "options": [
+      "for (unsigned int i = 1; i < ARRSIZE; i += 2) sum += arr[i];",
+      "for (unsigned int i = 0; i < ARRSIZE; i += 2) sum += arr[i];",
+      "for (unsigned int i = 1; i < ARRSIZE; i++) sum += arr[i];",
+      "for (unsigned int i = 0; i < ARRSIZE; i++) if (arr[i] % 2 != 0) sum += i;"
+    ],
+    "answer": 0,
+    "explain": "i = 1 dan boshlab i += 2 qadam bilan yurish faqat toq indekslarni (1, 3, 5, ...) ko'rib chiqadi."
+  },
+  {
+    "id": "cpp_b2_81",
+    "topic": "Massivlar",
+    "q": "Massivning musbat elementlari INDEKSLARI yig'indisini topish uchun qaysi kod to'g'ri?",
+    "options": [
+      "for (int i = 0; i < n; i++) if (a[i] > 0) sum += a[i];",
+      "for (int i = 0; i < n; i++) if (a[i] > 0) sum += i;",
+      "for (int i = 0; i < n; i++) if (i > 0) sum += a[i];",
+      "for (int i = 0; i < n; i++) if (a[i] < 0) sum += i;"
+    ],
+    "answer": 1,
+    "explain": "Musbat elementlar (a[i] > 0) uchun ularning qiymati emas, indeksi (i) yig'indiga qo'shiladi."
+  },
+  {
+    "id": "cpp_b2_82",
+    "topic": "Xotira va ko'rsatkichlar",
+    "q": "C++ tilida dinamik ajratilgan xotirani o'chirish (bo'shatish) operatori qaysi?",
+    "options": [
+      "new",
+      "delete",
+      "free_mem",
+      "remove"
+    ],
+    "answer": 1,
+    "explain": "new operatori bilan ajratilgan dinamik xotira delete (massivlar uchun delete[]) operatori bilan bo'shatiladi."
+  },
+  {
+    "id": "cpp_b2_83",
+    "topic": "Xotira va ko'rsatkichlar",
+    "q": "C++ tilida dinamik xotira ajratish operatori qaysi?",
+    "options": [
+      "new",
+      "delete",
+      "alloc",
+      "create"
+    ],
+    "answer": 0,
+    "explain": "new operatori heap (dinamik xotira) dan kerakli joy ajratadi va uning manzilini qaytaradi."
+  },
+  {
+    "id": "cpp_b2_84",
+    "topic": "Xotira va ko'rsatkichlar",
+    "q": "Ko'rsatkichda saqlangan manzil bo'yicha joylashgan qiymatni olish imkonini beruvchi operator qaysi?",
+    "options": [
+      "Manzil operatori (&)",
+      "Dereferensiya operatori (*)",
+      "Nuqta operatori (.)",
+      "O'q operatori (->)"
+    ],
+    "answer": 1,
+    "explain": "* (dereferensiya) operatori ko'rsatkich ishora qilayotgan xotira manzilidagi qiymatni olish imkonini beradi."
+  },
+  {
+    "id": "cpp_b2_85",
+    "topic": "Satrlar (string)",
+    "q": "std::string tipidagi satrni bo'shatish (tozalash) funksiyasi qaysi?",
+    "options": [
+      "erase()",
+      "clear()",
+      "empty()",
+      "reset()"
+    ],
+    "answer": 1,
+    "explain": "clear() metodi satrning barcha belgilarini o'chirib, uni bo'sh satrga aylantiradi."
+  },
+  {
+    "id": "cpp_b2_86",
+    "topic": "Satrlar (string)",
+    "q": "std::string tipidagi satrga berilgan pozitsiyaga boshqa satr qo'shish funksiyasi qaysi?",
+    "options": [
+      "erase()",
+      "find()",
+      "insert()",
+      "substr()"
+    ],
+    "answer": 2,
+    "explain": "insert() funksiyasi ko'rsatilgan indeksga yangi satr yoki belgilarni kiritadi."
+  },
+  {
+    "id": "cpp_b2_87",
+    "topic": "Satrlar (string)",
+    "q": "std::string str = \"Hello world\"; da str.find(\"world\") nimani qaytaradi?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "0"
+    ],
+    "answer": 1,
+    "explain": "H(0) e(1) l(2) l(3) o(4) ' '(5) w(6) — \"world\" 6-indeksdan boshlanadi."
+  },
+  {
+    "id": "cpp_b2_88",
+    "topic": "Satrlar (string)",
+    "q": "std::string tipidagi erase() funksiyasining vazifasi nima?",
+    "options": [
+      "Satr qismini qidirish",
+      "Satrdan ma'lum bir qismni o'chirish",
+      "Satr qismini ajratib olish",
+      "Ikki satrni taqqoslash"
+    ],
+    "answer": 1,
+    "explain": "erase(pos, len) satrning berilgan indeksidan boshlab ma'lum sondagi belgilarni o'chiradi."
+  },
+  {
+    "id": "cpp_b2_89",
+    "topic": "Satrlar (string)",
+    "q": "std::string tipidagi substr() funksiyasining vazifasi nima?",
+    "options": [
+      "Satrning berilgan qismini ajratib olish",
+      "Satrni bo'shatish",
+      "Satr uzunligini topish",
+      "Satrni teskari aylantirish"
+    ],
+    "answer": 0,
+    "explain": "substr(pos, len) satrning pos indeksidan boshlab len ta belgidan iborat qism-satrini qaytaradi."
+  },
+  {
+    "id": "cpp_b2_90",
+    "topic": "Satrlar (string)",
+    "q": "std::string satrida belgi yoki qism-satrni qidirish funksiyasi qaysi?",
+    "options": [
+      "search()",
+      "find()",
+      "substr()",
+      "compare()"
+    ],
+    "answer": 1,
+    "explain": "find() metodi belgi yoki qism-satr birinchi uchragan indeksni qaytaradi (topilmasa string::npos)."
+  },
+  {
+    "id": "cpp_b2_91",
+    "topic": "Satrlar (string)",
+    "q": "Ikki std::string satrni taqqoslaydigan funksiya qaysi?",
+    "options": [
+      "equal()",
+      "compare()",
+      "match()",
+      "find()"
+    ],
+    "answer": 1,
+    "explain": "s1.compare(s2) ikki satrni leksikografik taqqoslaydi (teng bo'lsa 0 qaytaradi)."
+  },
+  {
+    "id": "cpp_b2_92",
+    "topic": "Satrlar (string)",
+    "q": "C++ tilida satr bildiruvchi ma'lumot turi va uning to'g'ri e'lon qilinishi qaysi?",
+    "options": [
+      "char str = \"Hello World\";",
+      "string str = \"Hello World\";",
+      "str string = 'Hello World';",
+      "text str = \"Hello World\";"
+    ],
+    "answer": 1,
+    "explain": "std::string satr tipi bo'lib, qo'sh tirnoqli satr bilan 'string str = \"Hello World\";' tarzida e'lon qilinadi."
+  },
+  {
+    "id": "cpp_b2_93",
+    "topic": "Satrlar (string)",
+    "q": "std::string dan C-satrga (const char*) o'tish uchun qaysi metod ishlatiladi?",
+    "options": [
+      "to_char()",
+      "c_str()",
+      "get_str()",
+      "char_ptr()"
+    ],
+    "answer": 1,
+    "explain": "c_str() metodi std::string ni nol bilan tugovchi const char* ga aylantirib beradi (kerak bo'lsa strcpy bilan char[] buferga nusxalanadi)."
+  },
+  {
+    "id": "cpp_b2_94",
+    "topic": "Fayllar bilan ishlash",
+    "q": "Fayl ochishning \"r\" rejimi vazifasi nima?",
+    "options": [
+      "Faqat yozish uchun ochiladi, fayl bo'lmasa yaratadi",
+      "Faqat o'qish uchun ochiladi; fayl mavjud bo'lishi kerak, aks holda xato beradi",
+      "Fayl oxiriga qo'shib yozish uchun ochiladi",
+      "Faylni o'chirish uchun ochiladi"
+    ],
+    "answer": 1,
+    "explain": "\"r\" (read) rejimi mavjud faylni faqat o'qish uchun ochadi."
+  },
+  {
+    "id": "cpp_b2_95",
+    "topic": "Fayllar bilan ishlash",
+    "q": "Fayl ochishning \"a\" rejimi vazifasi nima?",
+    "options": [
+      "Faqat o'qish",
+      "Tarkibini tozalab yozish",
+      "Fayl oxiriga qo'shib yozish (append)",
+      "Ikkilik rejimda o'qish"
+    ],
+    "answer": 2,
+    "explain": "\"a\" (append) rejimi fayl oxiriga ma'lumot qo'shib yozish uchun ochadi."
+  },
+  {
+    "id": "cpp_b2_96",
+    "topic": "Fayllar bilan ishlash",
+    "q": "Fayl ochishning \"rb\" rejimi vazifasi nima?",
+    "options": [
+      "Faqat o'qish uchun ikkilik (binary) rejimda ochish",
+      "Faqat yozish uchun ikkilik rejimda ochish",
+      "Fayl oxiridan yozish",
+      "Matnli rejimda qayta nomlash"
+    ],
+    "answer": 0,
+    "explain": "\"rb\" = read binary — faylni ikkilik rejimda faqat o'qish uchun ochadi."
+  },
+  {
+    "id": "cpp_b2_97",
+    "topic": "Fayllar bilan ishlash",
+    "q": "Fayl ochishning \"w\" rejimi vazifasi nima?",
+    "options": [
+      "Faqat o'qish uchun ochiladi",
+      "Yozish uchun ochiladi; fayl mavjud bo'lsa tarkibini o'chiradi, bo'lmasa yangi fayl yaratadi",
+      "Mavjud ma'lumot oxiriga qo'shib yozadi",
+      "Fayl mavjud bo'lsa xato qaytaradi"
+    ],
+    "answer": 1,
+    "explain": "\"w\" (write) rejimi mavjud fayl tarkibini tozalab yozadi yoki yangi fayl yaratadi."
+  },
+  {
+    "id": "cpp_b2_98",
+    "topic": "Fayllar bilan ishlash",
+    "q": "Fayl ochishning \"ab\" rejimi vazifasi nima?",
+    "options": [
+      "Faqat o'qish uchun ikkilik rejim",
+      "Ikkilik rejimda fayl oxiridan qo'shib yozish uchun ochish",
+      "Matnli rejimda boshidan o'qish",
+      "Faylni o'chirish"
+    ],
+    "answer": 1,
+    "explain": "\"ab\" = append binary — faylni ikkilik rejimda oxiridan qo'shib yozish uchun ochadi."
+  },
+  {
+    "id": "cpp_b2_100",
+    "topic": "Fayllar bilan ishlash",
+    "q": "Matnli fayllarda EOL (End of Line) belgilari qaysi qatorda to'g'ri ko'rsatilgan?",
+    "options": [
+      "Windows: \\n, Linux: \\r\\n, eski Mac OS: \\0",
+      "Windows: \\r\\n, Unix/Linux: \\n, eski Mac OS: \\r",
+      "Barcha tizimlarda: \\t",
+      "Windows: \\r, Linux: \\r\\n, Mac OS: \\n"
+    ],
+    "answer": 1,
+    "explain": "Satr oxiri (EOL): Windows'da \\r\\n, Unix/Linux'da \\n, eski Mac OS'da \\r."
+  },
+  {
+    "id": "cpp_b2_101",
+    "topic": "Fayllar bilan ishlash",
+    "q": "C++ fstream da faylni ikkilik (binary) rejimda ochish uchun qaysi bayroq ishlatiladi?",
+    "options": [
+      "ios::ate",
+      "ios::trunc",
+      "ios::binary",
+      "ios::app"
+    ],
+    "answer": 2,
+    "explain": "ios::binary faylni ikkilik rejimda ochish uchun ishlatiladi."
+  },
+  {
+    "id": "cpp_b2_102",
+    "topic": "Fayllar bilan ishlash",
+    "q": "Fayl ochilganda boshlang'ich pozitsiyani fayl oxiriga o'rnatish uchun qaysi rejimdan foydalaniladi?",
+    "options": [
+      "ios::beg",
+      "ios::ate",
+      "ios::trunc",
+      "ios::in"
+    ],
+    "answer": 1,
+    "explain": "ios::ate (at end) faylni ochib, boshlang'ich pozitsiyani uning oxiriga o'rnatadi."
+  },
+  {
+    "id": "cpp_b2_103",
+    "topic": "Fayllar bilan ishlash",
+    "q": "Fayl yozish uchun ochilganda va avvaldan mavjud bo'lsa, uning tarkibini o'chirish uchun qaysi rejim ishlatiladi?",
+    "options": [
+      "ios::app",
+      "ios::ate",
+      "ios::trunc",
+      "ios::binary"
+    ],
+    "answer": 2,
+    "explain": "ios::trunc (truncate) mavjud fayl tarkibini ochish vaqtida tozalab tashlaydi."
+  },
+  {
+    "id": "cpp_b2_104",
+    "topic": "Fayllar bilan ishlash",
+    "q": "Fayllar bilan ishlashda joriy put (yozish) pozitsiyasini qaytaruvchi funksiya qaysi?",
+    "options": [
+      "seekp()",
+      "tellp()",
+      "tellg()",
+      "seekg()"
+    ],
+    "answer": 1,
+    "explain": "tellp() (tell put) joriy yozish pozitsiyasini qaytaradi; tellg() esa o'qish pozitsiyasini."
+  },
+  {
+    "id": "cpp_b2_105",
+    "topic": "Fayllar bilan ishlash",
+    "q": "Fayl bilan ishlashda put (yozish) pozitsiyasini o'zgartirishga imkon beruvchi funksiya qaysi?",
+    "options": [
+      "tellp()",
+      "seekp()",
+      "tellg()",
+      "is_open()"
+    ],
+    "answer": 1,
+    "explain": "seekp() (seek put) yozish ko'rsatkichini kerakli pozitsiyaga ko'chiradi."
+  },
+  {
+    "id": "cpp_b2_106",
+    "topic": "Fayllar bilan ishlash",
+    "q": "C++ fstream da fayl muvaffaqiyatli ochilganini qaysi metod yordamida tekshiriladi?",
+    "options": [
+      "check_open()",
+      "is_open()",
+      "opened()",
+      "exists()"
+    ],
+    "answer": 1,
+    "explain": "is_open() metodi fayl oqimi muvaffaqiyatli ochilgan bo'lsa true, aks holda false qaytaradi."
+  },
+  {
+    "id": "cpp_b2_107",
+    "topic": "OOP va boshqa kutubxonalar",
+    "q": "Konstruktor va destruktorlar odatda klassning qaysi bo'limida e'lon qilinadi?",
+    "options": [
+      "private",
+      "protected",
+      "public",
+      "static"
+    ],
+    "answer": 2,
+    "explain": "Obyektni tashqaridan yaratish va yo'q qilish uchun konstruktor va destruktorlar odatda public bo'limida e'lon qilinadi."
+  },
+  {
+    "id": "cpp_b2_109",
+    "topic": "OOP va boshqa kutubxonalar",
+    "q": "Destruktor qanday to'g'ri e'lon qilinadi (klass nomi Destructor bo'lsa)?",
+    "options": [
+      "void Destructor();",
+      "~Destructor();",
+      "!Destructor();",
+      "delete Destructor();"
+    ],
+    "answer": 1,
+    "explain": "Destruktor klass nomi oldiga tilda (~) qo'yilib, qaytish turisiz va parametrsiz e'lon qilinadi."
+  },
+  {
+    "id": "cpp_b2_110",
+    "topic": "OOP va boshqa kutubxonalar",
+    "q": "getch() funksiyasi qaysi kutubxonada joylashgan?",
+    "options": [
+      "<iostream>",
+      "<stdio.h>",
+      "<conio.h>",
+      "<cmath>"
+    ],
+    "answer": 2,
+    "explain": "getch() funksiyasi Windows/DOS muhitidagi <conio.h> kutubxonasida e'lon qilinadi."
+  },
+  {
+    "id": "cpp_b2_111",
+    "topic": "OOP va boshqa kutubxonalar",
+    "q": "Daftardagi imtihon savoliga ko'ra: 'Xom bir obyektni ifodalovchi baytlar ketma-ketligi nima deyiladi?'",
+    "options": [
+      "int",
+      "string",
+      "char",
+      "float"
+    ],
+    "answer": 1,
+    "explain": "Daftardagi qaydga ko'ra javob: string (belgilar/baytlar ketma-ketligi)."
+  }
+]

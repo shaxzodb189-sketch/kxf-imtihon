@@ -1,0 +1,192 @@
+[
+  {
+    "id": "eng_1",
+    "topic": "Present Perfect",
+    "points": 3,
+    "q": "Choose the correct Present Perfect form.\nHe ___ in this company for over ten years, and he ___ a sick day.",
+    "options": ["worked / never take", "worked / has never taken", "has worked / has never taken", "has worked / never took"],
+    "answer": 2,
+    "explain": "“for over ten years” va “never” (natija hozirgacha davom etmoqda) — ikkala bo‘shliqda ham Present Perfect (has + V3): has worked / has never taken."
+  },
+  {
+    "id": "eng_2",
+    "topic": "Modal Verbs",
+    "points": 3,
+    "q": "Choose the correct answer. If it's raining, you ___ take an umbrella.",
+    "options": ["should not", "could not", "should", "must not"],
+    "answer": 2,
+    "explain": "Maslahat berish uchun “should” ishlatiladi: yomg‘ir yog‘ayotgan bo‘lsa, soyabon olishingiz kerak."
+  },
+  {
+    "id": "eng_3",
+    "topic": "Present Perfect",
+    "points": 3,
+    "q": "Choose the right answer. We ___ the curtains yet; we need to find a matching pair.",
+    "options": ["didn't buy", "haven't buy", "don't buy", "haven't bought"],
+    "answer": 3,
+    "explain": "“yet” so‘zi inkor gapda Present Perfect bilan keladi: haven't + V3 (bought)."
+  },
+  {
+    "id": "eng_4",
+    "topic": "There is / There are",
+    "points": 2,
+    "q": "Oh no. ___ any oranges for orange juice.",
+    "options": ["There isn't", "Is there", "Isn't there", "There aren't"],
+    "answer": 3,
+    "explain": "“oranges” ko‘plikda va gap inkor darak gap (“any” bilan) → There aren't."
+  },
+  {
+    "id": "eng_5",
+    "topic": "Prepositions",
+    "points": 2,
+    "q": "Choose the correct answer. The project will be finished ___ the end of the week.",
+    "options": ["above", "via", "by", "with"],
+    "answer": 2,
+    "explain": "Biror muddatgacha tugash ma’nosida “by” predlogi ishlatiladi: by the end of the week."
+  },
+  {
+    "id": "eng_6",
+    "topic": "Prepositions",
+    "points": 3,
+    "q": "Choose the correct answer.\nCan we meet ___ Monday afternoon? I'll wait for you ___ the park entrance.",
+    "options": ["on / at", "at / near", "in / by", "by / on"],
+    "answer": 0,
+    "explain": "Hafta kunlari (Monday afternoon) → on; aniq joy/kirish qismi (the park entrance) → at."
+  },
+  {
+    "id": "eng_7",
+    "topic": "Present Simple",
+    "points": 2,
+    "q": "Choose the correct answer.\nHe ___ football, but he ___ basketball.",
+    "options": ["doesn't play / plays", "don't play / plays", "don't plays / play", "doesn't plays / play"],
+    "answer": 0,
+    "explain": "Uchinchi shaxs birlik (He) uchun Present Simple: doesn't play (V1) va plays (V+s)."
+  },
+  {
+    "id": "eng_8",
+    "topic": "Vocabulary",
+    "points": 2,
+    "q": "How do we call sister's husband...?",
+    "options": ["nephew", "stepbrother", "brother-in-law", "cousin"],
+    "answer": 2,
+    "explain": "Opasi/singlisining eri (kuyov/pochcha) ingliz tilida “brother-in-law” deyiladi."
+  },
+  {
+    "id": "eng_9",
+    "topic": "Prepositions",
+    "points": 3,
+    "q": "There are two eagles flying ___ the air and a small boat ___ the water.",
+    "options": ["on/to", "to/on", "in/on", "at/in"],
+    "answer": 2,
+    "explain": "Havoda → in the air; suv yuzasida → on the water."
+  },
+  {
+    "id": "eng_10",
+    "topic": "IT Vocabulary",
+    "points": 3,
+    "q": "What does \"shut down\" mean in computer usage?",
+    "options": ["to restart the computer.", "to turn off the computer.", "to increase the volume.", "to save your files."],
+    "answer": 1,
+    "explain": "“shut down” — kompyuterni o‘chirish (to turn off)."
+  },
+  {
+    "id": "eng_11",
+    "topic": "Vocabulary",
+    "points": 3,
+    "q": "Choose the correct word to this definition:\npeople who pay to eat in a restaurant",
+    "options": ["Chef", "Knife", "Customer", "Food"],
+    "answer": 2,
+    "explain": "Restoranda pul to‘lab ovqatlanuvchi kishi — mijoz (customer)."
+  },
+  {
+    "id": "eng_12",
+    "topic": "Vocabulary",
+    "points": 2,
+    "q": "The bear pushed the tree with its ___.",
+    "options": ["eye", "wing", "tail", "paw"],
+    "answer": 3,
+    "explain": "Ayiq daraxtni panjasi (paw) bilan itardi."
+  },
+  {
+    "id": "eng_13",
+    "topic": "Past Simple",
+    "points": 2,
+    "q": "What is the past form of \"to go\"?",
+    "options": ["go", "going", "went", "gone"],
+    "answer": 2,
+    "explain": "“go” fe’lining V2 (Past Simple) shakli — “went” (“gone” esa V3)."
+  },
+  {
+    "id": "eng_14",
+    "topic": "Word Order",
+    "points": 3,
+    "q": "Choose the correct order of the question.",
+    "options": [
+      "Who's famous the most comedian in the world?",
+      "Who's in the world the most comedian famous?",
+      "Who's the most famous comedian in the world?",
+      "Who's the most comedian famous in the world?"
+    ],
+    "answer": 2,
+    "explain": "To‘g‘ri tartib: Who's + the most famous (orttirma daraja sifat) + comedian (ot) + in the world?"
+  },
+  {
+    "id": "eng_15",
+    "topic": "Adjectives / Comparatives",
+    "points": 3,
+    "q": "Complete the sentence with the suitable adjective below.\nI enjoy maths, but I'm ___ at English.",
+    "options": ["speaker", "gooder", "enjoyable", "better"],
+    "answer": 3,
+    "explain": "“good” sifatining qiyosiy darajasi noto‘g‘ri (gooder emas) → “better”: better at English."
+  },
+  {
+    "id": "eng_16",
+    "topic": "Present Simple / Vocabulary",
+    "points": 2,
+    "q": "Choose the correct answer.\nShe ___ her teeth before going to bed.",
+    "options": ["washing", "clean", "brushes", "scrub"],
+    "answer": 2,
+    "explain": "“She” bilan fe’lga -s/-es qo‘shiladi va tish yuvish uchun “brush teeth” birikmasi ishlatiladi → brushes."
+  },
+  {
+    "id": "eng_17",
+    "topic": "Collocations",
+    "points": 2,
+    "q": "Complete the sentence.\nI have to ___ an exam tomorrow.",
+    "options": ["take", "had", "made", "do"],
+    "answer": 0,
+    "explain": "“have to” dan keyin V1 keladi; imtihon topshirish birikmasi — “take an exam”."
+  },
+  {
+    "id": "eng_18",
+    "topic": "There is / There are",
+    "points": 2,
+    "q": "Choose the correct answer to complete the sentence.\n___ any meat in the kitchen?",
+    "options": ["Are there", "Is there", "There are", "There is"],
+    "answer": 1,
+    "explain": "“meat” — sanalmaydigan ot (birlik) va bu savol gap → Is there?"
+  },
+  {
+    "id": "eng_19",
+    "topic": "Present Continuous",
+    "points": 2,
+    "q": "They ___ hard for their exams this week.",
+    "options": ["will studied", "are studying", "studies", "is studying"],
+    "answer": 1,
+    "explain": "“this week” (vaqtinchalik jarayon) + “They” ko‘plik → Present Continuous: are studying."
+  },
+  {
+    "id": "eng_20",
+    "topic": "Reading Comprehension",
+    "points": 3,
+    "q": "Read the text and answer the question.\n\"George always dreamed of becoming a pilot. As a child, he built small planes using wood and metal. Although his family didn't have much money, he never gave up. He worked hard, read books about aeroplanes, and practiced flying machines. Eventually, his determination paid off, and he got a job in an air force.\"\n\nWhy did George read books about aeroplanes?",
+    "options": [
+      "Because he wanted to earn a lot of money.",
+      "Because he wanted to learn more about flying.",
+      "Because he wanted to become a writer.",
+      "Because he liked reading about technology."
+    ],
+    "answer": 1,
+    "explain": "George uchuvchi bo‘lishni orzu qilgani uchun samolyotlar va uchish haqida ko‘proq o‘rganish maqsadida kitob o‘qigan."
+  }
+]

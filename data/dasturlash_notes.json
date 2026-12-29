@@ -1,0 +1,177 @@
+[
+  {
+    "id": 264,
+    "topic": "Umumiy / Baza",
+    "text": "#include <iostream>\nusing namespace std;\n\nclass Animal {\npublic:\n    virtual void makeSound() {\n        cout << \"Hayvon ovozi\" << endl;\n    }\n};\n\nclass Dog : public Animal {\npublic:\n    void makeSound() override {\n        cout << \"It ovozi\" << endl;\n    }\n};\n\nclass Cat : public Animal {\npublic:\n    void makeSound() override {\n        cout << \"Mushuk ovozi\" << endl;\n    }\n};\n\nint main() {\n    Dog d;\n    Cat c;\n\n    d.makeSound();\n    c.makeSound();\n\n    return 0;\n}"
+  },
+  {
+    "id": 265,
+    "topic": "Umumiy / Baza",
+    "text": "OOP polimorfizm"
+  },
+  {
+    "id": 266,
+    "topic": "Umumiy / Baza",
+    "text": "#include <iostream>\nusing namespace std;\n\nclass Animal {\npublic:\n    void eat() {\n        cout << \"Hayvon ovqat yeydi\" << endl;\n    }\n};\n\nclass Dog : public Animal {\npublic:\n    void bark() {\n        cout << \"It huradi\" << endl;\n    }\n};\n\nint main() {\n    Dog d;\n\n    d.eat();  \n    d.bark();  \n\n    return 0;\n}"
+  },
+  {
+    "id": 267,
+    "topic": "Umumiy / Baza",
+    "text": "OOP vorislik"
+  },
+  {
+    "id": 268,
+    "topic": "Umumiy / Baza",
+    "text": "#include <iostream>\nusing namespace std;\n\nclass Person {\nprivate:\n    int age; \n  string name;  \n\npublic:\n    void setAge(int a) {   \n        if (a > 0 && a < 120)\n            age = a;\n        else\n            age = 0;\n    }\n    void setName(string s){\n  name=s;\n  }\n        \n\n    int getAge() {   \n        return age;\n    }\n    string getName(){\n      return name;\n  }\n};\n\nint main() {\n    Person p;\n\n    p.setAge(30);\n  p.setName(\"Sardor\");               \n  cout << p.getAge() << endl;  \n  cout<< p.getName()<< endl; \n\n    \n\n    return 0;\n}"
+  },
+  {
+    "id": 269,
+    "topic": "Umumiy / Baza",
+    "text": "inkapsulyatsiya"
+  },
+  {
+    "id": 271,
+    "topic": "Umumiy / Baza",
+    "text": "123 bn 32 ni solishtirganimiz"
+  },
+  {
+    "id": 377,
+    "topic": "12-Mavzu.Fayllar bilan ishlash. Matnli fayllar haqida umumiy tushuncha. Fayllar va oqimlar",
+    "text": "12-Mavzu.Fayllar bilan ishlash. Matnli fayllar haqida umumiy tushuncha. Fayllar va oqimlar"
+  },
+  {
+    "id": 414,
+    "topic": "13-mavzuga tegishli menimcha",
+    "text": "Baza"
+  },
+  {
+    "id": 443,
+    "topic": "14-Mavzu.Obyektga yo‘naltirilgan dasturlash asoslari. Sinf va obyekt tushunchalari. Konstr",
+    "text": "14-Mavzu.Obyektga yo‘naltirilgan dasturlash asoslari. Sinf va obyekt tushunchalari. Konstruktorlar va destruktorlar"
+  },
+  {
+    "id": 468,
+    "topic": "14-Mavzu.Obyektga yo‘naltirilgan dasturlash asoslari. Sinf va obyekt tushunchalari. Konstr",
+    "text": "int a;\nint arr[10];\nBu holat statik xotira deb ataladi                                       delete ishlatilmaydi va dastur o'zini o'zi oxirida tozalaydi"
+  },
+  {
+    "id": 469,
+    "topic": "14-Mavzu.Obyektga yo‘naltirilgan dasturlash asoslari. Sinf va obyekt tushunchalari. Konstr",
+    "text": "int* p = new int;\nbu holat dinamik xotira deb ataladi                              delete ishlatiladi  delete ishlatilmasa ham statik xotira bo'lib qolmaydi chunki new ishlatilsa doim dinamik bo'ladi"
+  },
+  {
+    "id": 470,
+    "topic": "14-Mavzu.Obyektga yo‘naltirilgan dasturlash asoslari. Sinf va obyekt tushunchalari. Konstr",
+    "text": "Holat                                 Xotira turi  \nint a;`                               Statik           \nint arr[5];`                       Statik            \nnew int`                          Dinamik           \nnew int+delete yo‘q     Dinamik (xato)    \ndelete` yozildi               Dinamik (to‘g‘ri)"
+  },
+  {
+    "id": 471,
+    "topic": "14-Mavzu.Obyektga yo‘naltirilgan dasturlash asoslari. Sinf va obyekt tushunchalari. Konstr",
+    "text": "Statik xotira — kompilyatsiya vaqtida (dastur ishga tushishidan oldin) ajratiladigan xotira.\n\n📌 Hajmi oldindan aniq bo‘lishi kerak\n📌 Dastur tugaguncha xotirada turadi                              misol: int a = 10;"
+  },
+  {
+    "id": 472,
+    "topic": "14-Mavzu.Obyektga yo‘naltirilgan dasturlash asoslari. Sinf va obyekt tushunchalari. Konstr",
+    "text": "int a = 10;"
+  },
+  {
+    "id": 473,
+    "topic": "14-Mavzu.Obyektga yo‘naltirilgan dasturlash asoslari. Sinf va obyekt tushunchalari. Konstr",
+    "text": "Dinamik xotira — dastur ishlash vaqtida (runtime) ajratiladi.\n\n📌 Hajmini foydalanuvchi kiritadi\n📌 Kerak bo‘lsa o‘zgartirish mumkin\n📌 O‘zingiz bo‘shatmasangiz — xotira to‘lib ketadi ❗️                                                                                                                                    misol: int* p = new int;\n*p = 5;"
+  },
+  {
+    "id": 474,
+    "topic": "14-Mavzu.Obyektga yo‘naltirilgan dasturlash asoslari. Sinf va obyekt tushunchalari. Konstr",
+    "text": "int* p = new int;\n*p = 5;"
+  },
+  {
+    "id": 475,
+    "topic": "14-Mavzu.Obyektga yo‘naltirilgan dasturlash asoslari. Sinf va obyekt tushunchalari. Konstr",
+    "text": "statik massivda oxirida hechnarsa yozilmaydi dinamikda esa oxirida o'zgaruvchi kompyuter xotirasida qolmasligi uchun delete yoziladi misol: delete[] arr;"
+  },
+  {
+    "id": 476,
+    "topic": "14-Mavzu.Obyektga yo‘naltirilgan dasturlash asoslari. Sinf va obyekt tushunchalari. Konstr",
+    "text": "&                        Pointer yoki reference olish, bitwise AND\n|                        Bitwise OR\n^                        Bitwise XOR\n~                        Bitwise NOT\n<<                       Chapga siljitish (shift left) yoki stream operator\n>>                       O‘ngga siljitish (shift right) yoki stream operator\nsizeof                   Ob’ekt yoki tip hajmini olish\ntypeid                   Tip ma’lumotini olish\nconst                     O‘zgarmas qiymat e’lon qilish\nstatic                    Statik o‘zgaruvchi yoki funksiya e’lon qilish\nextern                    Tashqi fayldagi o‘zgaruvchini chaqirish\nmutable                   Const ob’yekt ichida o‘zgaruvchi qiymatini o‘zgartirishga ruxsat\nvolatile                  O‘zgaruvchini optimizatsiyadan himoya qilish\nregister                  O‘zgaruvchini registrda saqlashga tavsiya"
+  },
+  {
+    "id": 477,
+    "topic": "14-Mavzu.Obyektga yo‘naltirilgan dasturlash asoslari. Sinf va obyekt tushunchalari. Konstr",
+    "text": "?:                       Shartga qarab qiymat tanlaydi (if-else qisqartmasi)\n++                       O‘zgaruvchini 1 ga oshiradi\n--                       O‘zgaruvchini 1 ga kamaytiradi\n+=                       Qo‘shib tayinlaydi (a = a + b)\n-=                       Ayirib tayinlaydi (a = a - b)\n*=                       Ko‘paytirib tayinlaydi (a = a * b)\n=/                       Bo‘lib tayinlaydi (a = a / b)\n%=                       Modulyar tayinlash (a = a % b)\n==                       Tenglikni tekshiradi\n!=                       Teng emasligini tekshiradi\n>                        Katta ekanligini tekshiradi\n<                        Kichik ekanligini tekshiradi\n>=                       Katta yoki teng\n<=                       Kichik yoki teng\n&&                       Mantiqiy VA\n||                       Mantiqiy YOKI\n!                        Mantiqiy inkorni beradi (masalan != berilsa teng emas manosini beradi) \n->                       Pointer orqali obyektga kirish"
+  },
+  {
+    "id": 478,
+    "topic": "14-Mavzu.Obyektga yo‘naltirilgan dasturlash asoslari. Sinf va obyekt tushunchalari. Konstr",
+    "text": "<iostream>              cout, cin, cerr, clog\n<cstdio>                    printf, scanf, getchar, putchar, gets, puts\n<cstdlib>                   malloc, free, exit, system, rand, srand, atoi, atof\n<cmath>                   sqrt, pow, sin, cos, tan, log, exp, fabs, ceil, floor\n<ctime>                    time, clock, difftime, localtime, asctime, srand\n<cstring>                 strcpy, strncpy, strcat, strncat, strcmp, strlen, memset, memcpy\n<algorithm>            sort, reverse, max, min, swap, find\n<vector>                  vector, push_back, pop_back, size, clear, begin, end\n<deque>                 deque, push_back, push_front, pop_back, pop_front, size\n<list>                       list, push_back, push_front, pop_back, pop_front, remove\n<stack>                  stack, push, pop, top, size, empty\n<queue>                queue, push, pop, front, back, size, empty\n<map>                   map, insert, find, erase, lower_bound, upper_bound\n<set>                     set, insert, erase, find, lower_bound, upper_bound\n<string>                string, length, size, substr, c_str, append, find\n<bitset>                bitset, set, reset, flip, test, count\n<fstream>               ifstream, ofstream, fstream, open, close, read, write\n<sstream>           stringstream, istringstream, ostringstream, str, <<, >>\n<limits>                numeric_limits\n<iterator>            begin, end, next, prev, distance\n<functional>        function, bind, greater, less\n<typeinfo>           typeid, type_info\n<cassert>             assert\n<climits>               INT_MAX, INT_MIN, LONG_MAX, CHAR_BIT\n<cfloat>                FLT_MAX, FLT_MIN, DBL_MAX\n<conio.h> (Windows)     getch, getche, kbhit, clrscr, textcolor\n<regex>                regex, regex_match, regex_search, regex_replace\n<random>           mt19937, uniform_int_distribution, uniform_real_distribution\n<thread>              thread, join, detach, hardware_concurrency\n<mutex>                mutex, lock_guard, unique_lock, try_lock\n<chrono>               high_resolution_clock, duration, time_point, now\n<type_traits>         is_same, is_integral, is_floating_point, remove_const\n<initializer_list>     initializer_list"
+  },
+  {
+    "id": "note_1798570695934_0",
+    "topic": "Statik 1D massiv misoli (photo_3)",
+    "text": "Statik 1D massiv misoli (photo_3)\n\n#include <iostream>\nusing namespace std;\nint main() {\n  int n;\n  cout << \"n soni kirit:\";\n  cin >> n; // masalan 3\n  int arr[100]; // statik massiv\n  for (int i = 0; i <= n; i++) { // DIQQAT: i <= n n+1 ta element o'qiydi (odatda i < n yoziladi)\n    cin >> arr[i];\n    cout << arr[i] << \" \";\n  }\n  return 0;\n}\nIzoh: 4 ta int element = 4 * 4 = 16 bayt xotira."
+  },
+  {
+    "id": "note_1798570695934_1",
+    "topic": "Ikkita statik 1D massiv misoli (photo_4)",
+    "text": "Ikkita statik 1D massiv misoli (photo_4)\n\nint n; cin >> n;\nint arr[100], b[100];\nfor (int i = 0; i < n; i++) { cin >> arr[i]; cout << arr[i] << \" \"; }\ncout << endl << \"2 chi massiv:\";\nfor (int i = 0; i <= n; i++) { cin >> b[i]; cout << b[i] << \" \"; }\nKirish: n=3 va '1 2 3 4 5 6 7 8' -> Chiqish: '1 2 3' va '2 chi massiv:4 5 6 7' (i <= n tufayli 2-massiv 4 ta element o'qidi)."
+  },
+  {
+    "id": "note_1798570695934_2",
+    "topic": "Ikki o'lchovli massiv misoli (photo_5)",
+    "text": "Ikki o'lchovli massiv misoli (photo_5)\n\nint n, m;\ncin >> n >> m; // masalan 2 3\nint a[n][m]; // GCC kengaytmasi (VLA); standart C++ da dinamik massiv yoki vektor afzal\nfor (int i = 0; i < n; i++) { // satrlar\n  for (int j = 0; j < m; j++) { // ustunlar\n    cin >> a[i][j];\n    cout << a[i][j] << \" \";\n  }\n  cout << endl;\n}"
+  },
+  {
+    "id": "note_1798570695934_3",
+    "topic": "Dinamik 1D massiv (new / delete[]) (photo_6)",
+    "text": "Dinamik 1D massiv (new / delete[]) (photo_6)\n\nint n; cout << \"n = \"; cin >> n;\nint *p = new int[n];\nfor (int i = 0; i < n; i++) {\n  cin >> p[i];\n  cout << p[i] << \" \";\n}\ndelete[] p; // Eslatma: photo_6 da delete[] p; return 0; dan KEYIN yozilgan — bu xato, return 0; dan OLDIN yozilishi kerak!\nreturn 0;"
+  },
+  {
+    "id": "note_1798570695934_4",
+    "topic": "Ko'rsatkichlar va const ko'rsatkichlar konspekti (photo_7)",
+    "text": "Ko'rsatkichlar va const ko'rsatkichlar konspekti (photo_7)\n\nKo'rsatkich e'lon qilish:\n- char *p; (belgi yoki satr manzili)\n- int *pI; (butun son manzili)\n- float *pF; (haqiqiy son manzili)\n- void *ptr; (tipi noma'lum bo'lgan obyekt manzili)\n\nDiqqat: int *i, j, **k; — bu yerda j oddiy int, *i int ko'rsatkich, **k ko'rsatkichga ko'rsatkich.\n\nconst va ko'rsatkichlar:\n- const int *pci; — qiymati o'zgarmas butun songa ko'rsatkich (manzil o'zgarishi mumkin)\n- int *const cp = &i; — o'zgarmas ko'rsatkich (qiymat o'zgarishi mumkin, manzil o'zgarmaydi)\n- const int *const cpc = &ci; — o'zgarmas songa o'zgarmas ko'rsatkich\n\nDinamik xotira: new / delete (C++), malloc / calloc / realloc (C, <cstdlib>/<stdlib.h>). Izoh: stack ham, heap ham RAM ichida joylashadi (daftarda 'ROM - heap' deb xato yozilgan)."
+  },
+  {
+    "id": "note_1798570695934_5",
+    "topic": "new operatori va ko'rsatkich ustida amallar (photo_8)",
+    "text": "new operatori va ko'rsatkich ustida amallar (photo_8)\n\nDinamik xotira ajratish:\n- int *n = new int; (bitta int)\n- int *m = new int(10); (bitta int, boshlang'ich qiymati 10)\n- int *q = new int[5]; (5 ta int dan iborat dinamik massiv)\n\nKo'rsatkich ustida amallar:\n- Boshlang'ich qiymat berish\n- Murojaat (dereference *)\n- O'zgarmas qiymatni qo'shish va ayirish\n- Inkrement (++) va dekrement (--)\n- Solishtirish (==, !=, <, >)\n- Turga keltirish (type casting)"
+  },
+  {
+    "id": "note_1798570695934_6",
+    "topic": "pow() va butun vs haqiqiy bo'lish (photo_9)",
+    "text": "pow() va butun vs haqiqiy bo'lish (photo_9)\n\n20/3 + pow(8, 2./3) = 6 + 4 = 10\n- 20/3 = 6 (butun bo'lish)\n- 2./3 = 0.6666667 (double bo'lish)\n- pow(8, 2./3) = 4 (8 ning kub ildizi 2, kvadrati 4)\n\n20/3 + pow(8, 2/3) = 6 + 1 = 7\n- 2/3 = 0 (butun bo'lish!)\n- pow(8, 0) = 1\n- 6 + 1 = 7"
+  },
+  {
+    "id": "note_1798570695934_7",
+    "topic": "C++ string metodlari va C char/cstring funksiyalari (photo_10)",
+    "text": "C++ string metodlari va C char/cstring funksiyalari (photo_10)\n\nstd::string metodlari:\n- substr() — qism satr oladi\n- find() — qidirish\n- rfind() — orqadan qidirish\n- replace() — almashtirish\n- insert() — qo'shish (joylashtirish)\n- erase(pos, len) — o'chirish (skrinshotda clear(pos, leng) deb xato yozilgan)\n- push_back() — oxiriga belgi qo'shish (skrinshotda puch_back)\n- pop_back() — oxirgi belgini o'chirish\n- append() — oxiriga satr qo'shish\n- compare() — solishtirish\n- clear() — butunligicha tozalash\n- empty() — bo'shligini tekshirish\n- at(i) — i-indeksdagi belgi\n\nchar / <cctype> va <cstring> funksiyalari:\n- isalpha — harfmi?\n- isdigit — sonmi?\n- isalnum — harf yoki sonmi?\n- islower — kichik harfmi?\n- isupper — katta harfmi?\n- toupper — kichikdan katta harfga\n- tolower — kattadan kichik harfga\n- strlen() — satr uzunligi\n- strcpy() — nusxalash\n- strcat() — qo'shish (konkatenatsiya)\n- strcmp() — solishtirish\n- strstr() — qism satrni qidirish\n- strchr() — belgini qidirish"
+  },
+  {
+    "id": "note_1798570695934_8",
+    "topic": "<fstream> fayl ochish rejimlari (photo_11)",
+    "text": "<fstream> fayl ochish rejimlari (photo_11)\n\nKutubxona: #include <fstream>\nSinflar: ifstream (o'qish), ofstream (yozish), fstream (o'qish va yozish).\n\nopen(const char* filename, ios_base::openmode mode):\n- ios::in — faqat o'qish\n- ios::out — faqat yozish\n- ios::ate — ochilganda ko'rsatkichni fayl oxiriga qo'yish\n- ios::app — fayl oxiriga ma'lumot qo'shish\n- ios::trunc — bor faylni tozalab, ustidan yangi yozish\n- ios::binary — binar rejim\n\nDefault rejimlar:\n- ofstream -> ios::out\n- ifstream -> ios::in\n- fstream -> ios::in | ios::out"
+  },
+  {
+    "id": "note_1798570695934_9",
+    "topic": "Matnli va binar fayl rejimlari (photo_12)",
+    "text": "Matnli va binar fayl rejimlari (photo_12)\n\nC++ oqimlari: ofstream (yozish), ifstream (o'qish), fstream (ham o'qish, ham yozish; photo_12 da 'astream' deb xato yozilgan).\n\nC fopen rejimlari:\n- r — faqat o'qish (r+ — o'qish va yozish)\n- w — faqat yozish (w+ — o'qish va yozish)\n- rb — binar o'qish\n- wb — binar yozish\n- ab — binar fayl oxiriga qo'shish (photo_12 da 'ap' deb yozilgan)"
+  },
+  {
+    "id": "note_1798570695934_10",
+    "topic": "while (!fin.eof()) xatosi (photo_14)",
+    "text": "while (!fin.eof()) xatosi (photo_14)\n\nFayl test.txt: '10 20 30'\n1-qadam: fin >> x -> 10 o'qildi, x=10, eof()=false\n2-qadam: fin >> x -> 20 o'qildi, x=20, eof()=false\n3-qadam: fin >> x -> 30 o'qildi, x=30, eof()=false\n4-qadam: fin >> x -> o'qish xato, x eski 30 bo'lib qoladi, eof()=true!\nNatija: oxirgi qiymat (30) 2 marta hisoblanib ketadi. To'g'ri usul: while (fin >> x) { ... }"
+  },
+  {
+    "id": "note_1798570695934_11",
+    "topic": "Satrlarni leksikografik solishtirish (compare / strcmp) (photo_15)",
+    "text": "Satrlarni leksikografik solishtirish (compare / strcmp) (photo_15)\n\n- \"aa\" vs \"aa\" -> 0 (ikkalasi teng)\n- \"ab\" vs \"aa\" -> 1 (musbat; 'b' > 'a')\n- \"aaa\" vs \"abc\" -> -1 (manfiy; 2-belgida 'a' < 'b')\n- \"aa\" vs \"aaa\" -> -1 (manfiy; 1-satr qisqa)"
+  },
+  {
+    "id": "note_1798570695934_12",
+    "topic": "Sanoq sistemalari jadvali (photo_17)",
+    "text": "Sanoq sistemalari jadvali (photo_17)\n\n10-lik 0..16 qiymatlarining boshqa sanoq sistemalaridagi ko'rinishi:\n- 4-lik: 0,1,2,3,10,11,12,13,20,21,22,23,30,31,32,33,100\n- 8-lik: 0,1,2,3,4,5,6,7,10,11,12,13,14,15,16,17,20\n- 16-lik: 0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F,10"
+  },
+  {
+    "id": "note_1798570695938_13",
+    "topic": "Dasturlash asoslari qisqa konspekti (photo_51)",
+    "text": "Dasturlash asoslari qisqa konspekti (photo_51)\n\n1) Prefiks va postfiks inkrement (a = 3):\n   2 + (++a) = 6 (avval a=4 bo'ladi, keyin 2+4=6)\n   2 + (a++) = 5 (avval 2+3=5 hisoblanadi, keyin a=4 bo'ladi)\n2) Ternar operatori (? va :):\n   (1-ifoda) ? (2-ifoda) : (3-ifoda)\n   '?' = agar (if), ':' = aks holda (else).\n   Misol: k = (num > 5 ? (num <= 10 ? 100 : 200) : 500);\n3) '=' qiymat o'zlashtirish operatori, '==' esa tenglikni tekshirish operatori.\n4) Butun vs haqiqiy bo'lish:\n   pow(8, 2/3) = 1 (chunki butun bo'lishda 2/3 = 0, har qanday sonning 0-darajasi 1)\n   pow(8, 2./3) = 4 (haqiqiy bo'lishda 2./3 ≈ 0.6667)\n5) switch operatori butun tiplarni (int, short, long, unsigned, char va h.k.) qabul qiladi.\n6) Parametrlari oldindan e'lon qilib ketiladigan sikl — for (parametrli takrorlash operatori).\n7) Bir o'lchovli massiv vektor deb ham ataladi.\n8) do-while da sikl oxiridagi shart siklni to'xtatuvchi/davom ettiruvchi shart hisoblanadi."
+  }
+]

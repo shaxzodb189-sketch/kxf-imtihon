@@ -1,0 +1,3792 @@
+[
+  {
+    "id": "h6_1",
+    "topic": "Kompleks sonlar",
+    "q": "Tenglamani yeching: x² + 36 = 0",
+    "options": [
+      "x₁,₂ = ±6i",
+      "−0,5 − 0,5i",
+      "2 − 11i",
+      "2√2 (cos(7π/4) + i sin(7π/4))"
+    ],
+    "answer": 0,
+    "answerText": "x₁,₂ = ±6i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): x₁,₂ = ±6i"
+  },
+  {
+    "id": "h6_2",
+    "topic": "Kompleks sonlar",
+    "q": "Tenglamani yeching: x² + 1 = 0",
+    "options": [
+      "x₁,₂ = 3 ± 4i",
+      "x₁,₂ = ±i",
+      "r = 3, φ = 0",
+      "2·e^(i5π/3)"
+    ],
+    "answer": 1,
+    "answerText": "x₁,₂ = ±i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): x₁,₂ = ±i"
+  },
+  {
+    "id": "h6_3",
+    "topic": "Kompleks sonlar",
+    "q": "Tenglamani yeching: x² + 2x + 5 = 0",
+    "options": [
+      "−8 + 8√3·i",
+      "x₁,₂ = −1 ± 2i",
+      "2·e^(i2π/3)",
+      "−0,5 − 0,5i"
+    ],
+    "answer": 1,
+    "answerText": "x₁,₂ = −1 ± 2i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): x₁,₂ = −1 ± 2i"
+  },
+  {
+    "id": "h6_4",
+    "topic": "Kompleks sonlar",
+    "q": "Tenglamani yeching: x² − 2x + 5 = 0",
+    "options": [
+      "−1/13 + (5/13)i",
+      "r = 3, φ = 0",
+      "2 (cos(π/3) + i sin(π/3))",
+      "x₁,₂ = 1 ± 2i"
+    ],
+    "answer": 3,
+    "answerText": "x₁,₂ = 1 ± 2i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): x₁,₂ = 1 ± 2i"
+  },
+  {
+    "id": "h6_5",
+    "topic": "Kompleks sonlar",
+    "q": "Tenglamani yeching: x² − 6x + 25 = 0",
+    "options": [
+      "x₁,₂ = 3 ± 4i",
+      "r = 2, φ = π",
+      "2·e^(i2π/3)",
+      "3 − i"
+    ],
+    "answer": 0,
+    "answerText": "x₁,₂ = 3 ± 4i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): x₁,₂ = 3 ± 4i"
+  },
+  {
+    "id": "h6_6",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (1 − i)(2 + i)",
+    "options": [
+      "−4 − 4i",
+      "3 − i",
+      "x₁,₂ = ±6i",
+      "−1/13 + (5/13)i"
+    ],
+    "answer": 1,
+    "answerText": "3 − i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 3 − i"
+  },
+  {
+    "id": "h6_7",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (2a − ib) · i",
+    "options": [
+      "2 (cos(7π/6) + i sin(7π/6))",
+      "b + 2ai",
+      "1 + i",
+      "r = 2, φ = π"
+    ],
+    "answer": 1,
+    "answerText": "b + 2ai",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): b + 2ai"
+  },
+  {
+    "id": "h6_8",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (2a − ib)²",
+    "options": [
+      "r = 3, φ = π/2",
+      "x₁,₂ = ±6i",
+      "3 − i",
+      "4a² − b² − 4abi"
+    ],
+    "answer": 3,
+    "answerText": "4a² − b² − 4abi",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 4a² − b² − 4abi"
+  },
+  {
+    "id": "h6_9",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (2 − i)³",
+    "options": [
+      "2 − 11i",
+      "x₁,₂ = ±i",
+      "1 + i",
+      "−4 + 4i"
+    ],
+    "answer": 0,
+    "answerText": "2 − 11i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2 − 11i"
+  },
+  {
+    "id": "h6_10",
+    "topic": "Kompleks sonlar",
+    "q": "z = 3 kompleks sonning moduli va argumenti",
+    "options": [
+      "4√2 (cos(π/4) + i sin(π/4))",
+      "r = 3, φ = 0",
+      "−3/5 − (4/5)i",
+      "r = 3, φ = π/2"
+    ],
+    "answer": 1,
+    "answerText": "r = 3, φ = 0",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): r = 3, φ = 0"
+  },
+  {
+    "id": "h6_11",
+    "topic": "Kompleks sonlar",
+    "q": "z = −2 kompleks sonning moduli va argumenti",
+    "options": [
+      "x₁,₂ = ±i",
+      "b + 2ai",
+      "r = 2, φ = π",
+      "r = 2, φ = 3π/2"
+    ],
+    "answer": 2,
+    "answerText": "r = 2, φ = π",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): r = 2, φ = π"
+  },
+  {
+    "id": "h6_12",
+    "topic": "Kompleks sonlar",
+    "q": "z = 3i kompleks sonning moduli va argumenti",
+    "options": [
+      "x₁,₂ = −1 ± 2i",
+      "−3/5 − (4/5)i",
+      "2·e^(iπ/3)",
+      "r = 3, φ = π/2"
+    ],
+    "answer": 3,
+    "answerText": "r = 3, φ = π/2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): r = 3, φ = π/2"
+  },
+  {
+    "id": "h6_13",
+    "topic": "Kompleks sonlar",
+    "q": "z = −2i kompleks sonning moduli va argumenti",
+    "options": [
+      "r = 2, φ = 3π/2",
+      "−8(1 + i√3)",
+      "r = 3, φ = π/2",
+      "−i"
+    ],
+    "answer": 0,
+    "answerText": "r = 2, φ = 3π/2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): r = 2, φ = 3π/2"
+  },
+  {
+    "id": "h6_14",
+    "topic": "Kompleks sonlar",
+    "q": "z = 2 − 2i ni trigonometrik shaklda tasvirlang",
+    "options": [
+      "4a² − b² − 4abi",
+      "2√2 (cos(7π/4) + i sin(7π/4))",
+      "r = 2, φ = 3π/2",
+      "x₁,₂ = −1 ± 2i"
+    ],
+    "answer": 1,
+    "answerText": "2√2 (cos(7π/4) + i sin(7π/4))",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2√2 (cos(7π/4) + i sin(7π/4))"
+  },
+  {
+    "id": "h6_15",
+    "topic": "Kompleks sonlar",
+    "q": "z = 1 + √3·i ni trigonometrik shaklda tasvirlang",
+    "options": [
+      "−8(1 + i√3)",
+      "2·e^(i5π/3)",
+      "2 (cos(π/3) + i sin(π/3))",
+      "x₁,₂ = 1 ± 2i"
+    ],
+    "answer": 2,
+    "answerText": "2 (cos(π/3) + i sin(π/3))",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2 (cos(π/3) + i sin(π/3))"
+  },
+  {
+    "id": "h6_16",
+    "topic": "Kompleks sonlar",
+    "q": "z = −√3 − i ni trigonometrik shaklda tasvirlang",
+    "options": [
+      "−8 + 8√3·i",
+      "r = 2, φ = 3π/2",
+      "−0,5 − 0,5i",
+      "2 (cos(7π/6) + i sin(7π/6))"
+    ],
+    "answer": 3,
+    "answerText": "2 (cos(7π/6) + i sin(7π/6))",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2 (cos(7π/6) + i sin(7π/6))"
+  },
+  {
+    "id": "h6_17",
+    "topic": "Kompleks sonlar",
+    "q": "z = 4 + 4i ni trigonometrik shaklda tasvirlang",
+    "options": [
+      "4√2 (cos(π/4) + i sin(π/4))",
+      "2√2 (cos(7π/4) + i sin(7π/4))",
+      "x₁,₂ = 1 ± 2i",
+      "2 − 11i"
+    ],
+    "answer": 0,
+    "answerText": "4√2 (cos(π/4) + i sin(π/4))",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 4√2 (cos(π/4) + i sin(π/4))"
+  },
+  {
+    "id": "h6_18",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (1 − 2i) / (2 + i)",
+    "options": [
+      "2·e^(i2π/3)",
+      "−i",
+      "x₁,₂ = 3 ± 4i",
+      "−8 + 8√3·i"
+    ],
+    "answer": 1,
+    "answerText": "−i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −i"
+  },
+  {
+    "id": "h6_19",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (1 − i) / (2i)",
+    "options": [
+      "2√2 (cos(7π/4) + i sin(7π/4))",
+      "−1/13 + (5/13)i",
+      "−0,5 − 0,5i",
+      "−4 − 4i"
+    ],
+    "answer": 2,
+    "answerText": "−0,5 − 0,5i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −0,5 − 0,5i"
+  },
+  {
+    "id": "h6_20",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (1 + i) / (2 − 3i)",
+    "options": [
+      "2 (cos(π/3) + i sin(π/3))",
+      "x₁,₂ = 3 ± 4i",
+      "r = 3, φ = 0",
+      "−1/13 + (5/13)i"
+    ],
+    "answer": 3,
+    "answerText": "−1/13 + (5/13)i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −1/13 + (5/13)i"
+  },
+  {
+    "id": "h6_21",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: 2i / (1 + i)",
+    "options": [
+      "x₁,₂ = ±6i",
+      "1 + i",
+      "3 − i",
+      "−4 − 4i"
+    ],
+    "answer": 1,
+    "answerText": "1 + i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1 + i"
+  },
+  {
+    "id": "h6_22",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (1 − 2i) / (1 + 2i)",
+    "options": [
+      "−1/13 + (5/13)i",
+      "−3/5 − (4/5)i",
+      "−4 + 4i",
+      "2 (cos(π/3) + i sin(π/3))"
+    ],
+    "answer": 1,
+    "answerText": "−3/5 − (4/5)i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −3/5 − (4/5)i"
+  },
+  {
+    "id": "h6_23",
+    "topic": "Kompleks sonlar",
+    "q": "(1 + √3·i)⁴ ni Muavr formulasi bilan hisoblang",
+    "options": [
+      "3 − i",
+      "r = 2, φ = π",
+      "−8(1 + i√3)",
+      "2 (cos(7π/6) + i sin(7π/6))"
+    ],
+    "answer": 2,
+    "answerText": "−8(1 + i√3)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −8(1 + i√3)"
+  },
+  {
+    "id": "h6_24",
+    "topic": "Kompleks sonlar",
+    "q": "(1 − √3·i)⁴ ni Muavr formulasi bilan hisoblang",
+    "options": [
+      "b + 2ai",
+      "−4 + 4i",
+      "x₁,₂ = ±i",
+      "−8 + 8√3·i"
+    ],
+    "answer": 3,
+    "answerText": "−8 + 8√3·i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −8 + 8√3·i"
+  },
+  {
+    "id": "h6_25",
+    "topic": "Kompleks sonlar",
+    "q": "(1 + i)⁵ ni Muavr formulasi bilan hisoblang",
+    "options": [
+      "1 + i",
+      "−4 − 4i",
+      "2·e^(iπ/3)",
+      "2 (cos(7π/6) + i sin(7π/6))"
+    ],
+    "answer": 1,
+    "answerText": "−4 − 4i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −4 − 4i"
+  },
+  {
+    "id": "h6_26",
+    "topic": "Kompleks sonlar",
+    "q": "(1 − i)⁵ ni Muavr formulasi bilan hisoblang",
+    "options": [
+      "r = 3, φ = π/2",
+      "−4 + 4i",
+      "4√2 (cos(π/4) + i sin(π/4))",
+      "b + 2ai"
+    ],
+    "answer": 1,
+    "answerText": "−4 + 4i",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −4 + 4i"
+  },
+  {
+    "id": "h6_27",
+    "topic": "Kompleks sonlar",
+    "q": "z = 1 + √3·i ni ko‘rsatkichli shaklda tasvirlang",
+    "options": [
+      "−4 + 4i",
+      "x₁,₂ = −1 ± 2i",
+      "2·e^(iπ/3)",
+      "4a² − b² − 4abi"
+    ],
+    "answer": 2,
+    "answerText": "2·e^(iπ/3)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2·e^(iπ/3)"
+  },
+  {
+    "id": "h6_28",
+    "topic": "Kompleks sonlar",
+    "q": "z = 1 − √3·i ni ko‘rsatkichli shaklda tasvirlang",
+    "options": [
+      "2·e^(iπ/3)",
+      "4√2 (cos(π/4) + i sin(π/4))",
+      "−3/5 − (4/5)i",
+      "2·e^(i5π/3)"
+    ],
+    "answer": 3,
+    "answerText": "2·e^(i5π/3)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2·e^(i5π/3)"
+  },
+  {
+    "id": "h6_29",
+    "topic": "Kompleks sonlar",
+    "q": "z = −1 + √3·i ni ko‘rsatkichli shaklda tasvirlang",
+    "options": [
+      "r = 2, φ = 3π/2",
+      "2·e^(i2π/3)",
+      "−i",
+      "4a² − b² − 4abi"
+    ],
+    "answer": 1,
+    "answerText": "2·e^(i2π/3)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2·e^(i2π/3)"
+  },
+  {
+    "id": "h6_30",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) (2x³ + x² − 5) / (x³ + x − 2)",
+    "options": [
+      "1/10",
+      "2",
+      "e²",
+      "1/3"
+    ],
+    "answer": 1,
+    "answerText": "2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2"
+  },
+  {
+    "id": "h6_31",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) (3x + 5) / (3x² + 2x + 4)",
+    "options": [
+      "8",
+      "1/6",
+      "1,5",
+      "0"
+    ],
+    "answer": 3,
+    "answerText": "0",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 0"
+  },
+  {
+    "id": "h6_32",
+    "topic": "Limitlar",
+    "q": "lim(n→∞) (2n−1)(n−2)(n−3) / (3n³ + 2n² + n)",
+    "options": [
+      "2/3",
+      "2,5",
+      "a / b",
+      "1/2"
+    ],
+    "answer": 0,
+    "answerText": "2/3",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2/3"
+  },
+  {
+    "id": "h6_33",
+    "topic": "Limitlar",
+    "q": "lim(n→∞) (√(n² + 3n + 1) + n) / (2n + 3)",
+    "options": [
+      "e²",
+      "1",
+      "0",
+      "1/10"
+    ],
+    "answer": 1,
+    "answerText": "1",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1"
+  },
+  {
+    "id": "h6_34",
+    "topic": "Limitlar",
+    "q": "lim(n→∞) (1 + 2 + 3 + ... + n) / n²",
+    "options": [
+      "8",
+      "1/2",
+      "e⁻²",
+      "1,5"
+    ],
+    "answer": 1,
+    "answerText": "1/2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/2"
+  },
+  {
+    "id": "h6_35",
+    "topic": "Limitlar",
+    "q": "lim(n→∞) (2ⁿ + 3) / (2ⁿ − 3)",
+    "options": [
+      "4/3",
+      "1/2",
+      "2,5",
+      "1"
+    ],
+    "answer": 3,
+    "answerText": "1",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1"
+  },
+  {
+    "id": "h6_36",
+    "topic": "Limitlar",
+    "q": "lim(n→∞) (5ⁿ − 3) / (5ⁿ⁺¹ + 2)",
+    "options": [
+      "1/5",
+      "3",
+      "e²",
+      "0"
+    ],
+    "answer": 0,
+    "answerText": "1/5",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/5"
+  },
+  {
+    "id": "h6_37",
+    "topic": "Limitlar",
+    "q": "lim(x→3) (x − 3) / (x² − 9)",
+    "options": [
+      "e⁻²",
+      "1/6",
+      "k",
+      "8"
+    ],
+    "answer": 1,
+    "answerText": "1/6",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/6"
+  },
+  {
+    "id": "h6_38",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (2x³ − 2x²) / (5x³ − 4x²)",
+    "options": [
+      "4/3",
+      "1/2",
+      "5",
+      "2,5"
+    ],
+    "answer": 1,
+    "answerText": "1/2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/2"
+  },
+  {
+    "id": "h6_39",
+    "topic": "Limitlar",
+    "q": "lim(x→2) (3x² − 8x + 4) / (5x² − 14x + 8)",
+    "options": [
+      "4",
+      "0",
+      "3",
+      "2/3"
+    ],
+    "answer": 3,
+    "answerText": "2/3",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2/3"
+  },
+  {
+    "id": "h6_40",
+    "topic": "Limitlar",
+    "q": "lim(x→−3) (2x² + x − 15) / (3x² + 7x − 6)",
+    "options": [
+      "1",
+      "1/5",
+      "e⁻²",
+      "k"
+    ],
+    "answer": 0,
+    "answerText": "1",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1"
+  },
+  {
+    "id": "h6_41",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (1 − √(1 − x²)) / x²",
+    "options": [
+      "5",
+      "1/2",
+      "5/4",
+      "4/3"
+    ],
+    "answer": 1,
+    "answerText": "1/2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/2"
+  },
+  {
+    "id": "h6_42",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (√(x + 1) − 1) / x",
+    "options": [
+      "3",
+      "4",
+      "1/2",
+      "1/16"
+    ],
+    "answer": 2,
+    "answerText": "1/2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/2"
+  },
+  {
+    "id": "h6_43",
+    "topic": "Limitlar",
+    "q": "lim(x→1) (x³ − 1) / (x − 1)",
+    "options": [
+      "−0,5",
+      "k",
+      "1/2",
+      "3"
+    ],
+    "answer": 3,
+    "answerText": "3",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 3"
+  },
+  {
+    "id": "h6_44",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (√(1+x+x²) − √(1−x+x²)) / x",
+    "options": [
+      "1",
+      "2/3",
+      "5",
+      "5/4"
+    ],
+    "answer": 0,
+    "answerText": "1",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1"
+  },
+  {
+    "id": "h6_45",
+    "topic": "Limitlar",
+    "q": "lim(x→5) (√(x − 1) − 2) / (x − 5)",
+    "options": [
+      "1/16",
+      "1/4",
+      "e^(1/2)",
+      "4"
+    ],
+    "answer": 1,
+    "answerText": "1/4",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/4"
+  },
+  {
+    "id": "h6_46",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) (5x² − 6x + 3) / (2x² − 4x + 1)",
+    "options": [
+      "1/2",
+      "−0,5",
+      "2,5",
+      "3/2"
+    ],
+    "answer": 2,
+    "answerText": "2,5",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2,5"
+  },
+  {
+    "id": "h6_47",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) (6x² + 5x + 7) / (3x² + 4x − 2)",
+    "options": [
+      "1/4",
+      "5/4",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "answerText": "2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2"
+  },
+  {
+    "id": "h6_48",
+    "topic": "Limitlar",
+    "q": "lim(n→∞) (√(n + 1) − √(n − 1))",
+    "options": [
+      "0",
+      "2",
+      "1/16",
+      "e^(1/2)"
+    ],
+    "answer": 0,
+    "answerText": "0",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 0"
+  },
+  {
+    "id": "h6_49",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (√(4 − x) − √(4 + x)) / x",
+    "options": [
+      "3/2",
+      "−0,5",
+      "e⁵",
+      "2,5"
+    ],
+    "answer": 1,
+    "answerText": "−0,5",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −0,5"
+  },
+  {
+    "id": "h6_50",
+    "topic": "Limitlar",
+    "q": "lim(x→+∞) (√(x² + 3x − 3) − x)",
+    "options": [
+      "2/3",
+      "3",
+      "1,5",
+      "1/3"
+    ],
+    "answer": 2,
+    "answerText": "1,5",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1,5"
+  },
+  {
+    "id": "h6_51",
+    "topic": "Limitlar",
+    "q": "lim(x→1) (4x⁵ + 9x + 7) / (3x⁶ + x⁸ + 1)",
+    "options": [
+      "1/5",
+      "e^(1/2)",
+      "2",
+      "4"
+    ],
+    "answer": 3,
+    "answerText": "4",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 4"
+  },
+  {
+    "id": "h6_52",
+    "topic": "Limitlar",
+    "q": "lim(x→5) (2x² − 5x − 25) / (x² − 25)",
+    "options": [
+      "e⁵",
+      "1,5",
+      "a / b",
+      "3/2"
+    ],
+    "answer": 1,
+    "answerText": "1,5",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1,5"
+  },
+  {
+    "id": "h6_53",
+    "topic": "Limitlar",
+    "q": "lim(x→2) (x² − 5x + 6) / (x² − 7x + 10)",
+    "options": [
+      "4",
+      "1/3",
+      "1/10",
+      "3"
+    ],
+    "answer": 1,
+    "answerText": "1/3",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/3"
+  },
+  {
+    "id": "h6_54",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) (2x³ + x + 5) / (x³ + 2x + 1)",
+    "options": [
+      "0",
+      "1/6",
+      "2",
+      "1,5"
+    ],
+    "answer": 2,
+    "answerText": "2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2"
+  },
+  {
+    "id": "h6_55",
+    "topic": "Limitlar",
+    "q": "lim(x→0) sin(4x) / (3x)",
+    "options": [
+      "1",
+      "e⁵",
+      "a / b",
+      "4/3"
+    ],
+    "answer": 3,
+    "answerText": "4/3",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 4/3"
+  },
+  {
+    "id": "h6_56",
+    "topic": "Limitlar",
+    "q": "lim(x→0) arcsin(3x) / (2x)",
+    "options": [
+      "1/10",
+      "3/2",
+      "e²",
+      "4"
+    ],
+    "answer": 1,
+    "answerText": "3/2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 3/2"
+  },
+  {
+    "id": "h6_57",
+    "topic": "Limitlar",
+    "q": "lim(x→0) tg²(x/2) / x²",
+    "options": [
+      "1,5",
+      "1/4",
+      "8",
+      "1/5"
+    ],
+    "answer": 1,
+    "answerText": "1/4",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/4"
+  },
+  {
+    "id": "h6_58",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (sin 3x + sin x) / (sin 2x · cos x) — aniqlang",
+    "options": [
+      "a / b",
+      "1/2",
+      "2",
+      "2,5"
+    ],
+    "answer": 2,
+    "answerText": "2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2"
+  },
+  {
+    "id": "h6_59",
+    "topic": "Limitlar",
+    "q": "lim(x→0) sin³(2x) / x³",
+    "options": [
+      "0",
+      "1/10",
+      "e²",
+      "8"
+    ],
+    "answer": 3,
+    "answerText": "8",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 8"
+  },
+  {
+    "id": "h6_60",
+    "topic": "Limitlar",
+    "q": "lim(x→0) sin²(x/4) / x²",
+    "options": [
+      "3/2",
+      "1/16",
+      "e⁻²",
+      "−0,5"
+    ],
+    "answer": 1,
+    "answerText": "1/16",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/16"
+  },
+  {
+    "id": "h6_61",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (1 − cos x) / (5x²)",
+    "options": [
+      "1/4",
+      "1/10",
+      "1/3",
+      "1"
+    ],
+    "answer": 1,
+    "answerText": "1/10",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/10"
+  },
+  {
+    "id": "h6_62",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (cos x − cos³x) / x²",
+    "options": [
+      "3",
+      "e²",
+      "0",
+      "1"
+    ],
+    "answer": 3,
+    "answerText": "1",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1"
+  },
+  {
+    "id": "h6_63",
+    "topic": "Limitlar",
+    "q": "lim(x→0) 5x / arctg x",
+    "options": [
+      "5",
+      "k",
+      "3/2",
+      "e⁻²"
+    ],
+    "answer": 0,
+    "answerText": "5",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 5"
+  },
+  {
+    "id": "h6_64",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) ((x + 3) / (x − 2))ˣ",
+    "options": [
+      "1/3",
+      "e⁵",
+      "1/10",
+      "1/4"
+    ],
+    "answer": 1,
+    "answerText": "e⁵",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): e⁵"
+  },
+  {
+    "id": "h6_65",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) (1 − 1/x)²ˣ",
+    "options": [
+      "1/6",
+      "e⁻²",
+      "1,5",
+      "0"
+    ],
+    "answer": 1,
+    "answerText": "e⁻²",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): e⁻²"
+  },
+  {
+    "id": "h6_66",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) ((4x + 1) / (4x))²ˣ",
+    "options": [
+      "1/2",
+      "e⁵",
+      "k",
+      "e^(1/2)"
+    ],
+    "answer": 3,
+    "answerText": "e^(1/2)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): e^(1/2)"
+  },
+  {
+    "id": "h6_67",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (1 + 2x)^(1/x)",
+    "options": [
+      "e²",
+      "5/4",
+      "1/3",
+      "1/10"
+    ],
+    "answer": 0,
+    "answerText": "e²",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): e²"
+  },
+  {
+    "id": "h6_68",
+    "topic": "Limitlar",
+    "q": "lim(x→0) sin(5x) / tg(4x)",
+    "options": [
+      "1,5",
+      "5/4",
+      "8",
+      "1/6"
+    ],
+    "answer": 1,
+    "answerText": "5/4",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 5/4"
+  },
+  {
+    "id": "h6_69",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (e⁴ˣ − 1) / tg(3x)",
+    "options": [
+      "1/2",
+      "4/3",
+      "2,5",
+      "k"
+    ],
+    "answer": 1,
+    "answerText": "4/3",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 4/3"
+  },
+  {
+    "id": "h6_70",
+    "topic": "Limitlar",
+    "q": "lim(x→0) sin(ax) / sin(bx)",
+    "options": [
+      "2/3",
+      "1/10",
+      "e²",
+      "a / b"
+    ],
+    "answer": 3,
+    "answerText": "a / b",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): a / b"
+  },
+  {
+    "id": "h6_71",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) ((x + 1) / (x − 1))ˣ",
+    "options": [
+      "e²",
+      "e⁻²",
+      "1,5",
+      "8"
+    ],
+    "answer": 0,
+    "answerText": "e²",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): e²"
+  },
+  {
+    "id": "h6_72",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (1 − cos x) / x²",
+    "options": [
+      "−0,5",
+      "1/2",
+      "3/2",
+      "1/5"
+    ],
+    "answer": 1,
+    "answerText": "1/2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/2"
+  },
+  {
+    "id": "h6_73",
+    "topic": "Limitlar",
+    "q": "lim(x→0) ln(1 + kx) / x",
+    "options": [
+      "e²",
+      "2/3",
+      "k",
+      "3"
+    ],
+    "answer": 2,
+    "answerText": "k",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): k"
+  },
+  {
+    "id": "h6_74",
+    "topic": "Hosila & Differensial",
+    "q": "f(t) = ln(1 + a⁻²ᵗ) bo‘lsa, f'(0) = ?",
+    "options": [
+      "1 / √(x − x²)",
+      "−(x·sin x + 2·cos x) / x³",
+      "Lagranj teoremasi",
+      "−ln a"
+    ],
+    "answer": 3,
+    "answerText": "−ln a",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −ln a"
+  },
+  {
+    "id": "h6_75",
+    "topic": "Hosila & Differensial",
+    "q": "y = arccos(1 − 2x) bo‘lsa, y' = ?",
+    "options": [
+      "1 / √(x − x²)",
+      "0,004",
+      "(x·cos x − 3·sin x) / x⁴",
+      "((1 − ln x) / x²) dx"
+    ],
+    "answer": 0,
+    "answerText": "1 / √(x − x²)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1 / √(x − x²)"
+  },
+  {
+    "id": "h6_76",
+    "topic": "Hosila & Differensial",
+    "q": "y = arcsin(e²ˣ) bo‘lsa, y' = ?",
+    "options": [
+      "1 / ln 2",
+      "2e²ˣ / √(1 − e⁴ˣ)",
+      "dx / √(1 + x²)",
+      "2x·cos(x²)"
+    ],
+    "answer": 1,
+    "answerText": "2e²ˣ / √(1 − e⁴ˣ)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2e²ˣ / √(1 − e⁴ˣ)"
+  },
+  {
+    "id": "h6_77",
+    "topic": "Hosila & Differensial",
+    "q": "y = ln(x + √(1 + x²)) funksiyaning differensiali dy = ?",
+    "options": [
+      "1/x + e⁻ˣ",
+      "1,9938",
+      "dx / √(1 + x²)",
+      "d²y = f''(x) dx²"
+    ],
+    "answer": 2,
+    "answerText": "dx / √(1 + x²)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): dx / √(1 + x²)"
+  },
+  {
+    "id": "h6_78",
+    "topic": "Hosila & Differensial",
+    "q": "y = e^(−x³) bo‘lsa, dy = ?",
+    "options": [
+      "(2e²ˣ / (1 + e⁴ˣ)) dx",
+      "−2xy",
+      "c = 2",
+      "−3x²·e^(−x³) dx"
+    ],
+    "answer": 3,
+    "answerText": "−3x²·e^(−x³) dx",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −3x²·e^(−x³) dx"
+  },
+  {
+    "id": "h6_79",
+    "topic": "Hosila & Differensial",
+    "q": "y = arctg(e²ˣ) funksiyaning differensiali dy = ?",
+    "options": [
+      "(2e²ˣ / (1 + e⁴ˣ)) dx",
+      "x / √(4 − x²)³",
+      "dx / (x√(x² − 1))",
+      "0,0037"
+    ],
+    "answer": 0,
+    "answerText": "(2e²ˣ / (1 + e⁴ˣ)) dx",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (2e²ˣ / (1 + e⁴ˣ)) dx"
+  },
+  {
+    "id": "h6_80",
+    "topic": "Hosila & Differensial",
+    "q": "y = x³ ln x bo‘lsa, dy = ?",
+    "options": [
+      "1 / √(x − x²)",
+      "(3x² ln x + x²) dx",
+      "−dx / (x√(x² − 1))",
+      "(f(b)−f(a))/(g(b)−g(a)) = f'(c)/g'(c)"
+    ],
+    "answer": 1,
+    "answerText": "(3x² ln x + x²) dx",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (3x² ln x + x²) dx"
+  },
+  {
+    "id": "h6_81",
+    "topic": "Hosila & Differensial",
+    "q": "d(arcsin(1/x)) ni hisoblang",
+    "options": [
+      "4,42",
+      "0,02",
+      "−dx / (x√(x² − 1))",
+      "2e⁻ˣ·cos x"
+    ],
+    "answer": 2,
+    "answerText": "−dx / (x√(x² − 1))",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −dx / (x√(x² − 1))"
+  },
+  {
+    "id": "h6_82",
+    "topic": "Uzluksizlik",
+    "q": "x = 3 nuqta y = 5/(3 − x) funksiya uchun qanday nuqta?",
+    "options": [
+      "x / √(4 − x²)³",
+      "dx / (x√(x² − 1))",
+      "0,0037",
+      "Ikkinchi tur uzilish nuqtasi"
+    ],
+    "answer": 3,
+    "answerText": "Ikkinchi tur uzilish nuqtasi",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): Ikkinchi tur uzilish nuqtasi"
+  },
+  {
+    "id": "h6_83",
+    "topic": "Uzluksizlik",
+    "q": "x = 0 nuqta f(x) = sin(x)/x funksiya uchun qanday nuqta?",
+    "options": [
+      "−4",
+      "Bartaraf qilish mumkin bo‘lgan uzilish nuqtasi",
+      "M₀(1; 2)",
+      "(f(b)−f(a))/(g(b)−g(a)) = f'(c)/g'(c)"
+    ],
+    "answer": 1,
+    "answerText": "Bartaraf qilish mumkin bo‘lgan uzilish nuqtasi",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): Bartaraf qilish mumkin bo‘lgan uzilish nuqtasi"
+  },
+  {
+    "id": "h6_84",
+    "topic": "Uzluksizlik",
+    "q": "x = 0 nuqta f(x) = cos(x)/x funksiya uchun qanday nuqta?",
+    "options": [
+      "ln|ln x| + C",
+      "Ikkinchi tur uzilish nuqtasi",
+      "ln|x − 2| + ln|x + 2| + C",
+      "−(1/3)ln|1 + 3cos x| + C"
+    ],
+    "answer": 1,
+    "answerText": "Ikkinchi tur uzilish nuqtasi",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): Ikkinchi tur uzilish nuqtasi"
+  },
+  {
+    "id": "h6_85",
+    "topic": "Hosila & Differensial",
+    "q": "y = sin²(x⁵) bo‘lsa, y' = ?",
+    "options": [
+      "0,004",
+      "6 − 27·cos(3t)",
+      "5x⁴·sin(2x⁵)",
+      "(2 + 4x + x²)·eˣ"
+    ],
+    "answer": 2,
+    "answerText": "5x⁴·sin(2x⁵)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 5x⁴·sin(2x⁵)"
+  },
+  {
+    "id": "h6_86",
+    "topic": "Hosila & Differensial",
+    "q": "y = cos²(x³) bo‘lsa, y' = ?",
+    "options": [
+      "1/(x·ln 5) − 2e²ˣ",
+      "2e²ˣ / √(1 − e⁴ˣ)",
+      "−dx / (x√(x² − 1))",
+      "−3x²·sin(2x³)"
+    ],
+    "answer": 3,
+    "answerText": "−3x²·sin(2x³)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −3x²·sin(2x³)"
+  },
+  {
+    "id": "h6_87",
+    "topic": "Hosila & Differensial",
+    "q": "y = sin(x)/x³ bo‘lsa, y' = ?",
+    "options": [
+      "−(x·sin x + 2·cos x) / x³",
+      "(x·cos x − 3·sin x) / x⁴",
+      "Lagranj teoremasi",
+      "d²y = f''(x) dx²"
+    ],
+    "answer": 1,
+    "answerText": "(x·cos x − 3·sin x) / x⁴",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (x·cos x − 3·sin x) / x⁴"
+  },
+  {
+    "id": "h6_88",
+    "topic": "Hosila & Differensial",
+    "q": "r(φ) = a^√(2cos 2φ) bo‘lsa, r'(0) = ?",
+    "options": [
+      "−3x²·sin(2x³)",
+      "0",
+      "((1 − ln x) / x²) dx",
+      "−3x²·e^(−x³) dx"
+    ],
+    "answer": 1,
+    "answerText": "0",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 0"
+  },
+  {
+    "id": "h6_89",
+    "topic": "Hosila & Differensial",
+    "q": "y = ln x − e⁻ˣ + c³ bo‘lsa, y' = ?",
+    "options": [
+      "x / √(4 − x²)³",
+      "2x·cos(x²)",
+      "1/x + e⁻ˣ",
+      "1 / ln 2"
+    ],
+    "answer": 2,
+    "answerText": "1/x + e⁻ˣ",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/x + e⁻ˣ"
+  },
+  {
+    "id": "h6_90",
+    "topic": "Hosila & Differensial",
+    "q": "y = log₅x − e²ˣ − a² bo‘lsa, y' = ?",
+    "options": [
+      "1/(x·ln 5) − 2e²ˣ",
+      "1,9938",
+      "(3x² ln x + x²) dx",
+      "0"
+    ],
+    "answer": 0,
+    "answerText": "1/(x·ln 5) − 2e²ˣ",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/(x·ln 5) − 2e²ˣ"
+  },
+  {
+    "id": "h6_91",
+    "topic": "Hosila & Differensial",
+    "q": "d(arccos(1/x)) ni hisoblang",
+    "options": [
+      "−2xy",
+      "dx / (x√(x² − 1))",
+      "c = 2",
+      "2e⁻ˣ·cos x"
+    ],
+    "answer": 1,
+    "answerText": "dx / (x√(x² − 1))",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): dx / (x√(x² − 1))"
+  },
+  {
+    "id": "h6_92",
+    "topic": "Hosila & Differensial",
+    "q": "d(ln x / x) ni hisoblang",
+    "options": [
+      "1/(x·ln 5) − 2e²ˣ",
+      "((1 − ln x) / x²) dx",
+      "0,0037",
+      "5x⁴·sin(2x⁵)"
+    ],
+    "answer": 1,
+    "answerText": "((1 − ln x) / x²) dx",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): ((1 − ln x) / x²) dx"
+  },
+  {
+    "id": "h6_93",
+    "topic": "Hosila & Differensial",
+    "q": "Differensial yordamida √84 ning taqribiy qiymatini toping",
+    "options": [
+      "1 / √(x − x²)",
+      "8x / (4 + x²)²",
+      "(f(b)−f(a))/(g(b)−g(a)) = f'(c)/g'(c)",
+      "4,42"
+    ],
+    "answer": 3,
+    "answerText": "4,42",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 4,42"
+  },
+  {
+    "id": "h6_94",
+    "topic": "Hosila & Differensial",
+    "q": "Differensial yordamida ⁴√15,8 ning taqribiy qiymatini toping",
+    "options": [
+      "1,9938",
+      "0,02",
+      "(x·cos x − 3·sin x) / x⁴",
+      "((1 − ln x) / x²) dx"
+    ],
+    "answer": 0,
+    "answerText": "1,9938",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1,9938"
+  },
+  {
+    "id": "h6_95",
+    "topic": "Hosila & Differensial",
+    "q": "Differensial yordamida tg(46°) ning taqribiy qiymatini toping",
+    "options": [
+      "π / 4",
+      "1,035",
+      "dx / √(1 + x²)",
+      "(2 + 4x + x²)·eˣ"
+    ],
+    "answer": 1,
+    "answerText": "1,035",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1,035"
+  },
+  {
+    "id": "h6_96",
+    "topic": "Hosila & Differensial",
+    "q": "Kubning hajmi 27 dan 27,1 m³ ga oshsa, tomoni orttirmasi ≈ ?",
+    "options": [
+      "1,9938",
+      "0,0037",
+      "√3 / 3",
+      "1/x + e⁻ˣ"
+    ],
+    "answer": 1,
+    "answerText": "0,0037",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 0,0037"
+  },
+  {
+    "id": "h6_97",
+    "topic": "Hosila & Differensial",
+    "q": "Kubning hajmi 125 dan 125,3 m³ ga oshsa, tomoni orttirmasi ≈ ?",
+    "options": [
+      "(2e²ˣ / (1 + e⁴ˣ)) dx",
+      "Lagranj teoremasi",
+      "−ln a",
+      "0,004"
+    ],
+    "answer": 3,
+    "answerText": "0,004",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 0,004"
+  },
+  {
+    "id": "h6_98",
+    "topic": "Hosila & Differensial",
+    "q": "Kubning hajmi 8 dan 8,24 m³ ga oshsa, tomoni orttirmasi ≈ ?",
+    "options": [
+      "0,02",
+      "6 − 27·cos(3t)",
+      "dx / (x√(x² − 1))",
+      "0,0037"
+    ],
+    "answer": 0,
+    "answerText": "0,02",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 0,02"
+  },
+  {
+    "id": "h6_99",
+    "topic": "Hosila & Differensial",
+    "q": "Funksiyaning ikkinchi tartibli differensiali formulasi",
+    "options": [
+      "2e²ˣ / √(1 − e⁴ˣ)",
+      "d²y = f''(x) dx²",
+      "−dx / (x√(x² − 1))",
+      "1 / ln 2"
+    ],
+    "answer": 1,
+    "answerText": "d²y = f''(x) dx²",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): d²y = f''(x) dx²"
+  },
+  {
+    "id": "h6_100",
+    "topic": "Hosila & Differensial",
+    "q": "f(x) = √(x + 2√x) bo‘lsa, f'(1) = ?",
+    "options": [
+      "4,42",
+      "0,02",
+      "√3 / 3",
+      "−(x·sin x + 2·cos x) / x³"
+    ],
+    "answer": 2,
+    "answerText": "√3 / 3",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): √3 / 3"
+  },
+  {
+    "id": "h6_101",
+    "topic": "Hosila & Differensial",
+    "q": "y = arcsin(x/2) bo‘lsa, y'' = ?",
+    "options": [
+      "−3x²·sin(2x³)",
+      "c = 2",
+      "−3x²·e^(−x³) dx",
+      "x / √(4 − x²)³"
+    ],
+    "answer": 3,
+    "answerText": "x / √(4 − x²)³",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): x / √(4 − x²)³"
+  },
+  {
+    "id": "h6_102",
+    "topic": "Hosila & Differensial",
+    "q": "x = t³ + sin(3t) bo‘lsa, x''' = ?",
+    "options": [
+      "6 − 27·cos(3t)",
+      "2x·cos(x²)",
+      "1,035",
+      "√3 / 3"
+    ],
+    "answer": 0,
+    "answerText": "6 − 27·cos(3t)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 6 − 27·cos(3t)"
+  },
+  {
+    "id": "h6_103",
+    "topic": "Hosila & Differensial",
+    "q": "y = e^(−x)(cos x + sin x) bo‘lsa, y' = ?",
+    "options": [
+      "(3x² ln x + x²) dx",
+      "2e⁻ˣ·cos x",
+      "0",
+      "1 / √(x − x²)"
+    ],
+    "answer": 1,
+    "answerText": "2e⁻ˣ·cos x",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2e⁻ˣ·cos x"
+  },
+  {
+    "id": "h6_104",
+    "topic": "Hosila & Differensial",
+    "q": "y = cos(x)/x² bo‘lsa, y' = ?",
+    "options": [
+      "0,004",
+      "6 − 27·cos(3t)",
+      "−(x·sin x + 2·cos x) / x³",
+      "−2xy"
+    ],
+    "answer": 2,
+    "answerText": "−(x·sin x + 2·cos x) / x³",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −(x·sin x + 2·cos x) / x³"
+  },
+  {
+    "id": "h6_105",
+    "topic": "Hosila & Differensial",
+    "q": "y = x²/(4 + x²) bo‘lsa, y' = ?",
+    "options": [
+      "1/(x·ln 5) − 2e²ˣ",
+      "dx / √(1 + x²)",
+      "5x⁴·sin(2x⁵)",
+      "8x / (4 + x²)²"
+    ],
+    "answer": 3,
+    "answerText": "8x / (4 + x²)²",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 8x / (4 + x²)²"
+  },
+  {
+    "id": "h6_106",
+    "topic": "Hosila & Differensial",
+    "q": "y = sin(x²) − a² bo‘lsa, y' = ?",
+    "options": [
+      "2x·cos(x²)",
+      "(f(b)−f(a))/(g(b)−g(a)) = f'(c)/g'(c)",
+      "d²y = f''(x) dx²",
+      "−(x·sin x + 2·cos x) / x³"
+    ],
+    "answer": 0,
+    "answerText": "2x·cos(x²)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2x·cos(x²)"
+  },
+  {
+    "id": "h6_107",
+    "topic": "Hosila & Differensial",
+    "q": "y = x²·eˣ bo‘lsa, y'' = ?",
+    "options": [
+      "(x·cos x − 3·sin x) / x⁴",
+      "(2 + 4x + x²)·eˣ",
+      "((1 − ln x) / x²) dx",
+      "(2e²ˣ / (1 + e⁴ˣ)) dx"
+    ],
+    "answer": 1,
+    "answerText": "(2 + 4x + x²)·eˣ",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (2 + 4x + x²)·eˣ"
+  },
+  {
+    "id": "h6_108",
+    "topic": "Hosila & Differensial",
+    "q": "x² + ln y = 0 oshkormas funksiya berilgan. y' = ?",
+    "options": [
+      "x / √(4 − x²)³",
+      "2x·cos(x²)",
+      "−2xy",
+      "π / 4"
+    ],
+    "answer": 2,
+    "answerText": "−2xy",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −2xy"
+  },
+  {
+    "id": "h6_109",
+    "topic": "Hosila & Differensial",
+    "q": "f(x) = [a,b] da uzluksiz, (a,b) da differensiallanuvchi, (f(b)−f(a))/(b−a) = f'(c) qaysi teorema?",
+    "options": [
+      "1,9938",
+      "−dx / (x√(x² − 1))",
+      "1/x + e⁻ˣ",
+      "Lagranj teoremasi"
+    ],
+    "answer": 3,
+    "answerText": "Lagranj teoremasi",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): Lagranj teoremasi"
+  },
+  {
+    "id": "h6_110",
+    "topic": "Hosila & Differensial",
+    "q": "Koshi teoremasi formulasini ko‘rsating",
+    "options": [
+      "−2xy",
+      "(f(b)−f(a))/(g(b)−g(a)) = f'(c)/g'(c)",
+      "−ln a",
+      "2e⁻ˣ·cos x"
+    ],
+    "answer": 1,
+    "answerText": "(f(b)−f(a))/(g(b)−g(a)) = f'(c)/g'(c)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (f(b)−f(a))/(g(b)−g(a)) = f'(c)/g'(c)"
+  },
+  {
+    "id": "h6_111",
+    "topic": "Hosila & Differensial",
+    "q": "y = ln x funksiyaga [1; 2] da Lagranj teoremasi bo‘yicha c = ?",
+    "options": [
+      "dx / (x√(x² − 1))",
+      "1 / ln 2",
+      "0,0037",
+      "−3x²·sin(2x³)"
+    ],
+    "answer": 1,
+    "answerText": "1 / ln 2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1 / ln 2"
+  },
+  {
+    "id": "h6_112",
+    "topic": "Hosila & Differensial",
+    "q": "[0; 1] kesmada f(x) = x − x³ uchun Roll teoremasi c nuqtasi",
+    "options": [
+      "2x·cos(x²)",
+      "1 / ln 2",
+      "√3 / 3",
+      "2e²ˣ / √(1 − e⁴ˣ)"
+    ],
+    "answer": 2,
+    "answerText": "√3 / 3",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): √3 / 3"
+  },
+  {
+    "id": "h6_113",
+    "topic": "Hosila & Differensial",
+    "q": "[0; π/2] da f(x)=sin x, g(x)=cos x uchun Koshi c nuqtasi",
+    "options": [
+      "0,02",
+      "0",
+      "4,42",
+      "π / 4"
+    ],
+    "answer": 3,
+    "answerText": "π / 4",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): π / 4"
+  },
+  {
+    "id": "h6_114",
+    "topic": "Hosila & Differensial",
+    "q": "[1; 3] da f(x) = x² − 4x + 3 uchun Roll teoremasi c nuqtasi",
+    "options": [
+      "π / 4",
+      "c = 2",
+      "−3x²·e^(−x³) dx",
+      "(2 + 4x + x²)·eˣ"
+    ],
+    "answer": 1,
+    "answerText": "c = 2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): c = 2"
+  },
+  {
+    "id": "h6_115",
+    "topic": "Ekstremum & Lopital",
+    "q": "Lopital: lim(x→∞) (2x³ + x² − 5) / (x³ + x − 2)",
+    "options": [
+      "−1/6",
+      "2",
+      "M₀(0; −6)",
+      "x = 2 da y_max(2) = 4"
+    ],
+    "answer": 1,
+    "answerText": "2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2"
+  },
+  {
+    "id": "h6_116",
+    "topic": "Ekstremum & Lopital",
+    "q": "Lopital: lim(x→∞) (18x² + 5) / (3x² + 2x + 4)",
+    "options": [
+      "2",
+      "e⁻⁶",
+      "6",
+      "x = ±1 vertikal, y = 1 gorizontal"
+    ],
+    "answer": 2,
+    "answerText": "6",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 6"
+  },
+  {
+    "id": "h6_117",
+    "topic": "Ekstremum & Lopital",
+    "q": "Lopital: lim(x→−2) (x² − 4) / (x + 2)",
+    "options": [
+      "x = 2 da y_max(2) = 4",
+      "0",
+      "M₀(1; 2)",
+      "−4"
+    ],
+    "answer": 3,
+    "answerText": "−4",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −4"
+  },
+  {
+    "id": "h6_118",
+    "topic": "Ekstremum & Lopital",
+    "q": "Lopital: lim(x→−3) (x + 3) / (x² − 9)",
+    "options": [
+      "x = 3 vertikal, y = x − 3 og‘ma",
+      "−1/6",
+      "2",
+      "M₀(4; 20)"
+    ],
+    "answer": 1,
+    "answerText": "−1/6",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −1/6"
+  },
+  {
+    "id": "h6_119",
+    "topic": "Ekstremum & Lopital",
+    "q": "Lopital: lim(x→∞) ln(x) / x²",
+    "options": [
+      "x = e da y_max(e) = 1/e",
+      "0",
+      "−1/6",
+      "y = 1 gorizontal asimptota"
+    ],
+    "answer": 1,
+    "answerText": "0",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 0"
+  },
+  {
+    "id": "h6_120",
+    "topic": "Ekstremum & Lopital",
+    "q": "Lopital: lim(x→0) arcsin(3x) / (e²ˣ − e⁻ˣ)",
+    "options": [
+      "M₀(4; 20)",
+      "x = 0 da y_min(0) = 0",
+      "6",
+      "1"
+    ],
+    "answer": 3,
+    "answerText": "1",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1"
+  },
+  {
+    "id": "h6_121",
+    "topic": "Ekstremum & Lopital",
+    "q": "Lopital: lim(x→0) (cos 2x)^(3/x²)",
+    "options": [
+      "e⁻⁶",
+      "y = 1 gorizontal asimptota",
+      "Ekstremum mavjud emas",
+      "0"
+    ],
+    "answer": 0,
+    "answerText": "e⁻⁶",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): e⁻⁶"
+  },
+  {
+    "id": "h6_122",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = (x − 4)⁵ + 4x + 4 funksiyaning egilish nuqtasi",
+    "options": [
+      "M₀(0; −6)",
+      "M₀(4; 20)",
+      "x = 0 da y_min(0) = 0",
+      "−4"
+    ],
+    "answer": 1,
+    "answerText": "M₀(4; 20)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): M₀(4; 20)"
+  },
+  {
+    "id": "h6_123",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = x³ + 5x − 6 funksiyaning egilish nuqtasi",
+    "options": [
+      "x = ±1 vertikal, y = 1 gorizontal",
+      "M₀(0; −6)",
+      "Ekstremum mavjud emas",
+      "1"
+    ],
+    "answer": 1,
+    "answerText": "M₀(0; −6)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): M₀(0; −6)"
+  },
+  {
+    "id": "h6_124",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = 3x⁵ − 5x⁴ + 4 funksiyaning egilish nuqtasi",
+    "options": [
+      "−4",
+      "M₀(0; −6)",
+      "x = 2 da y_max(2) = 4",
+      "M₀(1; 2)"
+    ],
+    "answer": 3,
+    "answerText": "M₀(1; 2)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): M₀(1; 2)"
+  },
+  {
+    "id": "h6_125",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = x²/(x² + 1) funksiyaning asimptotasi",
+    "options": [
+      "y = 1 gorizontal asimptota",
+      "1",
+      "x = 3 vertikal, y = x − 3 og‘ma",
+      "2"
+    ],
+    "answer": 0,
+    "answerText": "y = 1 gorizontal asimptota",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): y = 1 gorizontal asimptota"
+  },
+  {
+    "id": "h6_126",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = x²/(x² − 1) funksiyaning asimptotalari",
+    "options": [
+      "−1/6",
+      "x = ±1 vertikal, y = 1 gorizontal",
+      "M₀(0; −6)",
+      "x = e da y_max(e) = 1/e"
+    ],
+    "answer": 1,
+    "answerText": "x = ±1 vertikal, y = 1 gorizontal",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): x = ±1 vertikal, y = 1 gorizontal"
+  },
+  {
+    "id": "h6_127",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = (x² − 6x + 3)/(x − 3) funksiyaning asimptotalari",
+    "options": [
+      "e⁻⁶",
+      "x = 3 vertikal, y = x − 3 og‘ma",
+      "x = ±1 vertikal, y = 1 gorizontal",
+      "6"
+    ],
+    "answer": 1,
+    "answerText": "x = 3 vertikal, y = x − 3 og‘ma",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): x = 3 vertikal, y = x − 3 og‘ma"
+  },
+  {
+    "id": "h6_128",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = x²/(x² + 1) funksiyaning ekstremumi",
+    "options": [
+      "x = e da y_max(e) = 1/e",
+      "0",
+      "M₀(1; 2)",
+      "x = 0 da y_min(0) = 0"
+    ],
+    "answer": 3,
+    "answerText": "x = 0 da y_min(0) = 0",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): x = 0 da y_min(0) = 0"
+  },
+  {
+    "id": "h6_129",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = 4x − x² funksiyaning ekstremumi",
+    "options": [
+      "x = 2 da y_max(2) = 4",
+      "6",
+      "M₀(4; 20)",
+      "x = 3 vertikal, y = x − 3 og‘ma"
+    ],
+    "answer": 0,
+    "answerText": "x = 2 da y_max(2) = 4",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): x = 2 da y_max(2) = 4"
+  },
+  {
+    "id": "h6_130",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = ln(x)/x funksiyaning ekstremumi",
+    "options": [
+      "Ekstremum mavjud emas",
+      "x = e da y_max(e) = 1/e",
+      "0",
+      "y = 1 gorizontal asimptota"
+    ],
+    "answer": 1,
+    "answerText": "x = e da y_max(e) = 1/e",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): x = e da y_max(e) = 1/e"
+  },
+  {
+    "id": "h6_131",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = ln x − arctg x funksiyaning ekstremumi",
+    "options": [
+      "x = 0 da y_min(0) = 0",
+      "−4",
+      "Ekstremum mavjud emas",
+      "M₀(4; 20)"
+    ],
+    "answer": 2,
+    "answerText": "Ekstremum mavjud emas",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): Ekstremum mavjud emas"
+  },
+  {
+    "id": "h6_132",
+    "topic": "Integrallar",
+    "q": "∫ (2x / (x² + 1)) dx",
+    "options": [
+      "√(x² + 1) + C",
+      "(15/2)arctg(x/2) + C",
+      "∫[a,b] f(x)dx = F(b) − F(a)",
+      "ln|x² + 1| + C"
+    ],
+    "answer": 3,
+    "answerText": "ln|x² + 1| + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): ln|x² + 1| + C"
+  },
+  {
+    "id": "h6_133",
+    "topic": "Integrallar",
+    "q": "∫ (sin x / (1 + 3cos x)) dx",
+    "options": [
+      "−(1/3)ln|1 + 3cos x| + C",
+      "ln|ln x| + C",
+      "(1/2)arctg(x/2) + C",
+      "ln|x² + 1| + C"
+    ],
+    "answer": 0,
+    "answerText": "−(1/3)ln|1 + 3cos x| + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −(1/3)ln|1 + 3cos x| + C"
+  },
+  {
+    "id": "h6_134",
+    "topic": "Integrallar",
+    "q": "∫ e^(x³)·x² dx",
+    "options": [
+      "−(1/3)ln|1 + 3cos x| + C",
+      "e^(x³)/3 + C",
+      "(1/20)arctg(x⁴/5) + C",
+      "(1/4)ln|(x−2)/(x+2)| + C"
+    ],
+    "answer": 1,
+    "answerText": "e^(x³)/3 + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): e^(x³)/3 + C"
+  },
+  {
+    "id": "h6_135",
+    "topic": "Integrallar",
+    "q": "∫ tg²x dx",
+    "options": [
+      "((sin x − cos x)eˣ)/2 + C",
+      "e^(x³)/3 + C",
+      "tg x − x + C",
+      "3arctg x + C"
+    ],
+    "answer": 2,
+    "answerText": "tg x − x + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): tg x − x + C"
+  },
+  {
+    "id": "h6_136",
+    "topic": "Integrallar",
+    "q": "∫ (5 / (1 − 3x)) dx",
+    "options": [
+      "(1/ln 2)arcsin(2ˣ) + C",
+      "∫ u dv = uv − ∫ v du",
+      "tg x − x + C",
+      "−(5/3)ln|1 − 3x| + C"
+    ],
+    "answer": 3,
+    "answerText": "−(5/3)ln|1 − 3x| + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −(5/3)ln|1 − 3x| + C"
+  },
+  {
+    "id": "h6_137",
+    "topic": "Integrallar",
+    "q": "∫ (x dx / √(x² + 1))",
+    "options": [
+      "√(x² + 1) + C",
+      "(1/5)arcsin(5x) + C",
+      "∫[a,b] f(x)dx = F(b) − F(a)",
+      "−(5/3)ln|1 − 3x| + C"
+    ],
+    "answer": 0,
+    "answerText": "√(x² + 1) + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): √(x² + 1) + C"
+  },
+  {
+    "id": "h6_138",
+    "topic": "Integrallar",
+    "q": "∫ (dx / (x ln x))",
+    "options": [
+      "√(x² + 1) + C",
+      "ln|ln x| + C",
+      "ln|x − 2| + ln|x + 2| + C",
+      "ln|x² + 1| + C"
+    ],
+    "answer": 1,
+    "answerText": "ln|ln x| + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): ln|ln x| + C"
+  },
+  {
+    "id": "h6_139",
+    "topic": "Integrallar",
+    "q": "∫ (x³ / (x⁸ + 25)) dx",
+    "options": [
+      "−(1/3)ln|1 + 3cos x| + C",
+      "ln|ln x| + C",
+      "(1/20)arctg(x⁴/5) + C",
+      "(ln²x)/2 + C"
+    ],
+    "answer": 2,
+    "answerText": "(1/20)arctg(x⁴/5) + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (1/20)arctg(x⁴/5) + C"
+  },
+  {
+    "id": "h6_140",
+    "topic": "Integrallar",
+    "q": "∫ (3dx / (x² + 1))",
+    "options": [
+      "(15/2)arctg(x/2) + C",
+      "e^(x³)/3 + C",
+      "(1/20)arctg(x⁴/5) + C",
+      "3arctg x + C"
+    ],
+    "answer": 3,
+    "answerText": "3arctg x + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 3arctg x + C"
+  },
+  {
+    "id": "h6_141",
+    "topic": "Integrallar",
+    "q": "∫ (2ˣ dx / √(1 − 4ˣ))",
+    "options": [
+      "3arctg x + C",
+      "(1/ln 2)arcsin(2ˣ) + C",
+      "(1/2)arctg(x/2) + C",
+      "tg x − x + C"
+    ],
+    "answer": 1,
+    "answerText": "(1/ln 2)arcsin(2ˣ) + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (1/ln 2)arcsin(2ˣ) + C"
+  },
+  {
+    "id": "h6_142",
+    "topic": "Integrallar",
+    "q": "∫ (dx / √(1 − 25x²))",
+    "options": [
+      "(1/ln 2)arcsin(2ˣ) + C",
+      "(1/5)arcsin(5x) + C",
+      "(1/4)ln|(x−2)/(x+2)| + C",
+      "−(5/3)ln|1 − 3x| + C"
+    ],
+    "answer": 1,
+    "answerText": "(1/5)arcsin(5x) + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (1/5)arcsin(5x) + C"
+  },
+  {
+    "id": "h6_143",
+    "topic": "Integrallar",
+    "q": "∫ (2x dx / (x² − 4))",
+    "options": [
+      "√(x² + 1) + C",
+      "(1/5)arcsin(5x) + C",
+      "ln|x − 2| + ln|x + 2| + C",
+      "((sin x − cos x)eˣ)/2 + C"
+    ],
+    "answer": 2,
+    "answerText": "ln|x − 2| + ln|x + 2| + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): ln|x − 2| + ln|x + 2| + C"
+  },
+  {
+    "id": "h6_144",
+    "topic": "Integrallar",
+    "q": "∫ (ln x / x) dx",
+    "options": [
+      "∫ u dv = uv − ∫ v du",
+      "ln|ln x| + C",
+      "ln|x − 2| + ln|x + 2| + C",
+      "(ln²x)/2 + C"
+    ],
+    "answer": 3,
+    "answerText": "(ln²x)/2 + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (ln²x)/2 + C"
+  },
+  {
+    "id": "h6_145",
+    "topic": "Integrallar",
+    "q": "∫ (15 / (x² + 4)) dx",
+    "options": [
+      "(ln²x)/2 + C",
+      "(15/2)arctg(x/2) + C",
+      "∫[a,b] f(x)dx = F(b) − F(a)",
+      "(1/20)arctg(x⁴/5) + C"
+    ],
+    "answer": 1,
+    "answerText": "(15/2)arctg(x/2) + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (15/2)arctg(x/2) + C"
+  },
+  {
+    "id": "h6_146",
+    "topic": "Integrallar",
+    "q": "∫ (1 / (x² + 4)) dx",
+    "options": [
+      "(15/2)arctg(x/2) + C",
+      "(1/2)arctg(x/2) + C",
+      "ln|x² + 1| + C",
+      "3arctg x + C"
+    ],
+    "answer": 1,
+    "answerText": "(1/2)arctg(x/2) + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (1/2)arctg(x/2) + C"
+  },
+  {
+    "id": "h6_147",
+    "topic": "Integrallar",
+    "q": "∫ (1 / (x² − 4)) dx",
+    "options": [
+      "(1/ln 2)arcsin(2ˣ) + C",
+      "(1/2)arctg(x/2) + C",
+      "(1/4)ln|(x−2)/(x+2)| + C",
+      "−(1/3)ln|1 + 3cos x| + C"
+    ],
+    "answer": 2,
+    "answerText": "(1/4)ln|(x−2)/(x+2)| + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (1/4)ln|(x−2)/(x+2)| + C"
+  },
+  {
+    "id": "h6_148",
+    "topic": "Integrallar",
+    "q": "∫ eˣ sin x dx",
+    "options": [
+      "e^(x³)/3 + C",
+      "(1/5)arcsin(5x) + C",
+      "(1/4)ln|(x−2)/(x+2)| + C",
+      "((sin x − cos x)eˣ)/2 + C"
+    ],
+    "answer": 3,
+    "answerText": "((sin x − cos x)eˣ)/2 + C",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): ((sin x − cos x)eˣ)/2 + C"
+  },
+  {
+    "id": "h6_149",
+    "topic": "Integrallar",
+    "q": "Bo‘laklab integrallash formulasini ko‘rsating",
+    "options": [
+      "((sin x − cos x)eˣ)/2 + C",
+      "∫ u dv = uv − ∫ v du",
+      "tg x − x + C",
+      "ln|x − 2| + ln|x + 2| + C"
+    ],
+    "answer": 1,
+    "answerText": "∫ u dv = uv − ∫ v du",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): ∫ u dv = uv − ∫ v du"
+  },
+  {
+    "id": "h6_150",
+    "topic": "Integrallar",
+    "q": "Nyuton-Leybnits formulasini ko‘rsating",
+    "options": [
+      "∫ u dv = uv − ∫ v du",
+      "∫[a,b] f(x)dx = F(b) − F(a)",
+      "−(5/3)ln|1 − 3x| + C",
+      "(ln²x)/2 + C"
+    ],
+    "answer": 1,
+    "answerText": "∫[a,b] f(x)dx = F(b) − F(a)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): ∫[a,b] f(x)dx = F(b) − F(a)"
+  },
+  {
+    "id": "h6_151",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,3] e^(x/3) dx",
+    "options": [
+      "πab",
+      "(1/2)ln 3",
+      "π / 2",
+      "3(e − 1)"
+    ],
+    "answer": 3,
+    "answerText": "3(e − 1)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 3(e − 1)"
+  },
+  {
+    "id": "h6_152",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,a] √(a² − x²) dx",
+    "options": [
+      "πa² / 4",
+      "π / 4",
+      "π / 2",
+      "πab"
+    ],
+    "answer": 0,
+    "answerText": "πa² / 4",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): πa² / 4"
+  },
+  {
+    "id": "h6_153",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[1,2] dx / (2x − 1)",
+    "options": [
+      "π / 4",
+      "(1/2)ln 3",
+      "π",
+      "πab"
+    ],
+    "answer": 1,
+    "answerText": "(1/2)ln 3",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (1/2)ln 3"
+  },
+  {
+    "id": "h6_154",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[1,e] dx / (x(1 + ln²x))",
+    "options": [
+      "π",
+      "π / 4",
+      "12π",
+      "(1/2)ln 3"
+    ],
+    "answer": 1,
+    "answerText": "π / 4",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): π / 4"
+  },
+  {
+    "id": "h6_155",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,π/2] x·cos x dx",
+    "options": [
+      "π / 4",
+      "π",
+      "12π",
+      "π/2 − 1"
+    ],
+    "answer": 3,
+    "answerText": "π/2 − 1",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): π/2 − 1"
+  },
+  {
+    "id": "h6_156",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,π/2] x sin x dx",
+    "options": [
+      "1",
+      "−1",
+      "12π",
+      "π / 4"
+    ],
+    "answer": 0,
+    "answerText": "1",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1"
+  },
+  {
+    "id": "h6_157",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[1,e] ln x dx",
+    "options": [
+      "−1",
+      "1",
+      "1/3",
+      "π / 4"
+    ],
+    "answer": 1,
+    "answerText": "1",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1"
+  },
+  {
+    "id": "h6_158",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[1,e] (ln x / x) dx",
+    "options": [
+      "1/3",
+      "1/2",
+      "π/2 − 1",
+      "−1"
+    ],
+    "answer": 1,
+    "answerText": "1/2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/2"
+  },
+  {
+    "id": "h6_159",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,+∞) dx / (1 + x²)",
+    "options": [
+      "2",
+      "1/3",
+      "π/2 − 1",
+      "π / 2"
+    ],
+    "answer": 3,
+    "answerText": "π / 2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): π / 2"
+  },
+  {
+    "id": "h6_160",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,+∞) e⁻ˣ dx",
+    "options": [
+      "1",
+      "3(e − 1)",
+      "π/2 − 1",
+      "2"
+    ],
+    "answer": 0,
+    "answerText": "1",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1"
+  },
+  {
+    "id": "h6_161",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[−∞,+∞) dx / (x² + 1)",
+    "options": [
+      "3(e − 1)",
+      "π",
+      "1",
+      "2"
+    ],
+    "answer": 1,
+    "answerText": "π",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): π"
+  },
+  {
+    "id": "h6_162",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,1] ln x dx",
+    "options": [
+      "3(e − 1)",
+      "1",
+      "−1",
+      "uzoqlashuvchi"
+    ],
+    "answer": 2,
+    "answerText": "−1",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −1"
+  },
+  {
+    "id": "h6_163",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,1] dx / √(1 − x)",
+    "options": [
+      "πa² / 4",
+      "1",
+      "uzoqlashuvchi",
+      "2"
+    ],
+    "answer": 3,
+    "answerText": "2",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 2"
+  },
+  {
+    "id": "h6_164",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[−1,1] dx / x²",
+    "options": [
+      "uzoqlashuvchi",
+      "1/2",
+      "2",
+      "πa² / 4"
+    ],
+    "answer": 0,
+    "answerText": "uzoqlashuvchi",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): uzoqlashuvchi"
+  },
+  {
+    "id": "h6_165",
+    "topic": "Aniq va xosmas integral",
+    "q": "x²/a² + y²/b² = 1 ellips bilan chegaralangan shakl yuzasi",
+    "options": [
+      "1/2",
+      "πab",
+      "uzoqlashuvchi",
+      "πa² / 4"
+    ],
+    "answer": 1,
+    "answerText": "πab",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): πab"
+  },
+  {
+    "id": "h6_166",
+    "topic": "Aniq va xosmas integral",
+    "q": "x²/16 + y²/9 = 1 ellips yuzasi",
+    "options": [
+      "1/2",
+      "uzoqlashuvchi",
+      "12π",
+      "(1/2)ln 3"
+    ],
+    "answer": 2,
+    "answerText": "12π",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 12π"
+  },
+  {
+    "id": "h6_167",
+    "topic": "Aniq va xosmas integral",
+    "q": "y = x², y = 0, x = 1 bilan chegaralangan shakl yuzasi",
+    "options": [
+      "π / 2",
+      "uzoqlashuvchi",
+      "(1/2)ln 3",
+      "1/3"
+    ],
+    "answer": 3,
+    "answerText": "1/3",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/3"
+  },
+  {
+    "id": "h6_168",
+    "topic": "Qatorlar & Makloren",
+    "q": "Garmonik qator ∑(1/n) yaqinlashadimi?",
+    "options": [
+      "uzoqlashuvchi",
+      "∑(n=1..∞) (−1)^(n−1)·xⁿ/n",
+      "α > 1 da yaqinlashuvchi",
+      "[−1; 1)"
+    ],
+    "answer": 0,
+    "answerText": "uzoqlashuvchi",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): uzoqlashuvchi"
+  },
+  {
+    "id": "h6_169",
+    "topic": "Qatorlar & Makloren",
+    "q": "Umumlashgan garmonik qator ∑(1/n^α) qachon yaqinlashadi?",
+    "options": [
+      "∑(n=0..∞) (−1)ⁿ·x^(2n)/(2n)!",
+      "α > 1 da yaqinlashuvchi",
+      "(−1)^(n+1)·2/n",
+      "(−1; 1)"
+    ],
+    "answer": 1,
+    "answerText": "α > 1 da yaqinlashuvchi",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): α > 1 da yaqinlashuvchi"
+  },
+  {
+    "id": "h6_170",
+    "topic": "Qatorlar & Makloren",
+    "q": "Qator yaqinlashishining zaruriy sharti: lim(n→∞) aₙ = ?",
+    "options": [
+      "∑(n=1..∞) (−1)^(n−1)·x^(2n−1)/(2n−1)!",
+      "arctg x",
+      "0",
+      "(−∞; +∞)"
+    ],
+    "answer": 2,
+    "answerText": "0",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 0"
+  },
+  {
+    "id": "h6_171",
+    "topic": "Qatorlar & Makloren",
+    "q": "Agar lim(n→∞) aₙ ≠ 0 bo‘lsa, qator...",
+    "options": [
+      "∑(n=0..∞) xⁿ / n!",
+      "−ln(1 − x)",
+      "Shartli yaqinlashuvchi",
+      "uzoqlashuvchi"
+    ],
+    "answer": 3,
+    "answerText": "uzoqlashuvchi",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): uzoqlashuvchi"
+  },
+  {
+    "id": "h6_172",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑(−1)^(n+1)/(2n−1) qatori yaqinlashishi",
+    "options": [
+      "x = 0",
+      "Shartli yaqinlashuvchi",
+      "1 / (x − 1)²",
+      "α > 1 da yaqinlashuvchi"
+    ],
+    "answer": 1,
+    "answerText": "Shartli yaqinlashuvchi",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): Shartli yaqinlashuvchi"
+  },
+  {
+    "id": "h6_173",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑(xⁿ / n!) darajali qatorning yaqinlashish sohasi",
+    "options": [
+      "∑(n=1..∞) (−1)^(n−1)·xⁿ/n",
+      "(−∞; +∞)",
+      "uzoqlashuvchi",
+      "[−1; 1)"
+    ],
+    "answer": 1,
+    "answerText": "(−∞; +∞)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (−∞; +∞)"
+  },
+  {
+    "id": "h6_174",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑ x^(n−1) funksional qatorning yaqinlashish sohasi",
+    "options": [
+      "∑(n=0..∞) (−1)ⁿ·x^(2n)/(2n)!",
+      "(−1)^(n+1)·2/n",
+      "(−1; 1)",
+      "(−∞; +∞)"
+    ],
+    "answer": 2,
+    "answerText": "(−1; 1)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (−1; 1)"
+  },
+  {
+    "id": "h6_175",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑ (xⁿ / n) darajali qatorning yaqinlashish sohasi",
+    "options": [
+      "∑(n=1..∞) (−1)^(n−1)·x^(2n−1)/(2n−1)!",
+      "arctg x",
+      "Shartli yaqinlashuvchi",
+      "[−1; 1)"
+    ],
+    "answer": 3,
+    "answerText": "[−1; 1)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): [−1; 1)"
+  },
+  {
+    "id": "h6_176",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑ n!·x^(n−1) darajali qatorning yaqinlashish sohasi",
+    "options": [
+      "∑(n=0..∞) xⁿ / n!",
+      "x = 0",
+      "−ln(1 − x)",
+      "0"
+    ],
+    "answer": 1,
+    "answerText": "x = 0",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): x = 0"
+  },
+  {
+    "id": "h6_177",
+    "topic": "Qatorlar & Makloren",
+    "q": "eˣ funksiyaning Makloren qatoriga yoyilmasi",
+    "options": [
+      "1 / (x − 1)²",
+      "∑(n=0..∞) xⁿ / n!",
+      "α > 1 da yaqinlashuvchi",
+      "[−1; 1)"
+    ],
+    "answer": 1,
+    "answerText": "∑(n=0..∞) xⁿ / n!",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): ∑(n=0..∞) xⁿ / n!"
+  },
+  {
+    "id": "h6_178",
+    "topic": "Qatorlar & Makloren",
+    "q": "sin x funksiyaning Makloren qatoriga yoyilmasi",
+    "options": [
+      "∑(n=1..∞) (−1)^(n−1)·xⁿ/n",
+      "uzoqlashuvchi",
+      "∑(n=1..∞) (−1)^(n−1)·x^(2n−1)/(2n−1)!",
+      "(−1; 1)"
+    ],
+    "answer": 2,
+    "answerText": "∑(n=1..∞) (−1)^(n−1)·x^(2n−1)/(2n−1)!",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): ∑(n=1..∞) (−1)^(n−1)·x^(2n−1)/(2n−1)!"
+  },
+  {
+    "id": "h6_179",
+    "topic": "Qatorlar & Makloren",
+    "q": "cos x funksiyaning Makloren qatoriga yoyilmasi",
+    "options": [
+      "∑(n=0..∞) (−1)ⁿ·x^(2n)/(2n)!",
+      "∑(n=1..∞) (−1)^(n−1)·x^(2n−1)/(2n−1)!",
+      "(−1)^(n+1)·2/n",
+      "(−∞; +∞)"
+    ],
+    "answer": 0,
+    "answerText": "∑(n=0..∞) (−1)ⁿ·x^(2n)/(2n)!",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): ∑(n=0..∞) (−1)ⁿ·x^(2n)/(2n)!"
+  },
+  {
+    "id": "h6_180",
+    "topic": "Qatorlar & Makloren",
+    "q": "ln(1 + x) funksiyaning Makloren qatoriga yoyilmasi",
+    "options": [
+      "∑(n=0..∞) xⁿ / n!",
+      "∑(n=1..∞) (−1)^(n−1)·xⁿ/n",
+      "arctg x",
+      "Shartli yaqinlashuvchi"
+    ],
+    "answer": 1,
+    "answerText": "∑(n=1..∞) (−1)^(n−1)·xⁿ/n",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): ∑(n=1..∞) (−1)^(n−1)·xⁿ/n"
+  },
+  {
+    "id": "h6_181",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑(n=0..∞) (n+1)xⁿ qatorining yig‘indisi (−1<x<1)",
+    "options": [
+      "−ln(1 − x)",
+      "1 / (x − 1)²",
+      "0",
+      "x = 0"
+    ],
+    "answer": 1,
+    "answerText": "1 / (x − 1)²",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1 / (x − 1)²"
+  },
+  {
+    "id": "h6_182",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑(n=1..∞) (xⁿ/n) qatorining yig‘indisi (−1<x<1)",
+    "options": [
+      "[−1; 1)",
+      "∑(n=1..∞) (−1)^(n−1)·xⁿ/n",
+      "α > 1 da yaqinlashuvchi",
+      "−ln(1 − x)"
+    ],
+    "answer": 3,
+    "answerText": "−ln(1 − x)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): −ln(1 − x)"
+  },
+  {
+    "id": "h6_183",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑(n=1..∞) (−1)^(n−1)·x^(2n−1)/(2n−1) yig‘indisi",
+    "options": [
+      "arctg x",
+      "∑(n=0..∞) (−1)ⁿ·x^(2n)/(2n)!",
+      "uzoqlashuvchi",
+      "(−1; 1)"
+    ],
+    "answer": 0,
+    "answerText": "arctg x",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): arctg x"
+  },
+  {
+    "id": "h6_184",
+    "topic": "Qatorlar & Makloren",
+    "q": "f(x)=x funksiyani Fur’e qatoriga yoyganda a₀, aₙ = ?",
+    "options": [
+      "∑(n=0..∞) (−1)ⁿ·x^(2n)/(2n)!",
+      "0",
+      "(−1)^(n+1)·2/n",
+      "(−1; 1)"
+    ],
+    "answer": 1,
+    "answerText": "0",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 0"
+  },
+  {
+    "id": "h6_185",
+    "topic": "Qatorlar & Makloren",
+    "q": "f(x)=x funksiyani Fur’e qatoriga yoyganda bₙ = ?",
+    "options": [
+      "−ln(1 − x)",
+      "(−1)^(n+1)·2/n",
+      "Shartli yaqinlashuvchi",
+      "∑(n=0..∞) xⁿ / n!"
+    ],
+    "answer": 1,
+    "answerText": "(−1)^(n+1)·2/n",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (−1)^(n+1)·2/n"
+  },
+  {
+    "id": "h6_186",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "z = √(1 − x² − y²) funksiyaning aniqlanish sohasi",
+    "options": [
+      "z_min = 0",
+      "∭ f·ρ²·sin θ dρ dθ dφ",
+      "27/4",
+      "x² + y² ≤ 1 (doira)"
+    ],
+    "answer": 3,
+    "answerText": "x² + y² ≤ 1 (doira)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): x² + y² ≤ 1 (doira)"
+  },
+  {
+    "id": "h6_187",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "z = √(4 − x² − y²) funksiyaning aniqlanish sohasi",
+    "options": [
+      "x² + y² ≤ 4",
+      "(4/3)πR³",
+      "27/4",
+      "z_min = 0"
+    ],
+    "answer": 0,
+    "answerText": "x² + y² ≤ 4",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): x² + y² ≤ 4"
+  },
+  {
+    "id": "h6_188",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "z = 1/(x² + y²) funksiyaning uzilish nuqtasi",
+    "options": [
+      "(4/3)πR³",
+      "O(0; 0)",
+      "x² + y² ≤ 1 (doira)",
+      "z_min = 0"
+    ],
+    "answer": 1,
+    "answerText": "O(0; 0)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): O(0; 0)"
+  },
+  {
+    "id": "h6_189",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "z = f(x, y) tenglamaning geometrik tasviri",
+    "options": [
+      "(4/3)πR³",
+      "x² + y² ≤ 1 (doira)",
+      "Sirt tenglamasi",
+      "z_min = z(1; 1) = −1"
+    ],
+    "answer": 2,
+    "answerText": "Sirt tenglamasi",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): Sirt tenglamasi"
+  },
+  {
+    "id": "h6_190",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "lim(x→0,y→0) (x·y)/(x² + y²)",
+    "options": [
+      "6",
+      "x² + y² ≤ 1 (doira)",
+      "z_min = z(1; 1) = −1",
+      "Limit mavjud emas"
+    ],
+    "answer": 3,
+    "answerText": "Limit mavjud emas",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): Limit mavjud emas"
+  },
+  {
+    "id": "h6_191",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "z = (x − 1)² + 2y² funksiyaning ekstremumi",
+    "options": [
+      "z_min = 0",
+      "x² + y² ≤ 4",
+      "z_min = z(1; 1) = −1",
+      "6"
+    ],
+    "answer": 0,
+    "answerText": "z_min = 0",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): z_min = 0"
+  },
+  {
+    "id": "h6_192",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "z = x³ + y³ − 3xy funksiyaning ekstremumi",
+    "options": [
+      "x² + y² ≤ 4",
+      "z_min = z(1; 1) = −1",
+      "7",
+      "6"
+    ],
+    "answer": 1,
+    "answerText": "z_min = z(1; 1) = −1",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): z_min = z(1; 1) = −1"
+  },
+  {
+    "id": "h6_193",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "∫[0..1] dx ∫[2..4] (x + y) dy",
+    "options": [
+      "x² + y² ≤ 4",
+      "z_min = z(1; 1) = −1",
+      "7",
+      "0,125 (1/8)"
+    ],
+    "answer": 2,
+    "answerText": "7",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 7"
+  },
+  {
+    "id": "h6_194",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "∫[0..3] dx ∫[1..2] (1 + 8xy) dy",
+    "options": [
+      "O(0; 0)",
+      "z_min = z(1; 1) = −1",
+      "0,125 (1/8)",
+      "57"
+    ],
+    "answer": 3,
+    "answerText": "57",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 57"
+  },
+  {
+    "id": "h6_195",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "Sferik koordinatada uch karrali integral elementini ko‘rsating",
+    "options": [
+      "∭ f·ρ²·sin θ dρ dθ dφ",
+      "7",
+      "0,125 (1/8)",
+      "O(0; 0)"
+    ],
+    "answer": 0,
+    "answerText": "∭ f·ρ²·sin θ dρ dθ dφ",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): ∭ f·ρ²·sin θ dρ dθ dφ"
+  },
+  {
+    "id": "h6_196",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "Uch karrali integral bilan radiusi R ga teng shar hajmi",
+    "options": [
+      "7",
+      "(4/3)πR³",
+      "1/216",
+      "O(0; 0)"
+    ],
+    "answer": 1,
+    "answerText": "(4/3)πR³",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): (4/3)πR³"
+  },
+  {
+    "id": "h6_197",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "∫[0..1] dx ∫[−2..0] dy ∫[0..3] dz",
+    "options": [
+      "7",
+      "1/216",
+      "6",
+      "Sirt tenglamasi"
+    ],
+    "answer": 2,
+    "answerText": "6",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 6"
+  },
+  {
+    "id": "h6_198",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "∫[0..1] dx ∫[0..x] dy ∫[0..xy] dz",
+    "options": [
+      "57",
+      "1/216",
+      "Sirt tenglamasi",
+      "0,125 (1/8)"
+    ],
+    "answer": 3,
+    "answerText": "0,125 (1/8)",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 0,125 (1/8)"
+  },
+  {
+    "id": "h6_199",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "∫[0..1] dx ∫[0..x] xy dy ∫[0..xy] xyz² dz",
+    "options": [
+      "57",
+      "1/216",
+      "27/4",
+      "Sirt tenglamasi"
+    ],
+    "answer": 1,
+    "answerText": "1/216",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 1/216"
+  },
+  {
+    "id": "h6_200",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "2x + 2y + z − 6 = 0 tetraedrda ∭ x dx dy dz (p45)",
+    "options": [
+      "1/216",
+      "27/4",
+      "Limit mavjud emas",
+      "57"
+    ],
+    "answer": 1,
+    "answerText": "27/4",
+    "explain": "To‘g‘ri javob (Hisob 6kr.pdf): 27/4"
+  },
+  {
+    "id": "h24_001",
+    "topic": "Aniqmas integral",
+    "points": 3,
+    "q": "Hisoblang: ∫ x·cos(x²) dx",
+    "options": [
+      "½ sin(x) + C",
+      "½ sin(x²) + C",
+      "sin 2(x²) + C",
+      "sin(x²) + C"
+    ],
+    "answer": 1,
+    "answerText": "½ sin(x²) + C",
+    "explain": "t = x² almashtirish kiritamiz, u holda dt = 2x dx ⇒ x dx = ½ dt. Integral: ½ ∫ cos(t) dt = ½ sin(t) + C = ½ sin(x²) + C."
+  },
+  {
+    "id": "h24_002",
+    "topic": "Aniq integral",
+    "points": 4,
+    "q": "x = ³√y, y = 0, x = 2 chiziqlar bilan chegaralangan shaklni Oy o‘qi atrofida aylantirishdan hosil bo‘lgan jism hajmini hisoblang.",
+    "options": [
+      "67π/6",
+      "64π/5",
+      "64π/3",
+      "63π/4"
+    ],
+    "answer": 1,
+    "answerText": "64π/5",
+    "explain": "x = ³√y ⇒ y = x³; x = 2 da y = 8. Oy atrofida aylantirish hajmi: V = π ∫₀⁸ (2² − (³√y)²) dy = π ∫₀⁸ (4 − y²/³) dy = π [4y − (3/5)y⁵/³]₀⁸ = π (32 − (3/5)·32) = 64π/5."
+  },
+  {
+    "id": "h24_004",
+    "topic": "Hosila & Differensial",
+    "points": 3,
+    "q": "y = 3x⁵ − 10x⁴ + 54 funksiyaning egilish nuqtasi topilsin.",
+    "options": [
+      "(0; 0)",
+      "(1; 47)",
+      "(2; −10)",
+      "(0; 54)"
+    ],
+    "answer": 2,
+    "answerText": "(2; −10)",
+    "explain": "y′ = 15x⁴ − 40x³, y″ = 60x³ − 120x² = 60x²(x − 2). y″ = 0 ⇒ x = 0 yoki x = 2. x = 0 da y″ ishorasi o‘zgarmaydi (ikkala tomonda manfiy), x = 2 da manfiydan musbatga o‘zgaradi. y(2) = 3·32 − 10·16 + 54 = 96 − 160 + 54 = −10. Demak, egilish nuqtasi (2; −10)."
+  },
+  {
+    "id": "h24_007",
+    "topic": "Kompleks sonlar",
+    "points": 3,
+    "q": "z = −1 + √3·i kompleks sonni ko‘rsatkichli ko‘rinishga o‘tkazing.",
+    "options": [
+      "z = 2e^(i·π/6)",
+      "z = 2e^(i·2π/3)",
+      "z = 2e^(i·5π/3)",
+      "z = 2e^(i·π/3)"
+    ],
+    "answer": 1,
+    "answerText": "z = 2e^(i·2π/3)",
+    "explain": "Moduli: r = √((−1)² + (√3)²) = √4 = 2. Nuqta (−1; √3) II chorakda joylashgan, shuning uchun argumenti: φ = π − arctg(√3/1) = π − π/3 = 2π/3. Demak, z = 2e^(i·2π/3)."
+  },
+  {
+    "id": "h24_008",
+    "topic": "Uch karrali integral",
+    "points": 4,
+    "q": "Hisoblang: ∫₁³ dz ∫₀² dx ∫₂⁵ xyz dy",
+    "options": [
+      "4",
+      "8",
+      "48",
+      "84"
+    ],
+    "answer": 3,
+    "answerText": "84",
+    "explain": "O‘zgaruvchilarga ajratiladi: (∫₁³ z dz)·(∫₀² x dx)·(∫₂⁵ y dy) = ((9 − 1)/2)·((4 − 0)/2)·((25 − 4)/2) = 4·2·(21/2) = 84."
+  },
+  {
+    "id": "h24_009",
+    "topic": "Hosila & Differensial",
+    "points": 4,
+    "q": "z = ln(xy)/y funksiyaning ∂²z/(∂x∂y) xususiy hosilasi topilsin.",
+    "options": [
+      "1/(x²y)",
+      "−1/(xy²)",
+      "1/(xy²)",
+      "−1/(x²y)"
+    ],
+    "answer": 1,
+    "answerText": "−1/(xy²)",
+    "explain": "Avval x bo‘yicha hosila olamiz: ∂z/∂x = (1/y)·(1/(xy))·y = 1/(xy) = x⁻¹y⁻¹. So‘ngra y bo‘yicha hosila olamiz: ∂²z/(∂x∂y) = x⁻¹·(−y⁻²) = −1/(xy²)."
+  },
+  {
+    "id": "h24_010",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "y = x·ln(1 + x) funksiyani Makloren qatoriga yoying.",
+    "options": [
+      "∑(n=1→∞) (−1)ⁿ⁻¹ · xⁿ/n",
+      "∑(n=1→∞) (−1)ⁿ⁻¹ · xⁿ⁺¹/n",
+      "∑(n=1→∞) xⁿ/n",
+      "∑(n=1→∞) (−1)ⁿ⁻¹ · xⁿ⁺¹/n!"
+    ],
+    "answer": 1,
+    "answerText": "∑(n=1→∞) (−1)ⁿ⁻¹ · xⁿ⁺¹/n",
+    "explain": "ln(1 + x) = ∑(n=1→∞) (−1)ⁿ⁻¹·xⁿ/n (|x| < 1). Ikkala tomonni x ga ko‘paytiramiz: x·ln(1 + x) = ∑(n=1→∞) (−1)ⁿ⁻¹·xⁿ⁺¹/n."
+  },
+  {
+    "id": "h24_011",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "∑(n=1→∞) 6 / ((3n − 1)(3n + 5)) qator yig‘indisini toping.",
+    "options": [
+      "7/60",
+      "1.3",
+      "11/60",
+      "0.7"
+    ],
+    "answer": 3,
+    "answerText": "0.7",
+    "explain": "6 / ((3n − 1)(3n + 5)) = 1/(3n − 1) − 1/(3n + 5). Hadlarni yozsak: (1/2 − 1/8) + (1/5 − 1/11) + (1/8 − 1/14) + … — barcha hadlar teleskopik qisqarib, faqat birinchi ikki musbat had qoladi: S = 1/2 + 1/5 = 7/10 = 0.7."
+  },
+  {
+    "id": "h24_012",
+    "topic": "Raqamli usullar",
+    "points": 3,
+    "q": "Agar f(2) = 2; f(−1) = 1 bo‘lsa, f(1) ≈ L₁(1) ni Lagranj interpolyatsion ko‘phadi yordamida taqriban hisoblang.",
+    "options": [
+      "−0.16",
+      "1/6",
+      "5/3",
+      "2.6"
+    ],
+    "answer": 2,
+    "answerText": "5/3",
+    "explain": "x₀ = 2, y₀ = 2; x₁ = −1, y₁ = 1. L₁(x) = y₀·(x − x₁)/(x₀ − x₁) + y₁·(x − x₀)/(x₁ − x₀) = 2·(x + 1)/3 + 1·(x − 2)/(−3). x = 1 qo‘ysak: L₁(1) = 2·(2/3) + (−1)/(−3) = 4/3 + 1/3 = 5/3."
+  },
+  {
+    "id": "h24_013",
+    "topic": "Ikki karrali integral",
+    "points": 4,
+    "q": "2x + y = 2, 2x + y = 3, 2x − y = 1, 2x − y = 4 chiziqlar bilan chegaralangan soha yuzini toping.",
+    "options": [
+      "0.75",
+      "0.4",
+      "0.25",
+      "0.5"
+    ],
+    "answer": 0,
+    "answerText": "0.75",
+    "explain": "u = 2x + y (2 ≤ u ≤ 3), v = 2x − y (1 ≤ v ≤ 4) almashtirish kiritamiz. Yakobian: ∂(u,v)/∂(x,y) = 2·(−1) − 1·2 = −4, demak |∂(x,y)/∂(u,v)| = 1/4. Yuzi: S = ∫₂³ du ∫₁⁴ (1/4) dv = (1/4)·(3 − 2)·(4 − 1) = 3/4 = 0.75."
+  },
+  {
+    "id": "h24_014",
+    "topic": "Uch karrali integral",
+    "points": 4,
+    "q": "Hisoblang: ∫₀² dx ∫₀ˣ dy ∫₀ˣʸ xyz dz",
+    "options": [
+      "2",
+      "1/32",
+      "1/64",
+      "4"
+    ],
+    "answer": 3,
+    "answerText": "4",
+    "explain": "Ichki integral: ∫₀ˣʸ xyz dz = xy·(x²y²/2) = ½ x³y³. O‘rta integral: ∫₀ˣ ½ x³y³ dy = ½ x³·(x⁴/4) = (1/8)x⁷. Tashqi integral: ∫₀² (1/8)x⁷ dx = (1/64)·2⁸ = 256/64 = 4."
+  },
+  {
+    "id": "h24_015",
+    "topic": "Ikki karrali integral",
+    "points": 4,
+    "q": "2x + 3y = 2, 2x + 3y = 6, 2x − 3y = 4, 2x − 3y = 7 chiziqlar bilan chegaralangan soha yuzini toping.",
+    "options": [
+      "0.5",
+      "0.1",
+      "2",
+      "1"
+    ],
+    "answer": 3,
+    "answerText": "1",
+    "explain": "u = 2x + 3y (2 ≤ u ≤ 6), v = 2x − 3y (4 ≤ v ≤ 7) almashtirish kiritamiz. Yakobian: ∂(u,v)/∂(x,y) = 2·(−3) − 3·2 = −12, demak |∂(x,y)/∂(u,v)| = 1/12. Yuzi: S = (1/12)·(6 − 2)·(7 − 4) = (1/12)·4·3 = 1."
+  },
+  {
+    "id": "h24_016",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "Makloren qatori yordamida hisoblang: y = x·e^(x²), f⁽⁶⁾(0) − ?",
+    "options": [
+      "0",
+      "6!/2!",
+      "24",
+      "18"
+    ],
+    "answer": 0,
+    "answerText": "0",
+    "explain": "e^(x²) = ∑(n=0→∞) x²ⁿ/n! bo‘lgani uchun y = x·e^(x²) = ∑(n=0→∞) x²ⁿ⁺¹/n! = x + x³ + x⁵/2! + x⁷/3! + … . Yoyilmada faqat toq darajalar qatnashadi (funksiya toq), demak x⁶ oldidagi koeffitsiyent 0, ya’ni f⁽⁶⁾(0) = 0."
+  },
+  {
+    "id": "h24_017",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "Geometrik qator berilgan javobni aniqlang.",
+    "options": [
+      "∑(n=1→∞) 1/nᵖ",
+      "∑(n=1→∞) a·qⁿ",
+      "∑(n=1→∞) 1/n",
+      "∑(n=1→∞) 1/lnⁿ(n + 1)"
+    ],
+    "answer": 1,
+    "answerText": "∑(n=1→∞) a·qⁿ",
+    "explain": "Geometrik qatorning umumiy ko‘rinishi ∑ a·qⁿ (bu yerda a va q — o‘zgarmas sonlar). 1/nᵖ — p-qator, 1/n — garmonik qator."
+  },
+  {
+    "id": "h24_018",
+    "topic": "Hosila & Differensial",
+    "points": 3,
+    "q": "Funksiyaning ikkinchi tartibli differensiali formulasini aniqlang.",
+    "options": [
+      "d²y = f″(x)dx",
+      "d²y = f″(x)d²x",
+      "d²y = f″(x)dx²",
+      "d²y = f″(x)d(x²)"
+    ],
+    "answer": 2,
+    "answerText": "d²y = f″(x)dx²",
+    "explain": "y = f(x) da x erkli o‘zgaruvchi bo‘lsa, dy = f′(x)dx va d²y = d(dy) = d(f′(x)dx) = f″(x)(dx)² = f″(x)dx²."
+  },
+  {
+    "id": "h24_019",
+    "topic": "Limitlar",
+    "points": 3,
+    "q": "Egri chiziqning asimptotalarini toping: y = (x − 1)² / (x + 3)",
+    "options": [
+      "y = x + 5",
+      "x = −3; y = x − 2",
+      "x = −3",
+      "x = −3; y = x − 5"
+    ],
+    "answer": 3,
+    "answerText": "x = −3; y = x − 5",
+    "explain": "Vertikal asimptota: maxraj x + 3 = 0 ⇒ x = −3 (suratda (−4)² = 16 ≠ 0). Og‘ma asimptota: k = lim(x→∞) y/x = 1; b = lim(x→∞) (y − x) = lim(x→∞) (−5x + 1)/(x + 3) = −5. Demak, x = −3 va y = x − 5."
+  },
+  {
+    "id": "h24_020",
+    "topic": "Limitlar",
+    "points": 4,
+    "q": "Limitni hisoblang: lim(x→3, y→2) (x + 3y² − 4) / (√(x² + 16) − 7)",
+    "options": [
+      "−5",
+      "6,5",
+      "−5,5",
+      "−6,5"
+    ],
+    "answer": 2,
+    "answerText": "−5,5",
+    "explain": "x = 3, y = 2 qiymatlarini bevosita qo‘yamiz: surat = 3 + 3·2² − 4 = 3 + 12 − 4 = 11; maxraj = √(3² + 16) − 7 = √25 − 7 = 5 − 7 = −2. Natija: 11/(−2) = −5,5."
+  },
+  {
+    "id": "h24_021",
+    "topic": "Uch karrali integral",
+    "points": 4,
+    "q": "Hisoblang: ∫₀² ∫₀² ∫₀³ (x + y + z) dx dy dz",
+    "options": [
+      "42",
+      "22",
+      "32",
+      "12"
+    ],
+    "answer": 0,
+    "answerText": "42",
+    "explain": "Integrallash sohasi [0; 2] × [0; 2] × [0; 3] parallelepiped. Uning hajmi V = 2·2·3 = 12, o‘zgaruvchilarning o‘rtacha qiymatlari 1, 1 va 1.5 (yig‘indisi 3.5). Demak, integral = 12 · 3.5 = 42."
+  },
+  {
+    "id": "h24_022",
+    "topic": "Limitlar",
+    "points": 3,
+    "q": "Limitni Lopital qoidasiga asosan hisoblang: lim(x→2) ln(0.5x) / (4 − 2x)",
+    "options": [
+      "π/2",
+      "−7/2",
+      "−1/4",
+      "−π"
+    ],
+    "answer": 2,
+    "answerText": "−1/4",
+    "explain": "x = 2 qo‘yilsa ln(1)/0 = 0/0 aniqmaslik hosil bo‘ladi. Lopital qoidasini qo‘llaymiz: (ln(0.5x))′ = 0.5/(0.5x) = 1/x, (4 − 2x)′ = −2. lim(x→2) (1/x)/(−2) = (1/2)/(−2) = −1/4."
+  },
+  {
+    "id": "h24_025",
+    "topic": "Ikki karrali integral",
+    "points": 4,
+    "q": "Berilgan sirtlar bilan chegaralangan jism hajmi hisoblansin: x² + y² = 16, z = 0, z = 2 + x² + y²",
+    "options": [
+      "196π",
+      "156π",
+      "144π",
+      "160π"
+    ],
+    "answer": 3,
+    "answerText": "160π",
+    "explain": "D soha: x² + y² ≤ 16 doira. Qutb koordinatalariga o‘tamiz (0 ≤ φ ≤ 2π, 0 ≤ r ≤ 4): V = ∬_D (2 + x² + y²) dx dy = ∫₀^{2π} dφ ∫₀⁴ (2 + r²)·r dr = 2π · ∫₀⁴ (2r + r³) dr = 2π · [r² + r⁴/4]₀⁴ = 2π · (16 + 256/4) = 2π · (16 + 64) = 160π."
+  },
+  {
+    "id": "h24_027",
+    "topic": "Hosila & Differensial",
+    "points": 3,
+    "q": "x = t³ + cos 3t, x‴ = ?",
+    "options": [
+      "6t + 27 cos 3t",
+      "6 − 27 sin 3t",
+      "6 + 27 sin 3t",
+      "3t² − 27 cos 3t"
+    ],
+    "answer": 2,
+    "answerText": "6 + 27 sin 3t",
+    "explain": "Ketma-ket hosila olamiz: x′ = 3t² − 3 sin 3t; x″ = 6t − 9 cos 3t; x‴ = 6 + 27 sin 3t."
+  },
+  {
+    "id": "h24_028",
+    "topic": "Ekstremum",
+    "points": 3,
+    "q": "Berilgan funksiya grafigining qavariqlik oralig‘ini toping: y = x⁴ + 2x³ − 12x² + 2x + 1",
+    "options": [
+      "(−2; 1)",
+      "(0; 1)",
+      "(−∞; −2) ∪ (1; ∞)",
+      "(−1; 2)"
+    ],
+    "answer": 0,
+    "answerText": "(−2; 1)",
+    "explain": "y′ = 4x³ + 6x² − 24x + 2, y″ = 12x² + 12x − 24 = 12(x + 2)(x − 1). Funksiya grafigi qavariq (yuqoriga qavariq) bo‘lishi uchun y″ < 0 bo‘lishi kerak: (x + 2)(x − 1) < 0 ⇒ x ∈ (−2; 1)."
+  },
+  {
+    "id": "h24_029",
+    "topic": "Ikki karrali integral",
+    "points": 4,
+    "q": "Hisoblang: ∫₀² dx ∫_{x²}^{x} y²x dy",
+    "options": [
+      "12/15",
+      "−14/15",
+      "128/5",
+      "−128/15"
+    ],
+    "answer": 3,
+    "answerText": "−128/15",
+    "explain": "Avval ichki integralni hisoblaymiz: ∫_{x²}^{x} x·y² dy = x·[y³/3]_{x²}^{x} = (x/3)(x³ − x⁶) = (x⁴ − x⁷)/3. Tashqi integral: ∫₀² (x⁴ − x⁷)/3 dx = (1/3)·[x⁵/5 − x⁸/8]₀² = (1/3)·(32/5 − 256/8) = (1/3)·(32/5 − 32) = (32/3)·(−4/5) = −128/15."
+  },
+  {
+    "id": "h24_030",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "Yaqinlashish sohasini toping: ∑_{n=1}^{∞} (x − 2)ⁿ / (n³ · 3ⁿ)",
+    "options": [
+      "[−1; 5]",
+      "[−1; 5)",
+      "(−∞; ∞)",
+      "x = 2"
+    ],
+    "answer": 0,
+    "answerText": "[−1; 5]",
+    "explain": "Dalamber alomatiga ko‘ra yaqinlashish radiusi: R = lim_{n→∞} ((n+1)³·3^{n+1})/(n³·3ⁿ) = 3. Demak, |x − 2| < 3 ⇒ −1 < x < 5. Chekka nuqtalar: x = −1 da ∑ (−1)ⁿ/n³ va x = 5 da ∑ 1/n³ qatorlar hosil bo‘ladi; ularning ikkalasi ham p = 3 > 1 bo‘lgani uchun (umumlashgan garmonik qator) yaqinlashuvchi. Javob: [−1; 5]."
+  },
+  {
+    "id": "h24_031",
+    "topic": "Hosila & Differensial",
+    "points": 4,
+    "q": "Hisoblang: z = sin(x + e³ʸ); ∂³z / (∂x²∂y) = ?",
+    "options": [
+      "−9 cos(x + e³ʸ)",
+      "−3e³ʸ cos(x + e³ʸ)",
+      "9e³ʸ sin(1 + e³ʸ)",
+      "3e³ʸ sin(1 + e³ʸ)"
+    ],
+    "answer": 1,
+    "answerText": "−3e³ʸ cos(x + e³ʸ)",
+    "explain": "∂z/∂x = cos(x + e³ʸ); ∂²z/∂x² = −sin(x + e³ʸ); ∂³z/(∂x²∂y) = −cos(x + e³ʸ)·(e³ʸ)′_y = −3e³ʸ cos(x + e³ʸ)."
+  },
+  {
+    "id": "h24_032",
+    "topic": "Kompleks sonlar",
+    "points": 3,
+    "q": "Muavr formulasi yordamida hisoblang: (2(cos 20° + i sin 20°))³",
+    "options": [
+      "4 + 4i√3",
+      "8 + 8i√3",
+      "4√3 + 4i",
+      "4√2 + 4i"
+    ],
+    "answer": 0,
+    "answerText": "4 + 4i√3",
+    "explain": "Muavr formulasiga ko‘ra: 2³·(cos(3·20°) + i sin(3·20°)) = 8·(cos 60° + i sin 60°) = 8·(1/2 + i√3/2) = 4 + 4i√3."
+  },
+  {
+    "id": "h24_033",
+    "topic": "Limitlar",
+    "points": 3,
+    "q": "Hisoblang: lim_{x→0} (e³ˣ − eˣ) / ln(1 + 2x)",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "1/2"
+    ],
+    "answer": 1,
+    "answerText": "1",
+    "explain": "0/0 aniqmaslik. Suratni guruhlaymiz: eˣ(e²ˣ − 1) / ln(1 + 2x). x → 0 da e²ˣ − 1 ~ 2x, ln(1 + 2x) ~ 2x, eˣ → 1. Demak, limit = 1 · (2x)/(2x) = 1. (Lopital qoidasi bilan ham: (3e³ˣ − eˣ)/(2/(1+2x))|_{x=0} = (3 − 1)/2 = 1.)"
+  },
+  {
+    "id": "h24_034",
+    "topic": "Limitlar",
+    "points": 3,
+    "q": "Limitni hisoblang: lim_{x→1/2} (8x³ − 1) / (6x² − 5x + 1)",
+    "options": [
+      "1",
+      "6",
+      "2",
+      "3"
+    ],
+    "answer": 1,
+    "answerText": "6",
+    "explain": "x = 1/2 da 0/0 aniqmaslik. Lopital qoidasini qo‘llaymiz: lim_{x→1/2} 24x² / (12x − 5) = (24·1/4) / (6 − 5) = 6/1 = 6. (Ko‘paytuvchilarga ajratsak: (2x−1)(4x²+2x+1)/((2x−1)(3x−1)) → (1+1+1)/(1/2) = 6.)"
+  },
+  {
+    "id": "h24_036",
+    "topic": "Ekstremum",
+    "points": 3,
+    "q": "Egri chiziqning asimptotalarini toping: y = x − 2 arctg x",
+    "options": [
+      "y = x − 2; y = x + 2",
+      "y = x − π/2; y = x + π/2",
+      "y = −x + π; y = x",
+      "y = x + π; y = x − π"
+    ],
+    "answer": 3,
+    "answerText": "y = x + π; y = x − π",
+    "explain": "Og‘ma asimptota y = kx + b ko‘rinishida izlanadi: k = lim_{x→±∞} (1 − (2 arctg x)/x) = 1. x → +∞ da b = lim_{x→+∞} (−2 arctg x) = −2·(π/2) = −π ⇒ y = x − π. x → −∞ da b = lim_{x→−∞} (−2 arctg x) = −2·(−π/2) = π ⇒ y = x + π."
+  },
+  {
+    "id": "h24_037",
+    "topic": "Ikki karrali integral",
+    "points": 4,
+    "q": "Berilgan sirtlar bilan chegaralangan jism hajmi hisoblansin: x² + y² = 4, z = 0, z = 2 + x² + y²",
+    "options": [
+      "5π",
+      "11π",
+      "16π",
+      "19π"
+    ],
+    "answer": 2,
+    "answerText": "16π",
+    "explain": "D soha: x² + y² ≤ 4 doira. Qutb koordinatalarida (0 ≤ φ ≤ 2π, 0 ≤ r ≤ 2): V = ∫₀^{2π} dφ ∫₀² (2 + r²)·r dr = 2π · [r² + r⁴/4]₀² = 2π · (4 + 16/4) = 2π · 8 = 16π."
+  },
+  {
+    "id": "h24_039",
+    "topic": "Limitlar",
+    "points": 3,
+    "q": "Hisoblang: lim_{x→0} ln(1 + 4x sin x) / tg x²",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "answer": 0,
+    "answerText": "4",
+    "explain": "x → 0 da ekvivalent cheksiz kichik miqdorlardan foydalanamiz: sin x ~ x ⇒ ln(1 + 4x sin x) ~ 4x sin x ~ 4x², maxrajda tg x² ~ x². Demak, limit = lim_{x→0} (4x² / x²) = 4."
+  },
+  {
+    "id": "h24_043",
+    "topic": "Ekstremum",
+    "points": 3,
+    "q": "Quyidagi funksiyaning botiqlik sohasini toping: f(x) = arctg x − x",
+    "options": [
+      "(−1; +∞)",
+      "(−∞; 0)",
+      "(1; 1)",
+      "(−∞; 10)"
+    ],
+    "answer": 1,
+    "answerText": "(−∞; 0)",
+    "explain": "f′(x) = 1/(1 + x²) − 1 = −x²/(1 + x²); f″(x) = −2x / (1 + x²)². Funksiya botiq (pastga qavariq) bo‘lishi uchun f″(x) > 0 bo‘lishi kerak: −2x > 0 ⇒ x < 0, ya’ni (−∞; 0)."
+  },
+  {
+    "id": "h24_044",
+    "topic": "Aniq integral",
+    "points": 4,
+    "q": "Xosmas integralni hisoblang: ∫₀² dx / (x − 1)^{4/3}",
+    "options": [
+      "∞",
+      "1/2",
+      "2/3",
+      "3/2"
+    ],
+    "answer": 0,
+    "answerText": "∞",
+    "explain": "x = 1 nuqtada integral ostidagi funksiya uzilishga ega. Integralni ikkiga ajratamiz: ∫₀¹ dx/(x−1)^{4/3} + ∫₁² dx/(x−1)^{4/3}. Bunda (x−1)^{4/3} = ((x−1)^{1/3})⁴ > 0 va ko‘rsatkich p = 4/3 > 1 bo‘lgani uchun har ikki bo‘lak +∞ ga uzoqlashadi: lim_{ε→0⁺} [−3(x−1)^{−1/3}]_{1+ε}² = lim_{ε→0⁺} (−3 + 3/ε^{1/3}) = +∞. Demak, integral qiymati ∞."
+  },
+  {
+    "id": "h24_045",
+    "topic": "Ekstremum",
+    "points": 3,
+    "q": "y = x³ − 3x² + 4 funksiyaning botiqlik oralig‘i topilsin.",
+    "options": [
+      "(−∞; 1)",
+      "(−∞; ∞)",
+      "(1; ∞)",
+      "(−∞; 3)"
+    ],
+    "answer": 2,
+    "answerText": "(1; ∞)",
+    "explain": "y′ = 3x² − 6x, y″ = 6x − 6 = 6(x − 1). Botiqlik oralig‘i uchun y″ > 0 ⇒ 6(x − 1) > 0 ⇒ x > 1, ya’ni (1; ∞)."
+  },
+  {
+    "id": "h24_046",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "Quyidagi qatorning yig‘indisini hisoblang: ∑_{n=1}^{∞} 1 / ((2n + 5)(2n + 7))",
+    "options": [
+      "1/14",
+      "3/14",
+      "1/4",
+      "2/14"
+    ],
+    "answer": 0,
+    "answerText": "1/14",
+    "explain": "Umumiy hadni sodda kasrlarga ajratamiz: 1/((2n+5)(2n+7)) = (1/2)·(1/(2n+5) − 1/(2n+7)). Qisman yig‘indi (teleskopik qator): S_N = (1/2)·[(1/7 − 1/9) + (1/9 − 1/11) + ... + (1/(2N+5) − 1/(2N+7))] = (1/2)·(1/7 − 1/(2N+7)). N → ∞ da S = (1/2)·(1/7) = 1/14."
+  },
+  {
+    "id": "h24_048",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "Darajali qatorning yaqinlashish sohasi topilsin: ∑(n=1→∞) (x + 2)²ⁿ / (n · 4ⁿ)",
+    "options": [
+      "(−4; 0)",
+      "[−4; 0)",
+      "[−4; 0]",
+      "(−4; 0]"
+    ],
+    "answer": 0,
+    "answerText": "(−4; 0)",
+    "explain": "Dalamber yoki Koshi alomatiga ko‘ra lim_{n→∞} |(x + 2)² / 4| = (x + 2)² / 4 < 1 ⇒ |x + 2| < 2 ⇒ −4 < x < 0. Chekka nuqtalar: x = −4 da ∑ (−2)²ⁿ / (n · 4ⁿ) = ∑ 1/n (garmonik qator, uzoqlashadi); x = 0 da ∑ 2²ⁿ / (n · 4ⁿ) = ∑ 1/n (garmonik qator, uzoqlashadi). Yaqinlashish sohasi: (−4; 0)."
+  },
+  {
+    "id": "h24_051",
+    "topic": "Aniq integral",
+    "points": 4,
+    "q": "y = ln(sin x) egri chiziqning x = π/3 dan x = π/2 gacha yoyi uzunligini toping.",
+    "options": [
+      "1/2",
+      "0.5*ln3",
+      "ln3",
+      "0.5*ln2"
+    ],
+    "answer": 1,
+    "answerText": "0.5*ln3",
+    "explain": "y' = cos x / sin x = ctg x. √(1 + (y')²) = √(1 + ctg²x) = 1 / sin x (chunki [π/3; π/2] da sin x > 0). L = ∫(π/3→π/2) dx / sin x = [ln|tg(x/2)|]_(π/3)^(π/2) = ln(tg(π/4)) − ln(tg(π/6)) = ln 1 − ln(1/√3) = 0.5·ln 3."
+  },
+  {
+    "id": "h24_052",
+    "topic": "Ikki karrali integral",
+    "points": 4,
+    "q": "Berilgan sirtlar bilan chegaralangan jism hajmi hisoblansin: x² + y² = 36, x ≥ 0, y ≥ 0, z ≥ 0, z = 2 + √(x² + y²)",
+    "options": [
+      "52π",
+      "54π",
+      "60π",
+      "39π"
+    ],
+    "answer": 1,
+    "answerText": "54π",
+    "explain": "Birinchi chorakdagi doira qismi: 0 ≤ φ ≤ π/2, 0 ≤ r ≤ 6. Qutb koordinatalarida V = ∫(0→π/2) dφ ∫(0→6) (2 + r)·r dr = (π/2)·[r² + r³/3]_0^6 = (π/2)·(36 + 72) = (π/2)·108 = 54π."
+  },
+  {
+    "id": "h24_053",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "∑(n=1→∞) (3ⁿ + 5ⁿ) / 15ⁿ qator yig‘indisini toping.",
+    "options": [
+      "0.8",
+      "13/15",
+      "0.6",
+      "0.75"
+    ],
+    "answer": 3,
+    "answerText": "0.75",
+    "explain": "Qatorni ikkita cheksiz kamayuvchi geometrik progressiyaga ajratamiz: ∑(n=1→∞) [(1/5)ⁿ + (1/3)ⁿ] = (1/5)/(1 − 1/5) + (1/3)/(1 − 1/3) = 1/4 + 1/2 = 3/4 = 0.75."
+  },
+  {
+    "id": "h24_054",
+    "topic": "Hosila & Differensial",
+    "points": 4,
+    "q": "z = e^(3x + y²) funksiyaning ikkinchi tartibli xususiy hosilalarini toping.",
+    "options": [
+      "∂²z/∂x² = y²e^(3x+y²); ∂²z/∂x∂y = 6xy; ∂²z/∂y² = 4y²e^(3x+y²)",
+      "∂²z/∂x² = 9e^(3x+y²); ∂²z/∂x∂y = 6ye^(3x+y²); ∂²z/∂y² = e^(3x+y²)(2 + 4y²)",
+      "∂²z/∂x² = 9(y² + 1)e^(3x+y²); ∂²z/∂x∂y = 3ye^(3x+y²); ∂²z/∂y² = e^(3x+y²)(2 + 4y²)",
+      "∂²z/∂x² = 9ye^(3x+y²); ∂²z/∂x∂y = 6y²e^(3x+y²); ∂²z/∂y² = e^(3x+y²)(2 + 4y)"
+    ],
+    "answer": 1,
+    "answerText": "∂²z/∂x² = 9e^(3x+y²); ∂²z/∂x∂y = 6ye^(3x+y²); ∂²z/∂y² = e^(3x+y²)(2 + 4y²)",
+    "explain": "∂z/∂x = 3e^(3x+y²), ∂z/∂y = 2ye^(3x+y²). Ikkinchi tartibli hosilalar: ∂²z/∂x² = 9e^(3x+y²); ∂²z/∂x∂y = 3·2ye^(3x+y²) = 6ye^(3x+y²); ∂²z/∂y² = 2e^(3x+y²) + 4y²e^(3x+y²) = e^(3x+y²)(2 + 4y²)."
+  },
+  {
+    "id": "h24_055",
+    "topic": "Ikki karrali integral",
+    "points": 4,
+    "q": "Berilgan sirtlar bilan chegaralangan jism hajmi hisoblansin: x² + y² = 36, y ≥ 0, z ≥ 0, z = √(x² + y²)",
+    "options": [
+      "68π",
+      "69π",
+      "72π",
+      "42π"
+    ],
+    "answer": 2,
+    "answerText": "72π",
+    "explain": "Yuqori yarim doira: 0 ≤ φ ≤ π, 0 ≤ r ≤ 6. Qutb koordinatalarida V = ∫(0→π) dφ ∫(0→6) r·r dr = π·[r³/3]_0^6 = π·(216/3) = 72π."
+  },
+  {
+    "id": "h24_056",
+    "topic": "Hosila & Differensial",
+    "points": 3,
+    "q": "Funksiyaning differensialini toping: y = cos x² − 7a²",
+    "options": [
+      "dy = −2 sin x² dx",
+      "dy = −2x sin x² dx",
+      "dy = −2x sin x²",
+      "dy = −2x sin x dx"
+    ],
+    "answer": 1,
+    "answerText": "dy = −2x sin x² dx",
+    "explain": "a o‘zgarmas bo‘lgani uchun (7a²)' = 0. Hosila: y' = −sin(x²)·(x²)' = −2x sin x². Demak, dy = y' dx = −2x sin x² dx."
+  },
+  {
+    "id": "h24_057",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "Darajali qatorning yaqinlashish sohasi topilsin: ∑(n=1→∞) (−1)ⁿ (x − 3)ⁿ / (n · 5ⁿ)",
+    "options": [
+      "(−2; 8]",
+      "(2; 8)",
+      "[2; 8]",
+      "[2; 8)"
+    ],
+    "answer": 0,
+    "answerText": "(−2; 8]",
+    "explain": "Yaqinlashish radiusi R = lim_{n→∞} |5(n + 1)/n| = 5. Markaz x₀ = 3 bo‘lgani uchun interval (−2; 8). x = −2 da ∑ (−1)ⁿ(−5)ⁿ/(n·5ⁿ) = ∑ 1/n (garmonik qator, uzoqlashadi); x = 8 da ∑ (−1)ⁿ/n (Leybnits alomatiga ko‘ra yaqinlashadi). Javob: (−2; 8]."
+  },
+  {
+    "id": "h24_058",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "Yaqinlashish sohasini toping: ∑(n=1→∞) (n / 3ⁿ)·(x − 2)ⁿ",
+    "options": [
+      "(−1; 5)",
+      "x = 2",
+      "(−∞; ∞)",
+      "[−1; 5)"
+    ],
+    "answer": 0,
+    "answerText": "(−1; 5)",
+    "explain": "R = lim_{n→∞} |(n/3ⁿ) / ((n+1)/3ⁿ⁺¹)| = 3. Interval: |x − 2| < 3 ⇒ (−1; 5). x = −1 da ∑ n(−1)ⁿ va x = 5 da ∑ n qatorlarning umumiy hadi nolga intilmaydi, demak ikkala chekka nuqtada ham uzoqlashadi. Javob: (−1; 5)."
+  },
+  {
+    "id": "h24_059",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "∑(n=1→∞) (5ⁿ + 4ⁿ) / 6ⁿ qator yig‘indisini toping.",
+    "options": [
+      "8",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 3,
+    "answerText": "7",
+    "explain": "Qatorni ∑(n=1→∞) [(5/6)ⁿ + (2/3)ⁿ] shaklida yozamiz. Cheksiz kamayuvchi geometrik progressiya formulasiga ko‘ra: (5/6)/(1 − 5/6) + (2/3)/(1 − 2/3) = 5 + 2 = 7."
+  },
+  {
+    "id": "h24_061",
+    "topic": "Ekstremum",
+    "points": 4,
+    "q": "z = x³ + y³ − 3xy funksiyani ekstremumga tekshiring.",
+    "options": [
+      "z_max = 1",
+      "ekstremum mavjud emas",
+      "z_max = 0",
+      "z_min = −1"
+    ],
+    "answer": 3,
+    "answerText": "z_min = −1",
+    "explain": "z_x = 3x² − 3y = 0 ⇒ y = x²; z_y = 3y² − 3x = 0 ⇒ x⁴ − x = 0 ⇒ M₁(0; 0) va M₂(1; 1). A = 6x, B = −3, C = 6y, Δ = AC − B² = 36xy − 9. M₁(0; 0) da Δ = −9 < 0 (ekstremum yo‘q). M₂(1; 1) da Δ = 27 > 0 va A = 6 > 0 ⇒ minimum: z_min = 1 + 1 − 3 = −1."
+  },
+  {
+    "id": "h24_064",
+    "topic": "Uch karrali integral",
+    "points": 4,
+    "q": "Berilgan sirtlar bilan chegaralangan jism hajmi hisoblansin: x = 0, y = 0, z = 0, 4x + y + 2z = 12",
+    "options": [
+      "36",
+      "12",
+      "23",
+      "24"
+    ],
+    "answer": 0,
+    "answerText": "36",
+    "explain": "Koordinata o‘qlari bilan kesishish nuqtalari: x = 3, y = 12, z = 6. Ushbu piramida (tetraedr) hajmi V = (1/6)·3·12·6 = 36."
+  },
+  {
+    "id": "h24_066",
+    "topic": "Aniq integral",
+    "points": 4,
+    "q": "Quyida berilgan chiziqlar bilan chegaralangan soha yuzini toping: y = x² + 5x + 6 va y = −x² + 7x + 10",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "7"
+    ],
+    "answer": 2,
+    "answerText": "9",
+    "explain": "Kesishish nuqtalari: x² + 5x + 6 = −x² + 7x + 10 ⇒ 2x² − 2x − 4 = 0 ⇒ (x − 2)(x + 1) = 0 ⇒ x₁ = −1, x₂ = 2. [−1; 2] da (−x² + 7x + 10) ≥ (x² + 5x + 6). S = ∫(−1→2) (−2x² + 2x + 4) dx = [−(2/3)x³ + x² + 4x]_(−1)^2 = (20/3) − (−7/3) = 27/3 = 9."
+  },
+  {
+    "id": "h24_069",
+    "topic": "Aniqmas integral",
+    "points": 3,
+    "q": "Hisoblang: ∫ dx / (x² + 6x + 13)",
+    "options": [
+      "−arctg((x + 3)/2) + C",
+      "(1/2) arctg((x + 2)/2) + C",
+      "arctg((x + 3)/2) + C",
+      "(1/2) arctg((x + 3)/2) + C"
+    ],
+    "answer": 3,
+    "answerText": "(1/2) arctg((x + 3)/2) + C",
+    "explain": "Maxrajdan to‘la kvadrat ajratamiz: x² + 6x + 13 = (x + 3)² + 2². Jadval integraliga ko‘ra ∫ du/(u² + a²) = (1/a)arctg(u/a) + C ⇒ (1/2) arctg((x + 3)/2) + C."
+  },
+  {
+    "id": "h24_070",
+    "topic": "Limitlar",
+    "points": 3,
+    "q": "Funksiyani x = 0 nuqtada uzluksizlikka tekshiring:\nf(x) = { 3x + 4,  x < 0;  4 − 3x,  x > 0;  2ˣ⁺¹,  x = 0 }",
+    "options": [
+      "Uzluksizlik nuqtasi",
+      "Ikkinchi tur uzilish nuqtasi",
+      "Bartaraf qilish mumkin bo‘lgan 1-tur uzilish nuqtasi",
+      "Sakrashga ega bo‘lgan 1-tur uzilish nuqtasi"
+    ],
+    "answer": 2,
+    "answerText": "Bartaraf qilish mumkin bo‘lgan 1-tur uzilish nuqtasi",
+    "explain": "Bir tomonlama limitlarni topamiz: lim(x→0⁻) f(x) = lim(x→0⁻)(3x + 4) = 4; lim(x→0⁺) f(x) = lim(x→0⁺)(4 − 3x) = 4. Chap va o‘ng limitlar chekli va o‘zaro teng (4). Ammo f(0) = 2⁰⁺¹ = 2 ≠ 4. Shu sababli x = 0 — bartaraf qilish mumkin bo‘lgan 1-tur uzilish nuqtasi."
+  },
+  {
+    "id": "h24_071",
+    "topic": "Limitlar",
+    "points": 3,
+    "q": "Limitni hisoblang:\nlim(x→2) (6x² − 4x + 1) / (3x² + 5x − 2)",
+    "options": [
+      "13/10",
+      "17/20",
+      "7/10",
+      "1/8"
+    ],
+    "answer": 1,
+    "answerText": "17/20",
+    "explain": "Aniqmaslik yo‘q, x = 2 ni to‘g‘ridan-to‘g‘ri qo‘yamiz: (6·2² − 4·2 + 1) / (3·2² + 5·2 − 2) = (24 − 8 + 1) / (12 + 10 − 2) = 17/20."
+  },
+  {
+    "id": "h24_072",
+    "topic": "Aniq integral",
+    "points": 4,
+    "q": "Ushbu y = (2/3)√(x³) egri chiziqning x₁ = 3, x₂ = 8 absissali uchlari orasidagi yoyi uzunligini toping.",
+    "options": [
+      "34/13",
+      "64/3",
+      "34/33",
+      "38/3"
+    ],
+    "answer": 3,
+    "answerText": "38/3",
+    "explain": "y = (2/3)x^(3/2) ⇒ y' = √x ⇒ 1 + (y')² = 1 + x. Yoy uzunligi: L = ∫₃⁸ √(1 + x) dx = (2/3)(1 + x)^(3/2) |₃⁸ = (2/3)(9^(3/2) − 4^(3/2)) = (2/3)(27 − 8) = 38/3."
+  },
+  {
+    "id": "h24_073",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "∑(n=1→∞) (n / 2ⁿ) · (x + 1)ⁿ darajali qatorning yaqinlashish sohasini toping.",
+    "options": [
+      "(−3; 1)",
+      "{0}",
+      "(−0.5; +0.5)",
+      "(−∞; +∞)"
+    ],
+    "answer": 0,
+    "answerText": "(−3; 1)",
+    "explain": "Dalamber alomatiga ko‘ra: R = lim(n→∞) |aₙ / aₙ₊₁| = lim(n→∞) (n/2ⁿ) · (2ⁿ⁺¹/(n+1)) = 2. Markaz x₀ = −1 bo‘lgani uchun |x + 1| < 2 ⇒ −3 < x < 1. Chekka nuqtalarda: x = 1 da ∑ n va x = −3 da ∑ (−1)ⁿn qatorlari umumiy hadi nolga intilmagani uchun uzoqlashadi. Demak, (−3; 1)."
+  },
+  {
+    "id": "h24_074",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "∑(n=1→∞) 8 / ((4n − 3)(4n + 5)) qator yig‘indisini toping.",
+    "options": [
+      "2.25",
+      "1.2",
+      "1",
+      "1.75"
+    ],
+    "answer": 1,
+    "answerText": "1.2",
+    "explain": "Oddiy kasrlarga ajratamiz: 8 / ((4n − 3)(4n + 5)) = 1/(4n − 3) − 1/(4n + 5). Qator teleskopik bo‘lib, qismiy yig‘indi: Sₖ = (1 + 1/5) − (1/(4k + 1) + 1/(4k + 5)). k → ∞ da S = 1 + 1/5 = 6/5 = 1.2."
+  },
+  {
+    "id": "h24_075",
+    "topic": "Limitlar",
+    "points": 3,
+    "q": "Quyidagi funksiyani x = 2 nuqtada uzluksizlikka tekshiring:\nf(x) = sin(x − 2) / (x − 2)",
+    "options": [
+      "Ikkinchi tur uzilish nuqtasi",
+      "Sakrashga ega bo‘lgan 1-tur uzilish nuqtasi",
+      "Uzluksizlik nuqtasi",
+      "Bartaraf qilish mumkin bo‘lgan 1-tur uzilish nuqtasi"
+    ],
+    "answer": 3,
+    "answerText": "Bartaraf qilish mumkin bo‘lgan 1-tur uzilish nuqtasi",
+    "explain": "Funksiya x = 2 nuqtada aniqlanmagan (maxraj 0 ga teng). Birinchi ajoyib limitga ko‘ra lim(x→2) sin(x − 2)/(x − 2) = 1 chekli limit mavjud (chap va o‘ng limitlar 1 ga teng). Demak, x = 2 — bartaraf qilish mumkin bo‘lgan 1-tur uzilish nuqtasi."
+  },
+  {
+    "id": "h24_078",
+    "topic": "Aniq integral",
+    "points": 4,
+    "q": "Hisoblang:\n∫₀^(π/2) (x + 3) sin x dx",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "answer": 0,
+    "answerText": "4",
+    "explain": "Bo‘laklab integrallaymiz: u = x + 3, dv = sin x dx ⇒ du = dx, v = −cos x. ∫₀^(π/2) (x + 3) sin x dx = −(x + 3)cos x |₀^(π/2) + ∫₀^(π/2) cos x dx = (0 − (−3)) + (sin(π/2) − sin 0) = 3 + 1 = 4."
+  },
+  {
+    "id": "h24_080",
+    "topic": "Ikki karrali integral",
+    "points": 4,
+    "q": "Hisoblang:\n∫_(−π/2)^(π/2) dx ∫₀^(cos x) sin²x dy",
+    "options": [
+      "3/4",
+      "2/5",
+      "2/3",
+      "3/8"
+    ],
+    "answer": 2,
+    "answerText": "2/3",
+    "explain": "Ichki integral: ∫₀^(cos x) sin²x dy = sin²x · cos x. Tashqi integralda t = sin x, dt = cos x dx almashtirish kiritamiz (x = −π/2 da t = −1; x = π/2 da t = 1): ∫₋₁¹ t² dt = (t³/3) |₋₁¹ = 1/3 − (−1/3) = 2/3."
+  },
+  {
+    "id": "h24_081",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "∑(n=1→∞) 6 / ((3n − 2)(3n + 4)) qator yig‘indisini toping.",
+    "options": [
+      "1.25",
+      "67/60",
+      "8/7",
+      "17/10"
+    ],
+    "answer": 0,
+    "answerText": "1.25",
+    "explain": "Oddiy kasrlarga ajratamiz: 6 / ((3n − 2)(3n + 4)) = 1/(3n − 2) − 1/(3n + 4). Teleskopik qatorning qismiy yig‘indisi: Sₖ = (1 + 1/4) − (1/(3k + 1) + 1/(3k + 4)). k → ∞ da S = 1 + 1/4 = 5/4 = 1.25."
+  },
+  {
+    "id": "h24_082",
+    "topic": "Aniqmas integral",
+    "points": 3,
+    "q": "Hisoblang:\n∫ sin³3x · cos²3x dx",
+    "options": [
+      "cos⁵3x / 15 − cos³3x / 9 + C",
+      "cos⁵3x / 5 − cos³3x / 3 + C",
+      "cos⁵3x / 5 + cos³3x / 3 + C",
+      "cos⁵3x / 15 + cos³3x / 9 + C"
+    ],
+    "answer": 0,
+    "answerText": "cos⁵3x / 15 − cos³3x / 9 + C",
+    "explain": "sin³3x = (1 − cos²3x)sin 3x. t = cos 3x ⇒ dt = −3 sin 3x dx almashtirish bilan: −(1/3)∫(1 − t²)t² dt = (1/3)∫(t⁴ − t²) dt = t⁵/15 − t³/9 + C = cos⁵3x / 15 − cos³3x / 9 + C."
+  },
+  {
+    "id": "h24_083",
+    "topic": "Limitlar",
+    "points": 3,
+    "q": "Quyidagi funksiyani x = 1 nuqtada uzluksizlikka tekshiring:\nf(x) = tg(x − 1) / (x − 1)",
+    "options": [
+      "Bartaraf qilish mumkin bo‘lgan 1-tur uzilish nuqtasi",
+      "Sakrashga ega bo‘lgan 1-tur uzilish nuqtasi",
+      "Uzluksizlik nuqtasi",
+      "Ikkinchi tur uzilish nuqtasi"
+    ],
+    "answer": 0,
+    "answerText": "Bartaraf qilish mumkin bo‘lgan 1-tur uzilish nuqtasi",
+    "explain": "Funksiya x = 1 nuqtada aniqlanmagan (maxraj 0 ga teng). Ekvivalent cheksiz kichiklarga ko‘ra lim(x→1) tg(x − 1)/(x − 1) = 1 chekli limit mavjud (chap va o‘ng limitlar 1 ga teng). Demak, x = 1 — bartaraf qilish mumkin bo‘lgan 1-tur uzilish nuqtasi."
+  },
+  {
+    "id": "h24_084",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "Quyidagi qatorning yig‘indisini hisoblang:\n∑(n=1→∞) 1 / (4n² + 4n − 3)",
+    "options": [
+      "2/3",
+      "1/3",
+      "0",
+      "4/3"
+    ],
+    "answer": 1,
+    "answerText": "1/3",
+    "explain": "4n² + 4n − 3 = (2n − 1)(2n + 3). Kasrga ajratamiz: 1/((2n − 1)(2n + 3)) = (1/4)(1/(2n − 1) − 1/(2n + 3)). Teleskopik yig‘indi: S = (1/4)·lim(k→∞)(1 + 1/3 − 1/(2k + 1) − 1/(2k + 3)) = (1/4)·(4/3) = 1/3."
+  },
+  {
+    "id": "h24_085",
+    "topic": "Qatorlar",
+    "points": 4,
+    "q": "Darajali qatorning yaqinlashish sohasi topilsin:\n∑(n=1→∞) (x − 5)ⁿ / (n · 3ⁿ)",
+    "options": [
+      "[2; 8)",
+      "(2; 8]",
+      "(2; 8)",
+      "[2; 8]"
+    ],
+    "answer": 0,
+    "answerText": "[2; 8)",
+    "explain": "Yaqinlashish radiusi: R = lim(n→∞) |aₙ/aₙ₊₁| = lim(n→∞) ((n+1)·3ⁿ⁺¹)/(n·3ⁿ) = 3. Demak, |x − 5| < 3 ⇒ 2 < x < 8. Chekka nuqtalar: x = 2 da ∑ (−1)ⁿ/n ishorasi almashinuvchi qator (Leybnis alomatiga ko‘ra yaqinlashadi); x = 8 da ∑ 1/n garmonik qator (uzoqlashadi). Natija: [2; 8)."
+  },
+  {
+    "id": "h24_086",
+    "topic": "Aniq integral",
+    "points": 4,
+    "q": "Ushbu y = x² + 2x funksiya grafigi, Ox koordinata chizig‘i va x = −1, x = 1 to‘g‘ri chiziqlar bilan chegaralangan shaklning yuzini toping.",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "answerText": "2",
+    "explain": "y = x(x + 2) funksiya [−1; 0] da manfiy, [0; 1] da musbat. Shu sababli yuza: S = −∫₋₁⁰ (x² + 2x) dx + ∫₀¹ (x² + 2x) dx. F(x) = x³/3 + x²: F(−1) = 2/3, F(0) = 0, F(1) = 4/3. Demak, S = −(0 − 2/3) + (4/3 − 0) = 2/3 + 4/3 = 2."
+  },
+  {
+    "id": "h24_087",
+    "topic": "Aniq integral",
+    "points": 4,
+    "q": "Berilgan chiziqlar bilan chegaralangan shakl yuzini hisoblang (doira tashqarisidagi qismi):\nr = 2(1 − cos φ),  r = 2",
+    "options": [
+      "4 + π",
+      "8 − π",
+      "8 + π",
+      "4 − π"
+    ],
+    "answer": 2,
+    "answerText": "8 + π",
+    "explain": "Kardioid doiradan tashqarida bo‘ladigan soha: 2(1 − cos φ) > 2 ⇒ cos φ < 0 ⇒ φ ∈ (π/2; 3π/2). Simmetriyadan foydalanib: S = 2·(1/2)∫_(π/2)^π [4(1 − cos φ)² − 4] dφ = ∫_(π/2)^π (2 − 8 cos φ + 2 cos 2φ) dφ = (2φ − 8 sin φ + sin 2φ) |_(π/2)^π = (2π − 0 + 0) − (π − 8 + 0) = 8 + π."
+  },
+  {
+    "id": "h24_089",
+    "topic": "Limitlar",
+    "points": 3,
+    "q": "x = 4 nuqta quyidagi funksiya uchun qanday nuqta hisoblanadi?\nf(x) = { √(x + 2),  −2 ≤ x ≤ 2;  4 − x,  2 < x < 4;  x − 3,  4 ≤ x ≤ 6 }",
+    "options": [
+      "Bartaraf qilish mumkin bo‘lgan 1-tur uzilish nuqtasi",
+      "Uzluksizlik nuqtasi",
+      "Ikkinchi tur uzilish nuqtasi",
+      "Sakrashga ega bo‘lgan 1-tur uzilish nuqtasi"
+    ],
+    "answer": 3,
+    "answerText": "Sakrashga ega bo‘lgan 1-tur uzilish nuqtasi",
+    "explain": "x = 4 nuqtada bir tomonlama limitlar: lim(x→4⁻) f(x) = lim(x→4⁻)(4 − x) = 0; lim(x→4⁺) f(x) = lim(x→4⁺)(x − 3) = 1. Har ikkala limit chekli, ammo o‘zaro teng emas (0 ≠ 1). Demak, x = 4 — sakrashga ega bo‘lgan 1-tur uzilish nuqtasi."
+  },
+  {
+    "id": "h24_092",
+    "topic": "Hosila & Differensial",
+    "points": 4,
+    "q": "z = yeˣʸ funksiyaning ∂²z / (∂x∂y) xususiy hosilasi topilsin.",
+    "options": [
+      "xy²eˣʸ",
+      "(2 + xy)yeˣʸ",
+      "(1 + x)yeˣʸ",
+      "(1 + xy)eˣʸ"
+    ],
+    "answer": 1,
+    "answerText": "(2 + xy)yeˣʸ",
+    "explain": "Avval y bo‘yicha hosila olamiz: ∂z/∂y = eˣʸ + xyeˣʸ = (1 + xy)eˣʸ. So‘ngra x bo‘yicha hosila olamiz: ∂²z/(∂x∂y) = yeˣʸ + (1 + xy)yeˣʸ = (2 + xy)yeˣʸ."
+  }
+]

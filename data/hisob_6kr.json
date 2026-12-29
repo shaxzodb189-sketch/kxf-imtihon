@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "h6_1",
+    "topic": "Kompleks sonlar",
+    "q": "Tenglamani yeching: x² + 36 = 0",
+    "a": "x₁,₂ = ±6i"
+  },
+  {
+    "id": "h6_2",
+    "topic": "Kompleks sonlar",
+    "q": "Tenglamani yeching: x² + 1 = 0",
+    "a": "x₁,₂ = ±i"
+  },
+  {
+    "id": "h6_3",
+    "topic": "Kompleks sonlar",
+    "q": "Tenglamani yeching: x² + 2x + 5 = 0",
+    "a": "x₁,₂ = −1 ± 2i"
+  },
+  {
+    "id": "h6_4",
+    "topic": "Kompleks sonlar",
+    "q": "Tenglamani yeching: x² − 2x + 5 = 0",
+    "a": "x₁,₂ = 1 ± 2i"
+  },
+  {
+    "id": "h6_5",
+    "topic": "Kompleks sonlar",
+    "q": "Tenglamani yeching: x² − 6x + 25 = 0",
+    "a": "x₁,₂ = 3 ± 4i"
+  },
+  {
+    "id": "h6_6",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (1 − i)(2 + i)",
+    "a": "3 − i"
+  },
+  {
+    "id": "h6_7",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (2a − ib) · i",
+    "a": "b + 2ai"
+  },
+  {
+    "id": "h6_8",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (2a − ib)²",
+    "a": "4a² − b² − 4abi"
+  },
+  {
+    "id": "h6_9",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (2 − i)³",
+    "a": "2 − 11i"
+  },
+  {
+    "id": "h6_10",
+    "topic": "Kompleks sonlar",
+    "q": "z = 3 kompleks sonning moduli va argumenti",
+    "a": "r = 3, φ = 0"
+  },
+  {
+    "id": "h6_11",
+    "topic": "Kompleks sonlar",
+    "q": "z = −2 kompleks sonning moduli va argumenti",
+    "a": "r = 2, φ = π"
+  },
+  {
+    "id": "h6_12",
+    "topic": "Kompleks sonlar",
+    "q": "z = 3i kompleks sonning moduli va argumenti",
+    "a": "r = 3, φ = π/2"
+  },
+  {
+    "id": "h6_13",
+    "topic": "Kompleks sonlar",
+    "q": "z = −2i kompleks sonning moduli va argumenti",
+    "a": "r = 2, φ = 3π/2"
+  },
+  {
+    "id": "h6_14",
+    "topic": "Kompleks sonlar",
+    "q": "z = 2 − 2i ni trigonometrik shaklda tasvirlang",
+    "a": "2√2 (cos(7π/4) + i sin(7π/4))"
+  },
+  {
+    "id": "h6_15",
+    "topic": "Kompleks sonlar",
+    "q": "z = 1 + √3·i ni trigonometrik shaklda tasvirlang",
+    "a": "2 (cos(π/3) + i sin(π/3))"
+  },
+  {
+    "id": "h6_16",
+    "topic": "Kompleks sonlar",
+    "q": "z = −√3 − i ni trigonometrik shaklda tasvirlang",
+    "a": "2 (cos(7π/6) + i sin(7π/6))"
+  },
+  {
+    "id": "h6_17",
+    "topic": "Kompleks sonlar",
+    "q": "z = 4 + 4i ni trigonometrik shaklda tasvirlang",
+    "a": "4√2 (cos(π/4) + i sin(π/4))"
+  },
+  {
+    "id": "h6_18",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (1 − 2i) / (2 + i)",
+    "a": "−i"
+  },
+  {
+    "id": "h6_19",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (1 − i) / (2i)",
+    "a": "−0,5 − 0,5i"
+  },
+  {
+    "id": "h6_20",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (1 + i) / (2 − 3i)",
+    "a": "−1/13 + (5/13)i"
+  },
+  {
+    "id": "h6_21",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: 2i / (1 + i)",
+    "a": "1 + i"
+  },
+  {
+    "id": "h6_22",
+    "topic": "Kompleks sonlar",
+    "q": "Amalni bajaring: (1 − 2i) / (1 + 2i)",
+    "a": "−3/5 − (4/5)i"
+  },
+  {
+    "id": "h6_23",
+    "topic": "Kompleks sonlar",
+    "q": "(1 + √3·i)⁴ ni Muavr formulasi bilan hisoblang",
+    "a": "−8(1 + i√3)"
+  },
+  {
+    "id": "h6_24",
+    "topic": "Kompleks sonlar",
+    "q": "(1 − √3·i)⁴ ni Muavr formulasi bilan hisoblang",
+    "a": "−8 + 8√3·i"
+  },
+  {
+    "id": "h6_25",
+    "topic": "Kompleks sonlar",
+    "q": "(1 + i)⁵ ni Muavr formulasi bilan hisoblang",
+    "a": "−4 − 4i"
+  },
+  {
+    "id": "h6_26",
+    "topic": "Kompleks sonlar",
+    "q": "(1 − i)⁵ ni Muavr formulasi bilan hisoblang",
+    "a": "−4 + 4i"
+  },
+  {
+    "id": "h6_27",
+    "topic": "Kompleks sonlar",
+    "q": "z = 1 + √3·i ni ko‘rsatkichli shaklda tasvirlang",
+    "a": "2·e^(iπ/3)"
+  },
+  {
+    "id": "h6_28",
+    "topic": "Kompleks sonlar",
+    "q": "z = 1 − √3·i ni ko‘rsatkichli shaklda tasvirlang",
+    "a": "2·e^(i5π/3)"
+  },
+  {
+    "id": "h6_29",
+    "topic": "Kompleks sonlar",
+    "q": "z = −1 + √3·i ni ko‘rsatkichli shaklda tasvirlang",
+    "a": "2·e^(i2π/3)"
+  },
+  {
+    "id": "h6_30",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) (2x³ + x² − 5) / (x³ + x − 2)",
+    "a": "2"
+  },
+  {
+    "id": "h6_31",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) (3x + 5) / (3x² + 2x + 4)",
+    "a": "0"
+  },
+  {
+    "id": "h6_32",
+    "topic": "Limitlar",
+    "q": "lim(n→∞) (2n−1)(n−2)(n−3) / (3n³ + 2n² + n)",
+    "a": "2/3"
+  },
+  {
+    "id": "h6_33",
+    "topic": "Limitlar",
+    "q": "lim(n→∞) (√(n² + 3n + 1) + n) / (2n + 3)",
+    "a": "1"
+  },
+  {
+    "id": "h6_34",
+    "topic": "Limitlar",
+    "q": "lim(n→∞) (1 + 2 + 3 + ... + n) / n²",
+    "a": "1/2"
+  },
+  {
+    "id": "h6_35",
+    "topic": "Limitlar",
+    "q": "lim(n→∞) (2ⁿ + 3) / (2ⁿ − 3)",
+    "a": "1"
+  },
+  {
+    "id": "h6_36",
+    "topic": "Limitlar",
+    "q": "lim(n→∞) (5ⁿ − 3) / (5ⁿ⁺¹ + 2)",
+    "a": "1/5"
+  },
+  {
+    "id": "h6_37",
+    "topic": "Limitlar",
+    "q": "lim(x→3) (x − 3) / (x² − 9)",
+    "a": "1/6"
+  },
+  {
+    "id": "h6_38",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (2x³ − 2x²) / (5x³ − 4x²)",
+    "a": "1/2"
+  },
+  {
+    "id": "h6_39",
+    "topic": "Limitlar",
+    "q": "lim(x→2) (3x² − 8x + 4) / (5x² − 14x + 8)",
+    "a": "2/3"
+  },
+  {
+    "id": "h6_40",
+    "topic": "Limitlar",
+    "q": "lim(x→−3) (2x² + x − 15) / (3x² + 7x − 6)",
+    "a": "1"
+  },
+  {
+    "id": "h6_41",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (1 − √(1 − x²)) / x²",
+    "a": "1/2"
+  },
+  {
+    "id": "h6_42",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (√(x + 1) − 1) / x",
+    "a": "1/2"
+  },
+  {
+    "id": "h6_43",
+    "topic": "Limitlar",
+    "q": "lim(x→1) (x³ − 1) / (x − 1)",
+    "a": "3"
+  },
+  {
+    "id": "h6_44",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (√(1+x+x²) − √(1−x+x²)) / x",
+    "a": "1"
+  },
+  {
+    "id": "h6_45",
+    "topic": "Limitlar",
+    "q": "lim(x→5) (√(x − 1) − 2) / (x − 5)",
+    "a": "1/4"
+  },
+  {
+    "id": "h6_46",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) (5x² − 6x + 3) / (2x² − 4x + 1)",
+    "a": "2,5"
+  },
+  {
+    "id": "h6_47",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) (6x² + 5x + 7) / (3x² + 4x − 2)",
+    "a": "2"
+  },
+  {
+    "id": "h6_48",
+    "topic": "Limitlar",
+    "q": "lim(n→∞) (√(n + 1) − √(n − 1))",
+    "a": "0"
+  },
+  {
+    "id": "h6_49",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (√(4 − x) − √(4 + x)) / x",
+    "a": "−0,5"
+  },
+  {
+    "id": "h6_50",
+    "topic": "Limitlar",
+    "q": "lim(x→+∞) (√(x² + 3x − 3) − x)",
+    "a": "1,5"
+  },
+  {
+    "id": "h6_51",
+    "topic": "Limitlar",
+    "q": "lim(x→1) (4x⁵ + 9x + 7) / (3x⁶ + x⁸ + 1)",
+    "a": "4"
+  },
+  {
+    "id": "h6_52",
+    "topic": "Limitlar",
+    "q": "lim(x→5) (2x² − 5x − 25) / (x² − 25)",
+    "a": "1,5"
+  },
+  {
+    "id": "h6_53",
+    "topic": "Limitlar",
+    "q": "lim(x→2) (x² − 5x + 6) / (x² − 7x + 10)",
+    "a": "1/3"
+  },
+  {
+    "id": "h6_54",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) (2x³ + x + 5) / (x³ + 2x + 1)",
+    "a": "2"
+  },
+  {
+    "id": "h6_55",
+    "topic": "Limitlar",
+    "q": "lim(x→0) sin(4x) / (3x)",
+    "a": "4/3"
+  },
+  {
+    "id": "h6_56",
+    "topic": "Limitlar",
+    "q": "lim(x→0) arcsin(3x) / (2x)",
+    "a": "3/2"
+  },
+  {
+    "id": "h6_57",
+    "topic": "Limitlar",
+    "q": "lim(x→0) tg²(x/2) / x²",
+    "a": "1/4"
+  },
+  {
+    "id": "h6_58",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (sin 3x + sin x) / (sin 2x · cos x) — aniqlang",
+    "a": "2"
+  },
+  {
+    "id": "h6_59",
+    "topic": "Limitlar",
+    "q": "lim(x→0) sin³(2x) / x³",
+    "a": "8"
+  },
+  {
+    "id": "h6_60",
+    "topic": "Limitlar",
+    "q": "lim(x→0) sin²(x/4) / x²",
+    "a": "1/16"
+  },
+  {
+    "id": "h6_61",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (1 − cos x) / (5x²)",
+    "a": "1/10"
+  },
+  {
+    "id": "h6_62",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (cos x − cos³x) / x²",
+    "a": "1"
+  },
+  {
+    "id": "h6_63",
+    "topic": "Limitlar",
+    "q": "lim(x→0) 5x / arctg x",
+    "a": "5"
+  },
+  {
+    "id": "h6_64",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) ((x + 3) / (x − 2))ˣ",
+    "a": "e⁵"
+  },
+  {
+    "id": "h6_65",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) (1 − 1/x)²ˣ",
+    "a": "e⁻²"
+  },
+  {
+    "id": "h6_66",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) ((4x + 1) / (4x))²ˣ",
+    "a": "e^(1/2)"
+  },
+  {
+    "id": "h6_67",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (1 + 2x)^(1/x)",
+    "a": "e²"
+  },
+  {
+    "id": "h6_68",
+    "topic": "Limitlar",
+    "q": "lim(x→0) sin(5x) / tg(4x)",
+    "a": "5/4"
+  },
+  {
+    "id": "h6_69",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (e⁴ˣ − 1) / tg(3x)",
+    "a": "4/3"
+  },
+  {
+    "id": "h6_70",
+    "topic": "Limitlar",
+    "q": "lim(x→0) sin(ax) / sin(bx)",
+    "a": "a / b"
+  },
+  {
+    "id": "h6_71",
+    "topic": "Limitlar",
+    "q": "lim(x→∞) ((x + 1) / (x − 1))ˣ",
+    "a": "e²"
+  },
+  {
+    "id": "h6_72",
+    "topic": "Limitlar",
+    "q": "lim(x→0) (1 − cos x) / x²",
+    "a": "1/2"
+  },
+  {
+    "id": "h6_73",
+    "topic": "Limitlar",
+    "q": "lim(x→0) ln(1 + kx) / x",
+    "a": "k"
+  },
+  {
+    "id": "h6_74",
+    "topic": "Hosila & Differensial",
+    "q": "f(t) = ln(1 + a⁻²ᵗ) bo‘lsa, f'(0) = ?",
+    "a": "−ln a"
+  },
+  {
+    "id": "h6_75",
+    "topic": "Hosila & Differensial",
+    "q": "y = arccos(1 − 2x) bo‘lsa, y' = ?",
+    "a": "1 / √(x − x²)"
+  },
+  {
+    "id": "h6_76",
+    "topic": "Hosila & Differensial",
+    "q": "y = arcsin(e²ˣ) bo‘lsa, y' = ?",
+    "a": "2e²ˣ / √(1 − e⁴ˣ)"
+  },
+  {
+    "id": "h6_77",
+    "topic": "Hosila & Differensial",
+    "q": "y = ln(x + √(1 + x²)) funksiyaning differensiali dy = ?",
+    "a": "dx / √(1 + x²)"
+  },
+  {
+    "id": "h6_78",
+    "topic": "Hosila & Differensial",
+    "q": "y = e^(−x³) bo‘lsa, dy = ?",
+    "a": "−3x²·e^(−x³) dx"
+  },
+  {
+    "id": "h6_79",
+    "topic": "Hosila & Differensial",
+    "q": "y = arctg(e²ˣ) funksiyaning differensiali dy = ?",
+    "a": "(2e²ˣ / (1 + e⁴ˣ)) dx"
+  },
+  {
+    "id": "h6_80",
+    "topic": "Hosila & Differensial",
+    "q": "y = x³ ln x bo‘lsa, dy = ?",
+    "a": "(3x² ln x + x²) dx"
+  },
+  {
+    "id": "h6_81",
+    "topic": "Hosila & Differensial",
+    "q": "d(arcsin(1/x)) ni hisoblang",
+    "a": "−dx / (x√(x² − 1))"
+  },
+  {
+    "id": "h6_82",
+    "topic": "Uzluksizlik",
+    "q": "x = 3 nuqta y = 5/(3 − x) funksiya uchun qanday nuqta?",
+    "a": "Ikkinchi tur uzilish nuqtasi"
+  },
+  {
+    "id": "h6_83",
+    "topic": "Uzluksizlik",
+    "q": "x = 0 nuqta f(x) = sin(x)/x funksiya uchun qanday nuqta?",
+    "a": "Bartaraf qilish mumkin bo‘lgan uzilish nuqtasi"
+  },
+  {
+    "id": "h6_84",
+    "topic": "Uzluksizlik",
+    "q": "x = 0 nuqta f(x) = cos(x)/x funksiya uchun qanday nuqta?",
+    "a": "Ikkinchi tur uzilish nuqtasi"
+  },
+  {
+    "id": "h6_85",
+    "topic": "Hosila & Differensial",
+    "q": "y = sin²(x⁵) bo‘lsa, y' = ?",
+    "a": "5x⁴·sin(2x⁵)"
+  },
+  {
+    "id": "h6_86",
+    "topic": "Hosila & Differensial",
+    "q": "y = cos²(x³) bo‘lsa, y' = ?",
+    "a": "−3x²·sin(2x³)"
+  },
+  {
+    "id": "h6_87",
+    "topic": "Hosila & Differensial",
+    "q": "y = sin(x)/x³ bo‘lsa, y' = ?",
+    "a": "(x·cos x − 3·sin x) / x⁴"
+  },
+  {
+    "id": "h6_88",
+    "topic": "Hosila & Differensial",
+    "q": "r(φ) = a^√(2cos 2φ) bo‘lsa, r'(0) = ?",
+    "a": "0"
+  },
+  {
+    "id": "h6_89",
+    "topic": "Hosila & Differensial",
+    "q": "y = ln x − e⁻ˣ + c³ bo‘lsa, y' = ?",
+    "a": "1/x + e⁻ˣ"
+  },
+  {
+    "id": "h6_90",
+    "topic": "Hosila & Differensial",
+    "q": "y = log₅x − e²ˣ − a² bo‘lsa, y' = ?",
+    "a": "1/(x·ln 5) − 2e²ˣ"
+  },
+  {
+    "id": "h6_91",
+    "topic": "Hosila & Differensial",
+    "q": "d(arccos(1/x)) ni hisoblang",
+    "a": "dx / (x√(x² − 1))"
+  },
+  {
+    "id": "h6_92",
+    "topic": "Hosila & Differensial",
+    "q": "d(ln x / x) ni hisoblang",
+    "a": "((1 − ln x) / x²) dx"
+  },
+  {
+    "id": "h6_93",
+    "topic": "Hosila & Differensial",
+    "q": "Differensial yordamida √84 ning taqribiy qiymatini toping",
+    "a": "4,42"
+  },
+  {
+    "id": "h6_94",
+    "topic": "Hosila & Differensial",
+    "q": "Differensial yordamida ⁴√15,8 ning taqribiy qiymatini toping",
+    "a": "1,9938"
+  },
+  {
+    "id": "h6_95",
+    "topic": "Hosila & Differensial",
+    "q": "Differensial yordamida tg(46°) ning taqribiy qiymatini toping",
+    "a": "1,035"
+  },
+  {
+    "id": "h6_96",
+    "topic": "Hosila & Differensial",
+    "q": "Kubning hajmi 27 dan 27,1 m³ ga oshsa, tomoni orttirmasi ≈ ?",
+    "a": "0,0037"
+  },
+  {
+    "id": "h6_97",
+    "topic": "Hosila & Differensial",
+    "q": "Kubning hajmi 125 dan 125,3 m³ ga oshsa, tomoni orttirmasi ≈ ?",
+    "a": "0,004"
+  },
+  {
+    "id": "h6_98",
+    "topic": "Hosila & Differensial",
+    "q": "Kubning hajmi 8 dan 8,24 m³ ga oshsa, tomoni orttirmasi ≈ ?",
+    "a": "0,02"
+  },
+  {
+    "id": "h6_99",
+    "topic": "Hosila & Differensial",
+    "q": "Funksiyaning ikkinchi tartibli differensiali formulasi",
+    "a": "d²y = f''(x) dx²"
+  },
+  {
+    "id": "h6_100",
+    "topic": "Hosila & Differensial",
+    "q": "f(x) = √(x + 2√x) bo‘lsa, f'(1) = ?",
+    "a": "√3 / 3"
+  },
+  {
+    "id": "h6_101",
+    "topic": "Hosila & Differensial",
+    "q": "y = arcsin(x/2) bo‘lsa, y'' = ?",
+    "a": "x / √(4 − x²)³"
+  },
+  {
+    "id": "h6_102",
+    "topic": "Hosila & Differensial",
+    "q": "x = t³ + sin(3t) bo‘lsa, x''' = ?",
+    "a": "6 − 27·cos(3t)"
+  },
+  {
+    "id": "h6_103",
+    "topic": "Hosila & Differensial",
+    "q": "y = e^(−x)(cos x + sin x) bo‘lsa, y' = ?",
+    "a": "2e⁻ˣ·cos x"
+  },
+  {
+    "id": "h6_104",
+    "topic": "Hosila & Differensial",
+    "q": "y = cos(x)/x² bo‘lsa, y' = ?",
+    "a": "−(x·sin x + 2·cos x) / x³"
+  },
+  {
+    "id": "h6_105",
+    "topic": "Hosila & Differensial",
+    "q": "y = x²/(4 + x²) bo‘lsa, y' = ?",
+    "a": "8x / (4 + x²)²"
+  },
+  {
+    "id": "h6_106",
+    "topic": "Hosila & Differensial",
+    "q": "y = sin(x²) − a² bo‘lsa, y' = ?",
+    "a": "2x·cos(x²)"
+  },
+  {
+    "id": "h6_107",
+    "topic": "Hosila & Differensial",
+    "q": "y = x²·eˣ bo‘lsa, y'' = ?",
+    "a": "(2 + 4x + x²)·eˣ"
+  },
+  {
+    "id": "h6_108",
+    "topic": "Hosila & Differensial",
+    "q": "x² + ln y = 0 oshkormas funksiya berilgan. y' = ?",
+    "a": "−2xy"
+  },
+  {
+    "id": "h6_109",
+    "topic": "Hosila & Differensial",
+    "q": "f(x) = [a,b] da uzluksiz, (a,b) da differensiallanuvchi, (f(b)−f(a))/(b−a) = f'(c) qaysi teorema?",
+    "a": "Lagranj teoremasi"
+  },
+  {
+    "id": "h6_110",
+    "topic": "Hosila & Differensial",
+    "q": "Koshi teoremasi formulasini ko‘rsating",
+    "a": "(f(b)−f(a))/(g(b)−g(a)) = f'(c)/g'(c)"
+  },
+  {
+    "id": "h6_111",
+    "topic": "Hosila & Differensial",
+    "q": "y = ln x funksiyaga [1; 2] da Lagranj teoremasi bo‘yicha c = ?",
+    "a": "1 / ln 2"
+  },
+  {
+    "id": "h6_112",
+    "topic": "Hosila & Differensial",
+    "q": "[0; 1] kesmada f(x) = x − x³ uchun Roll teoremasi c nuqtasi",
+    "a": "√3 / 3"
+  },
+  {
+    "id": "h6_113",
+    "topic": "Hosila & Differensial",
+    "q": "[0; π/2] da f(x)=sin x, g(x)=cos x uchun Koshi c nuqtasi",
+    "a": "π / 4"
+  },
+  {
+    "id": "h6_114",
+    "topic": "Hosila & Differensial",
+    "q": "[1; 3] da f(x) = x² − 4x + 3 uchun Roll teoremasi c nuqtasi",
+    "a": "c = 2"
+  },
+  {
+    "id": "h6_115",
+    "topic": "Ekstremum & Lopital",
+    "q": "Lopital: lim(x→∞) (2x³ + x² − 5) / (x³ + x − 2)",
+    "a": "2"
+  },
+  {
+    "id": "h6_116",
+    "topic": "Ekstremum & Lopital",
+    "q": "Lopital: lim(x→∞) (18x² + 5) / (3x² + 2x + 4)",
+    "a": "6"
+  },
+  {
+    "id": "h6_117",
+    "topic": "Ekstremum & Lopital",
+    "q": "Lopital: lim(x→−2) (x² − 4) / (x + 2)",
+    "a": "−4"
+  },
+  {
+    "id": "h6_118",
+    "topic": "Ekstremum & Lopital",
+    "q": "Lopital: lim(x→−3) (x + 3) / (x² − 9)",
+    "a": "−1/6"
+  },
+  {
+    "id": "h6_119",
+    "topic": "Ekstremum & Lopital",
+    "q": "Lopital: lim(x→∞) ln(x) / x²",
+    "a": "0"
+  },
+  {
+    "id": "h6_120",
+    "topic": "Ekstremum & Lopital",
+    "q": "Lopital: lim(x→0) arcsin(3x) / (e²ˣ − e⁻ˣ)",
+    "a": "1"
+  },
+  {
+    "id": "h6_121",
+    "topic": "Ekstremum & Lopital",
+    "q": "Lopital: lim(x→0) (cos 2x)^(3/x²)",
+    "a": "e⁻⁶"
+  },
+  {
+    "id": "h6_122",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = (x − 4)⁵ + 4x + 4 funksiyaning egilish nuqtasi",
+    "a": "M₀(4; 20)"
+  },
+  {
+    "id": "h6_123",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = x³ + 5x − 6 funksiyaning egilish nuqtasi",
+    "a": "M₀(0; −6)"
+  },
+  {
+    "id": "h6_124",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = 3x⁵ − 5x⁴ + 4 funksiyaning egilish nuqtasi",
+    "a": "M₀(1; 2)"
+  },
+  {
+    "id": "h6_125",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = x²/(x² + 1) funksiyaning asimptotasi",
+    "a": "y = 1 gorizontal asimptota"
+  },
+  {
+    "id": "h6_126",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = x²/(x² − 1) funksiyaning asimptotalari",
+    "a": "x = ±1 vertikal, y = 1 gorizontal"
+  },
+  {
+    "id": "h6_127",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = (x² − 6x + 3)/(x − 3) funksiyaning asimptotalari",
+    "a": "x = 3 vertikal, y = x − 3 og‘ma"
+  },
+  {
+    "id": "h6_128",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = x²/(x² + 1) funksiyaning ekstremumi",
+    "a": "x = 0 da y_min(0) = 0"
+  },
+  {
+    "id": "h6_129",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = 4x − x² funksiyaning ekstremumi",
+    "a": "x = 2 da y_max(2) = 4"
+  },
+  {
+    "id": "h6_130",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = ln(x)/x funksiyaning ekstremumi",
+    "a": "x = e da y_max(e) = 1/e"
+  },
+  {
+    "id": "h6_131",
+    "topic": "Ekstremum & Lopital",
+    "q": "y = ln x − arctg x funksiyaning ekstremumi",
+    "a": "Ekstremum mavjud emas"
+  },
+  {
+    "id": "h6_132",
+    "topic": "Integrallar",
+    "q": "∫ (2x / (x² + 1)) dx",
+    "a": "ln|x² + 1| + C"
+  },
+  {
+    "id": "h6_133",
+    "topic": "Integrallar",
+    "q": "∫ (sin x / (1 + 3cos x)) dx",
+    "a": "−(1/3)ln|1 + 3cos x| + C"
+  },
+  {
+    "id": "h6_134",
+    "topic": "Integrallar",
+    "q": "∫ e^(x³)·x² dx",
+    "a": "e^(x³)/3 + C"
+  },
+  {
+    "id": "h6_135",
+    "topic": "Integrallar",
+    "q": "∫ tg²x dx",
+    "a": "tg x − x + C"
+  },
+  {
+    "id": "h6_136",
+    "topic": "Integrallar",
+    "q": "∫ (5 / (1 − 3x)) dx",
+    "a": "−(5/3)ln|1 − 3x| + C"
+  },
+  {
+    "id": "h6_137",
+    "topic": "Integrallar",
+    "q": "∫ (x dx / √(x² + 1))",
+    "a": "√(x² + 1) + C"
+  },
+  {
+    "id": "h6_138",
+    "topic": "Integrallar",
+    "q": "∫ (dx / (x ln x))",
+    "a": "ln|ln x| + C"
+  },
+  {
+    "id": "h6_139",
+    "topic": "Integrallar",
+    "q": "∫ (x³ / (x⁸ + 25)) dx",
+    "a": "(1/20)arctg(x⁴/5) + C"
+  },
+  {
+    "id": "h6_140",
+    "topic": "Integrallar",
+    "q": "∫ (3dx / (x² + 1))",
+    "a": "3arctg x + C"
+  },
+  {
+    "id": "h6_141",
+    "topic": "Integrallar",
+    "q": "∫ (2ˣ dx / √(1 − 4ˣ))",
+    "a": "(1/ln 2)arcsin(2ˣ) + C"
+  },
+  {
+    "id": "h6_142",
+    "topic": "Integrallar",
+    "q": "∫ (dx / √(1 − 25x²))",
+    "a": "(1/5)arcsin(5x) + C"
+  },
+  {
+    "id": "h6_143",
+    "topic": "Integrallar",
+    "q": "∫ (2x dx / (x² − 4))",
+    "a": "ln|x − 2| + ln|x + 2| + C"
+  },
+  {
+    "id": "h6_144",
+    "topic": "Integrallar",
+    "q": "∫ (ln x / x) dx",
+    "a": "(ln²x)/2 + C"
+  },
+  {
+    "id": "h6_145",
+    "topic": "Integrallar",
+    "q": "∫ (15 / (x² + 4)) dx",
+    "a": "(15/2)arctg(x/2) + C"
+  },
+  {
+    "id": "h6_146",
+    "topic": "Integrallar",
+    "q": "∫ (1 / (x² + 4)) dx",
+    "a": "(1/2)arctg(x/2) + C"
+  },
+  {
+    "id": "h6_147",
+    "topic": "Integrallar",
+    "q": "∫ (1 / (x² − 4)) dx",
+    "a": "(1/4)ln|(x−2)/(x+2)| + C"
+  },
+  {
+    "id": "h6_148",
+    "topic": "Integrallar",
+    "q": "∫ eˣ sin x dx",
+    "a": "((sin x − cos x)eˣ)/2 + C"
+  },
+  {
+    "id": "h6_149",
+    "topic": "Integrallar",
+    "q": "Bo‘laklab integrallash formulasini ko‘rsating",
+    "a": "∫ u dv = uv − ∫ v du"
+  },
+  {
+    "id": "h6_150",
+    "topic": "Integrallar",
+    "q": "Nyuton-Leybnits formulasini ko‘rsating",
+    "a": "∫[a,b] f(x)dx = F(b) − F(a)"
+  },
+  {
+    "id": "h6_151",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,3] e^(x/3) dx",
+    "a": "3(e − 1)"
+  },
+  {
+    "id": "h6_152",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,a] √(a² − x²) dx",
+    "a": "πa² / 4"
+  },
+  {
+    "id": "h6_153",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[1,2] dx / (2x − 1)",
+    "a": "(1/2)ln 3"
+  },
+  {
+    "id": "h6_154",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[1,e] dx / (x(1 + ln²x))",
+    "a": "π / 4"
+  },
+  {
+    "id": "h6_155",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,π/2] x·cos x dx",
+    "a": "π/2 − 1"
+  },
+  {
+    "id": "h6_156",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,π/2] x sin x dx",
+    "a": "1"
+  },
+  {
+    "id": "h6_157",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[1,e] ln x dx",
+    "a": "1"
+  },
+  {
+    "id": "h6_158",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[1,e] (ln x / x) dx",
+    "a": "1/2"
+  },
+  {
+    "id": "h6_159",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,+∞) dx / (1 + x²)",
+    "a": "π / 2"
+  },
+  {
+    "id": "h6_160",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,+∞) e⁻ˣ dx",
+    "a": "1"
+  },
+  {
+    "id": "h6_161",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[−∞,+∞) dx / (x² + 1)",
+    "a": "π"
+  },
+  {
+    "id": "h6_162",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,1] ln x dx",
+    "a": "−1"
+  },
+  {
+    "id": "h6_163",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[0,1] dx / √(1 − x)",
+    "a": "2"
+  },
+  {
+    "id": "h6_164",
+    "topic": "Aniq va xosmas integral",
+    "q": "∫[−1,1] dx / x²",
+    "a": "uzoqlashuvchi"
+  },
+  {
+    "id": "h6_165",
+    "topic": "Aniq va xosmas integral",
+    "q": "x²/a² + y²/b² = 1 ellips bilan chegaralangan shakl yuzasi",
+    "a": "πab"
+  },
+  {
+    "id": "h6_166",
+    "topic": "Aniq va xosmas integral",
+    "q": "x²/16 + y²/9 = 1 ellips yuzasi",
+    "a": "12π"
+  },
+  {
+    "id": "h6_167",
+    "topic": "Aniq va xosmas integral",
+    "q": "y = x², y = 0, x = 1 bilan chegaralangan shakl yuzasi",
+    "a": "1/3"
+  },
+  {
+    "id": "h6_168",
+    "topic": "Qatorlar & Makloren",
+    "q": "Garmonik qator ∑(1/n) yaqinlashadimi?",
+    "a": "uzoqlashuvchi"
+  },
+  {
+    "id": "h6_169",
+    "topic": "Qatorlar & Makloren",
+    "q": "Umumlashgan garmonik qator ∑(1/n^α) qachon yaqinlashadi?",
+    "a": "α > 1 da yaqinlashuvchi"
+  },
+  {
+    "id": "h6_170",
+    "topic": "Qatorlar & Makloren",
+    "q": "Qator yaqinlashishining zaruriy sharti: lim(n→∞) aₙ = ?",
+    "a": "0"
+  },
+  {
+    "id": "h6_171",
+    "topic": "Qatorlar & Makloren",
+    "q": "Agar lim(n→∞) aₙ ≠ 0 bo‘lsa, qator...",
+    "a": "uzoqlashuvchi"
+  },
+  {
+    "id": "h6_172",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑(−1)^(n+1)/(2n−1) qatori yaqinlashishi",
+    "a": "Shartli yaqinlashuvchi"
+  },
+  {
+    "id": "h6_173",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑(xⁿ / n!) darajali qatorning yaqinlashish sohasi",
+    "a": "(−∞; +∞)"
+  },
+  {
+    "id": "h6_174",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑ x^(n−1) funksional qatorning yaqinlashish sohasi",
+    "a": "(−1; 1)"
+  },
+  {
+    "id": "h6_175",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑ (xⁿ / n) darajali qatorning yaqinlashish sohasi",
+    "a": "[−1; 1)"
+  },
+  {
+    "id": "h6_176",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑ n!·x^(n−1) darajali qatorning yaqinlashish sohasi",
+    "a": "x = 0"
+  },
+  {
+    "id": "h6_177",
+    "topic": "Qatorlar & Makloren",
+    "q": "eˣ funksiyaning Makloren qatoriga yoyilmasi",
+    "a": "∑(n=0..∞) xⁿ / n!"
+  },
+  {
+    "id": "h6_178",
+    "topic": "Qatorlar & Makloren",
+    "q": "sin x funksiyaning Makloren qatoriga yoyilmasi",
+    "a": "∑(n=1..∞) (−1)^(n−1)·x^(2n−1)/(2n−1)!"
+  },
+  {
+    "id": "h6_179",
+    "topic": "Qatorlar & Makloren",
+    "q": "cos x funksiyaning Makloren qatoriga yoyilmasi",
+    "a": "∑(n=0..∞) (−1)ⁿ·x^(2n)/(2n)!"
+  },
+  {
+    "id": "h6_180",
+    "topic": "Qatorlar & Makloren",
+    "q": "ln(1 + x) funksiyaning Makloren qatoriga yoyilmasi",
+    "a": "∑(n=1..∞) (−1)^(n−1)·xⁿ/n"
+  },
+  {
+    "id": "h6_181",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑(n=0..∞) (n+1)xⁿ qatorining yig‘indisi (−1<x<1)",
+    "a": "1 / (x − 1)²"
+  },
+  {
+    "id": "h6_182",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑(n=1..∞) (xⁿ/n) qatorining yig‘indisi (−1<x<1)",
+    "a": "−ln(1 − x)"
+  },
+  {
+    "id": "h6_183",
+    "topic": "Qatorlar & Makloren",
+    "q": "∑(n=1..∞) (−1)^(n−1)·x^(2n−1)/(2n−1) yig‘indisi",
+    "a": "arctg x"
+  },
+  {
+    "id": "h6_184",
+    "topic": "Qatorlar & Makloren",
+    "q": "f(x)=x funksiyani Fur’e qatoriga yoyganda a₀, aₙ = ?",
+    "a": "0"
+  },
+  {
+    "id": "h6_185",
+    "topic": "Qatorlar & Makloren",
+    "q": "f(x)=x funksiyani Fur’e qatoriga yoyganda bₙ = ?",
+    "a": "(−1)^(n+1)·2/n"
+  },
+  {
+    "id": "h6_186",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "z = √(1 − x² − y²) funksiyaning aniqlanish sohasi",
+    "a": "x² + y² ≤ 1 (doira)"
+  },
+  {
+    "id": "h6_187",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "z = √(4 − x² − y²) funksiyaning aniqlanish sohasi",
+    "a": "x² + y² ≤ 4"
+  },
+  {
+    "id": "h6_188",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "z = 1/(x² + y²) funksiyaning uzilish nuqtasi",
+    "a": "O(0; 0)"
+  },
+  {
+    "id": "h6_189",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "z = f(x, y) tenglamaning geometrik tasviri",
+    "a": "Sirt tenglamasi"
+  },
+  {
+    "id": "h6_190",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "lim(x→0,y→0) (x·y)/(x² + y²)",
+    "a": "Limit mavjud emas"
+  },
+  {
+    "id": "h6_191",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "z = (x − 1)² + 2y² funksiyaning ekstremumi",
+    "a": "z_min = 0"
+  },
+  {
+    "id": "h6_192",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "z = x³ + y³ − 3xy funksiyaning ekstremumi",
+    "a": "z_min = z(1; 1) = −1"
+  },
+  {
+    "id": "h6_193",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "∫[0..1] dx ∫[2..4] (x + y) dy",
+    "a": "7"
+  },
+  {
+    "id": "h6_194",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "∫[0..3] dx ∫[1..2] (1 + 8xy) dy",
+    "a": "57"
+  },
+  {
+    "id": "h6_195",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "Sferik koordinatada uch karrali integral elementini ko‘rsating",
+    "a": "∭ f·ρ²·sin θ dρ dθ dφ"
+  },
+  {
+    "id": "h6_196",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "Uch karrali integral bilan radiusi R ga teng shar hajmi",
+    "a": "(4/3)πR³"
+  },
+  {
+    "id": "h6_197",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "∫[0..1] dx ∫[−2..0] dy ∫[0..3] dz",
+    "a": "6"
+  },
+  {
+    "id": "h6_198",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "∫[0..1] dx ∫[0..x] dy ∫[0..xy] dz",
+    "a": "0,125 (1/8)"
+  },
+  {
+    "id": "h6_199",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "∫[0..1] dx ∫[0..x] xy dy ∫[0..xy] xyz² dz",
+    "a": "1/216"
+  },
+  {
+    "id": "h6_200",
+    "topic": "Ko‘p o‘zgaruvchili & Karrali",
+    "q": "2x + 2y + z − 6 = 0 tetraedrda ∭ x dx dy dz (p45)",
+    "a": "27/4"
+  }
+]

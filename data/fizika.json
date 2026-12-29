@@ -1,0 +1,618 @@
+[
+  {
+    "id": "fiz_1",
+    "topic": "Kinematika",
+    "points": 2,
+    "q": "Toshkent avtomobil halqa yo‘lining uzunligi 70 km. Avtomobil bu yo‘lni ikki marta aylanib o‘tganda, uning bosib o‘tgan yo‘li L va ko‘chish moduli S qanday bo‘ladi (km)?",
+    "options": [
+      "L=70; S=0",
+      "L=S=140",
+      "L=S=0",
+      "L=140; S=0"
+    ],
+    "answer": 3,
+    "explain": "Bosib o‘tilgan yo‘l L = 2 × 70 = 140 km. Avtomobil boshlang‘ich nuqtasiga qaytib kelgani uchun ko‘chish moduli S = 0."
+  },
+  {
+    "id": "fiz_2",
+    "topic": "MKT / Termodinamika",
+    "points": 2,
+    "q": "Geliyning erkinlik darajasi nechiga teng?",
+    "options": [
+      "5",
+      "1",
+      "6",
+      "3"
+    ],
+    "answer": 3,
+    "explain": "Geliy (He) — bir atomli inert gaz, shuning uchun erkinlik darajasi i = 3."
+  },
+  {
+    "id": "fiz_3",
+    "topic": "Elektr toki",
+    "points": 2,
+    "q": "Berilgan formulalarning qaysi biri o‘tkazgich qarshiligining uning geometrik o‘lchamlariga bog‘lanishini ifodalaydi?",
+    "options": [
+      "R = R₀(1 + αt)",
+      "R = ρ·l / S",
+      "R = U / I",
+      "R = Q / I²t"
+    ],
+    "answer": 1,
+    "explain": "Qarshilikning uzunlik l va ko‘ndalang kesim yuzi S ga bog‘lanishi: R = ρ·l/S."
+  },
+  {
+    "id": "fiz_4",
+    "topic": "Elektrostatika",
+    "points": 2,
+    "q": "200 V kuchlanishga ulangan, zaryadi 2·10⁻⁴ C bo‘lgan kondensator sig‘imini toping (μF).",
+    "options": [
+      "1",
+      "0,4",
+      "0,2",
+      "0,1"
+    ],
+    "answer": 0,
+    "explain": "C = q / U = (2·10⁻⁴) / 200 = 10⁻⁶ F = 1 μF."
+  },
+  {
+    "id": "fiz_5",
+    "topic": "Tebranishlar",
+    "points": 2,
+    "q": "x = 20B·cos(15t) tenglama asosida garmonik tebranma harakat qiluvchi jismning tebranishlar amplitudasi qanday?",
+    "options": [
+      "20 B",
+      "Cos15",
+      "15",
+      "20"
+    ],
+    "answer": 0,
+    "explain": "x = A·cos(ωt) tenglamasida cos oldidagi koeffitsient amplituda: A = 20 B."
+  },
+  {
+    "id": "fiz_6",
+    "topic": "Kinematika",
+    "points": 2,
+    "q": "Nuqtaning to‘g‘ri chiziqli harakati x = 2t + 0,5t² (m) tenglama bilan berilgan. Vaqtning 1-dan 3-sekundgacha bo‘lgan intervalida o‘rtacha tezligini toping (m/s).",
+    "options": [
+      "8",
+      "2",
+      "12",
+      "4"
+    ],
+    "answer": 3,
+    "explain": "x(1) = 2,5 m; x(3) = 10,5 m. v_o‘rt = (10,5 − 2,5) / (3 − 1) = 4 m/s."
+  },
+  {
+    "id": "fiz_7",
+    "topic": "Kinematika",
+    "points": 3,
+    "q": "To‘g‘ri chiziqli harakat x = −1 + t² − 2t³ (m) tenglama bilan ifodalanadi. Tezlanish tenglamasi yozilsin (m/s²).",
+    "options": [
+      "a = t − 12t",
+      "a = t − 6t",
+      "a = 2 − 12t",
+      "a = 6t − 6t²"
+    ],
+    "answer": 2,
+    "explain": "v = dx/dt = 2t − 6t²; a = dv/dt = 2 − 12t (m/s²)."
+  },
+  {
+    "id": "fiz_8",
+    "topic": "Aylanma harakat",
+    "points": 3,
+    "q": "Nuqta radiusi R = 1 m bo‘lgan aylana bo‘ylab φ = 10 − 2t + t² tenglamasi bilan harakatlanmoqda. t = 2 s momentidagi normal tezlanishni toping (m/s²).",
+    "options": [
+      "2",
+      "6",
+      "8",
+      "4"
+    ],
+    "answer": 3,
+    "explain": "ω = dφ/dt = −2 + 2t ⇒ t=2 s da ω = 2 rad/s. a_n = ω²·R = 4·1 = 4 m/s²."
+  },
+  {
+    "id": "fiz_9",
+    "topic": "To‘lqinlar",
+    "points": 3,
+    "q": "Chastotasi ν = 50 Hz, tezligi v = 30 m/s bo‘lgan elastik to‘lqinning Δx = 30 cm masofadagi nuqtalari fazalar farqi Δφ topilsin.",
+    "options": [
+      "3π/2",
+      "π/2",
+      "2π",
+      "π"
+    ],
+    "answer": 3,
+    "explain": "λ = v/ν = 30/50 = 0,6 m = 60 cm. Δφ = 2π·Δx/λ = 2π·(30/60) = π."
+  },
+  {
+    "id": "fiz_10",
+    "topic": "MKT / Termodinamika",
+    "points": 3,
+    "q": "Kislorod molekulasining o‘rtacha kvadratik tezligi 300 m/s, zichligi esa 2,5 kg/m³ bo‘lsa, kislorodning bosimi qanday (kPa)?",
+    "options": [
+      "50",
+      "250",
+      "75",
+      "150"
+    ],
+    "answer": 2,
+    "explain": "p = (1/3)·ρ·v² = (1/3)·2,5·90000 = 75 000 Pa = 75 kPa."
+  },
+  {
+    "id": "fiz_11",
+    "topic": "Elektrostatika",
+    "points": 3,
+    "q": "Elektron bir jinsli elektr maydonida 3,2·10¹³ m/s² tezlanish bilan harakatlanmoqda. Elektr maydon kuchlanganligini (N/C) aniqlang (q = 1,6·10⁻¹⁹ C, m = 9,3·10⁻³¹ kg).",
+    "options": [
+      "200",
+      "149",
+      "216",
+      "186"
+    ],
+    "answer": 3,
+    "explain": "E = ma/q = (9,3·10⁻³¹ × 3,2·10¹³) / (1,6·10⁻¹⁹) = 9,3 × 20 = 186 N/C."
+  },
+  {
+    "id": "fiz_12",
+    "topic": "Elektr toki",
+    "points": 3,
+    "q": "Uzunligi 20 m va diametri 1,5 mm bo‘lgan o‘tkazgich qarshiligi 2 Ω. Xuddi shu materialdan uzunligi 40 m va diametri 3 mm bo‘lgan o‘tkazgich qarshiligini (Ω) aniqlang.",
+    "options": [
+      "1",
+      "5",
+      "2",
+      "4"
+    ],
+    "answer": 0,
+    "explain": "R₂/R₁ = (l₂/l₁)·(d₁/d₂)² = (40/20)·(1,5/3)² = 0,5 ⇒ R₂ = 1 Ω."
+  },
+  {
+    "id": "fiz_13",
+    "topic": "Tebranishlar",
+    "points": 3,
+    "q": "Moddiy nuqta x = A·cos(ωt) qonun bo‘yicha tebranmoqda. t = T/6 momentidagi kinetik energiyasining to‘la mexanik energiyasiga nisbatini aniqlang.",
+    "options": [
+      "2A",
+      "0,25",
+      "3",
+      "0,75"
+    ],
+    "answer": 3,
+    "explain": "ωt = π/3. E_k / E = sin²(π/3) = (√3/2)² = 0,75."
+  },
+  {
+    "id": "fiz_14",
+    "topic": "Elektrostatika",
+    "points": 3,
+    "q": "Zaryaddan 10 cm masofada maydon kuchlanganligi 800 V/m. 20 cm masofadagi maydon kuchlanganligini (V/m) toping.",
+    "options": [
+      "100",
+      "400",
+      "200",
+      "300"
+    ],
+    "answer": 2,
+    "explain": "E ∝ 1/r² — masofa 2 marta oshsa E 4 marta kamayadi: 800 / 4 = 200 V/m."
+  },
+  {
+    "id": "fiz_15",
+    "topic": "Tebranishlar",
+    "points": 3,
+    "q": "Massasi 20 g bo‘lgan moddiy nuqta x = 0,05·sin(0,6t + 0,8) (m) qonun bo‘yicha tebranmoqda. Maksimal kuchni aniqlang (mN).",
+    "options": [
+      "0,09",
+      "0,36",
+      "0,18",
+      "0,27"
+    ],
+    "answer": 1,
+    "explain": "F_max = m·ω²·A = 0,02 × 0,36 × 0,05 = 0,00036 N = 0,36 mN."
+  },
+  {
+    "id": "fiz_16",
+    "topic": "Dinamika / Inersiya",
+    "points": 3,
+    "q": "Massasi m va radiusi R bo‘lgan diskning markazdan d = 2R/3 masofadan o‘tgan OO' o‘qiga nisbatan inersiya momentini aniqlang.",
+    "options": [
+      "17mR²/18",
+      "11mR²/18",
+      "mR²/12",
+      "5mR²/18"
+    ],
+    "answer": 0,
+    "explain": "Shteyner: I = mR²/2 + m(2R/3)² = mR²(1/2 + 4/9) = 17mR²/18."
+  },
+  {
+    "id": "fiz_17",
+    "topic": "Aylanma harakat",
+    "points": 4,
+    "q": "Jismga ta’sir etuvchi kuch momenti 11 N·m. Harakat boshidan 16 s o‘tgach burchakli tezligi 4 rad/s ga yetdi. Inersiya momenti topilsin (kg·m²).",
+    "options": [
+      "4,4",
+      "44",
+      "440",
+      "22"
+    ],
+    "answer": 1,
+    "explain": "ε = ω/t = 4/16 = 0,25 rad/s². I = M/ε = 11 / 0,25 = 44 kg·m²."
+  },
+  {
+    "id": "fiz_18",
+    "topic": "Energiya / Dumalash",
+    "points": 4,
+    "q": "Shar sirpanishsiz gorizontal tekislikda dumalamoqda. To‘la kinetik energiyasi 21 J. Ilgarilanma harakat kinetik energiyasini toping (J).",
+    "options": [
+      "12",
+      "6",
+      "15",
+      "8"
+    ],
+    "answer": 2,
+    "explain": "Shar: I = (2/5)mR² ⇒ E_to‘la = (7/5)E_ilg ⇒ E_ilg = (5/7)·21 = 15 J."
+  },
+  {
+    "id": "fiz_19",
+    "topic": "Energiya / Dumalash",
+    "points": 4,
+    "q": "Massasi 3 kg va 5 m/s tezlik bilan sirpanishsiz gorizontal tekislikda dumalab ketayotgan xalqaning kinetik energiyasini hisoblang (J).",
+    "options": [
+      "10",
+      "75",
+      "40",
+      "80"
+    ],
+    "answer": 1,
+    "explain": "Halqa uchun I = mR². E = (1/2)mv² + (1/2)mv² = mv² = 3 × 25 = 75 J."
+  },
+  {
+    "id": "fiz_20",
+    "topic": "Aylanma harakat",
+    "points": 4,
+    "q": "Uzunligi l = 40 cm va massasi 0,6 kg bo‘lgan ingichka sterjen markazidan o‘tuvchi perpendikulyar o‘q atrofida φ = At + Bt³ (A = 1 rad/s, B = 0,1 rad/s³) bilan aylanmoqda. t = 2 s momentidagi aylantiruvchi momentni M (mN·m) aniqlang.",
+    "options": [
+      "9,6",
+      "4,8",
+      "6,7",
+      "12,4"
+    ],
+    "answer": 0,
+    "explain": "I = ml²/12 = 0,6·0,16/12 = 0,008 kg·m². ε = 6Bt = 6·0,1·2 = 1,2 rad/s². M = Iε = 0,0096 N·m = 9,6 mN·m. (Eslatma: asl rasmda faqat A–C variantlar ko‘ringan.)"
+  },
+  {
+    "id": "fiz_21",
+    "topic": "Dinamika / Inersiya",
+    "points": 3,
+    "q": "Massasi m va uzunligi l bo‘lgan sterjenning uchidan l/4 masofadan o‘tuvchi OO' o‘qiga nisbatan inersiya momentini aniqlang (rasm).",
+    "options": [
+      "ml²/12",
+      "7ml²/48",
+      "ml²/3",
+      "ml²/4"
+    ],
+    "answer": 1,
+    "explain": "Markazdan o‘qqacha masofa d = l/2 − l/4 = l/4. Shteyner: I = ml²/12 + m(l/4)² = ml²(1/12 + 1/16) = 7ml²/48. (Eslatma: asl rasmda A va B variantlar ko‘ringan.)"
+  },
+  {
+    "id": "fiz_22",
+    "topic": "Tebranishlar",
+    "points": 3,
+    "q": "X₁ = 0,02·cos(3πt) (m) va X₂ = 0,03·cos(6πt) (m) qonuniyat bo‘yicha tebranayotgan birinchi matematik mayatnik uzunligining ikkinchisiga nisbatini (l₁/l₂) toping.",
+    "options": [
+      "10",
+      "2",
+      "4",
+      "8"
+    ],
+    "answer": 2,
+    "explain": "ω = √(g/l) ⇒ l₁/l₂ = (ω₂/ω₁)² = (6π/3π)² = 4."
+  },
+  {
+    "id": "fiz_23",
+    "topic": "Elektr toki",
+    "points": 3,
+    "q": "O‘tkazgich uchlaridagi kuchlanish 220 V bo‘lganda tokning quvvati 1,1 kW ga teng bo‘ldi. Zanjirdagi tok kuchini (A) aniqlang.",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "4"
+    ],
+    "answer": 2,
+    "explain": "P = U·I ⇒ I = P/U = 1100 / 220 = 5 A."
+  },
+  {
+    "id": "fiz_24",
+    "topic": "Tebranishlar",
+    "points": 3,
+    "q": "Jismning tebranish amplitudasi 4 cm, tebranish x = A·cos(ωt) qonun bo‘yicha ro‘y bersa, qanday minimal vaqt (s) oralig‘ida siljish 2 cm ga teng bo‘ladi? Tebranish davri 0,6 s.",
+    "options": [
+      "1",
+      "0,1",
+      "0,04",
+      "0,02"
+    ],
+    "answer": 1,
+    "explain": "cos(ωt) = (4−2)/4 = 0,5 ⇒ ωt = π/3 ⇒ (2π/T)·t = π/3 ⇒ t = T/6 = 0,6 / 6 = 0,1 s."
+  },
+  {
+    "id": "fiz_25",
+    "topic": "Kinematika",
+    "points": 2,
+    "q": "Jism qanday holatlarda tezlanishga ega bo‘lmaydi?",
+    "options": [
+      "to‘g‘ri chiziqli traektoriya bo‘ylab notekis harakatlanganda.",
+      "aylana bo‘ylab tekis harakat va to‘g‘ri chiziqli tekis tezlanuvchan harakat qilayotganda.",
+      "faqat tinch holatda.",
+      "tinch holatda va to‘g‘ri chiziqli tekis harakatda."
+    ],
+    "answer": 3,
+    "explain": "Tezlik o‘zgarmas (v = const yoki v = 0) bo‘lgandagina tezlanish a = 0. Aylana bo‘ylab tekis harakatda markazga intilma tezlanish mavjud!"
+  },
+  {
+    "id": "fiz_26",
+    "topic": "MKT / Termodinamika",
+    "points": 2,
+    "q": "Ideal gazning hajmi va harorati 2 marta oshgan bo‘lsa, bosimi necha marta o‘zgargan bo‘ladi?",
+    "options": [
+      "4 marta ortadi",
+      "4 marta kamayadi",
+      "2 marta ortadi",
+      "o‘zgarmaydi"
+    ],
+    "answer": 3,
+    "explain": "pV/T = const ⇒ p' = p · (T'/T) / (V'/V) = p · (2/2) = p — o‘zgarmaydi."
+  },
+  {
+    "id": "fiz_27",
+    "topic": "Elektr toki",
+    "points": 2,
+    "q": "Qarshiligi 440 Ω bo‘lgan lampochka 0,5 A tokda yonadi. Lampochkaning uchlaridagi kuchlanish qanday?",
+    "options": [
+      "220 V",
+      "880 V",
+      "550 V",
+      "20 V"
+    ],
+    "answer": 0,
+    "explain": "Om qonuni: U = I·R = 0,5 × 440 = 220 V."
+  },
+  {
+    "id": "fiz_28",
+    "topic": "Tebranishlar",
+    "points": 2,
+    "q": "Keltirilganlar ichidan garmonik tebranishni xarakterlovchi ifodalarni toping:\n1) x = A·sin(ωt + α)\n2) x = x₀ + v₀t + at²/2\n3) x = A·cos(ωt + α)\n4) x = F/k\n5) x = x₀ + vt",
+    "options": [
+      "3; 4",
+      "1; 2",
+      "1; 3",
+      "2; 5"
+    ],
+    "answer": 2,
+    "explain": "Garmonik tebranish sinus yoki kosinus qonuni bo‘yicha ro‘y beradi: 1 va 3. (Eslatma: asl rasmda C/D pastga kesilgan.)"
+  },
+  {
+    "id": "fiz_29",
+    "topic": "Dinamika / Inersiya",
+    "points": 2,
+    "q": "Massasi 4 kg bo‘lgan jism 5 m/s² tezlanish bilan arqon yordamida yuqoriga ko‘tarilyapti. Arqonning taranglik kuchini (N) aniqlang (g = 10 m/s²).",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "60"
+    ],
+    "answer": 3,
+    "explain": "T − mg = ma ⇒ T = m(g + a) = 4 × (10 + 5) = 60 N."
+  },
+  {
+    "id": "fiz_30",
+    "topic": "Kinematika",
+    "points": 3,
+    "q": "Nuqtaning to‘g‘ri chiziqli harakati S = t³ − 10t² + 8 (m) tenglama bilan ifodalanadi. t = 4 s momentidagi jismning tezlanishi topilsin (m/s²).",
+    "options": [
+      "4",
+      "12",
+      "6",
+      "1"
+    ],
+    "answer": 0,
+    "explain": "v = 3t² − 20t; a = 6t − 20. t = 4 s da: a = 24 − 20 = 4 m/s²."
+  },
+  {
+    "id": "fiz_31",
+    "topic": "Aylanma harakat",
+    "points": 3,
+    "q": "Nuqta radiusi R = 4 m bo‘lgan aylana bo‘ylab φ = 10 − 2t + t² tenglamasi bilan harakatlanmoqda. t = 2 s momentidagi normal tezlanishni toping (m/s²).",
+    "options": [
+      "6",
+      "12",
+      "1,5",
+      "16"
+    ],
+    "answer": 3,
+    "explain": "ω = −2 + 2t ⇒ t=2 s da ω = 2 rad/s. a_n = ω²·R = 4 × 4 = 16 m/s²."
+  },
+  {
+    "id": "fiz_32",
+    "topic": "To‘lqinlar",
+    "points": 3,
+    "q": "Yassi to‘lqin tenglamasi ξ(x,t) = A·sin(ωt − kx), bu yerda A = 0,5 cm, ω = 628 rad/s, k = 2 m⁻¹. Muhit zarralari tebranish tezligining maksimal qiymatini toping (m/s).",
+    "options": [
+      "6,28",
+      "12,56",
+      "3,14",
+      "1,57"
+    ],
+    "answer": 2,
+    "explain": "v_max = A·ω = 0,005 m × 628 rad/s = 3,14 m/s. (628 ≈ 200π.)"
+  },
+  {
+    "id": "fiz_33",
+    "topic": "MKT / Termodinamika",
+    "points": 3,
+    "q": "Hajmi 5 l bo‘lgan idishda molekulalar konsentratsiyasi n = 9,41·10²³ m⁻³ bo‘lgan kislorod bor. Gaz massasini m (g) aniqlang (N_A = 6,02·10²³ mol⁻¹, μ = 32 g/mol).",
+    "options": [
+      "0,25",
+      "12,5",
+      "2,5",
+      "0,025"
+    ],
+    "answer": 0,
+    "explain": "N = n·V = 9,41·10²³ × 5·10⁻³ = 4,705·10²¹. m = (N/N_A)·μ = (4,705·10²¹ / 6,02·10²³) × 32 ≈ 0,25 g."
+  },
+  {
+    "id": "fiz_34",
+    "topic": "Elektr toki",
+    "points": 3,
+    "q": "O‘tkazgichdan o‘tayotgan tok kuchi I = 0 dan I = 3 A gacha t = 10 s davomida tekis oshadi. O‘tkazgichdan o‘tgan zaryad miqdori q aniqlansin (C).",
+    "options": [
+      "30",
+      "45",
+      "5",
+      "15"
+    ],
+    "answer": 3,
+    "explain": "Tok tekis oshganda o‘rtacha tok I_o‘rt = (0 + 3)/2 = 1,5 A. q = I_o‘rt · t = 1,5 × 10 = 15 C."
+  },
+  {
+    "id": "fiz_35",
+    "topic": "Elektromagnetizm",
+    "points": 3,
+    "q": "O‘tkazuvchi yopiq konturni kesib o‘tuvchi magnit oqimi 0,5 s da 0,1 Vb ga o‘zgardi. Konturda vujudga keladigan induksiya EYK (V) ni aniqlang.",
+    "options": [
+      "0,05·10⁻¹",
+      "3,20",
+      "5·10⁻²",
+      "0,2"
+    ],
+    "answer": 3,
+    "explain": "Faradey qonuni: |ε| = ΔΦ / Δt = 0,1 / 0,5 = 0,2 V."
+  },
+  {
+    "id": "fiz_36",
+    "topic": "Aylanma harakat",
+    "points": 3,
+    "q": "Qattiq jism qo‘zg‘almas o‘q atrofida φ = At − Bt³ qonun bo‘yicha aylanmoqda (A = 6 rad/s, B = 2 rad/s³). t = 0 dan jism to‘xtagunga qadar bo‘lgan momentdagi burchakli tezlanish (rad/s²) qiymatini toping.",
+    "options": [
+      "-4",
+      "-12",
+      "-6",
+      "-8"
+    ],
+    "answer": 1,
+    "explain": "ω = A − 3Bt² = 6 − 6t² = 0 ⇒ t = 1 s. ε = dω/dt = −6Bt = −6·2·1 = −12 rad/s²."
+  },
+  {
+    "id": "fiz_37",
+    "topic": "Dinamika / Inersiya",
+    "points": 3,
+    "q": "Jismning to‘g‘ri chiziq bo‘ylab harakat qonuni x = 2t − 3t² + 4t³ (m). Harakat boshlangandan 2 s o‘tgach kuchning qiymatini toping (N). Jism massasi 1 kg.",
+    "options": [
+      "42",
+      "12",
+      "21",
+      "6"
+    ],
+    "answer": 0,
+    "explain": "v = 2 − 6t + 12t²; a = −6 + 24t. t = 2 s da: a = −6 + 48 = 42 m/s². F = m·a = 1 × 42 = 42 N."
+  },
+  {
+    "id": "fiz_38",
+    "topic": "Elektrostatika",
+    "points": 2,
+    "q": "Dielektrikni elektrostatik maydonga kiritilsa, qanday hodisa ro‘y beradi?",
+    "options": [
+      "dielektrik qutblanadi va uning ichidagi maydon kuchlanganligi nolga teng bo‘ladi",
+      "dielektrik qutblanadi va uning ichidagi maydon kuchlanganligi tashqi maydon kuchlanganligiga teng bo‘ladi",
+      "dielektrik qutblanadi va tashqi maydonni susaytiradi",
+      "dielektrik qutblanadi va tashqi maydonni kuchaytiradi"
+    ],
+    "answer": 2,
+    "explain": "Dielektrik tashqi maydonda qutblanadi va ichki maydonni ε marta susaytiradi (E = E₀/ε)."
+  },
+  {
+    "id": "fiz_39",
+    "topic": "Tebranishlar",
+    "points": 2,
+    "q": "Prujinali tebrangich (mayatnik)dagi yukning massasi 9 marta ortsa, bo‘ylama tebranishlar chastotasi qanday o‘zgaradi?",
+    "options": [
+      "9 marta ortadi",
+      "3 marta ortadi",
+      "3 marta kamayadi",
+      "o‘zgarmaydi"
+    ],
+    "answer": 2,
+    "explain": "ν = (1/2π)√(k/m) ⇒ m 9 marta ortsa, chastota √9 = 3 marta kamayadi."
+  },
+  {
+    "id": "fiz_40",
+    "topic": "Aylanma harakat",
+    "points": 4,
+    "q": "Radiusi R = 0,3 m va massasi m = 5 kg bo‘lgan bir jinsli silindr φ = At + Bt³ (A = 6 rad/s, B = 1 rad/s³) asosida aylanmoqda. t = 4 s momentidagi kuch momenti M (N·m) ni aniqlang.",
+    "options": [
+      "1,6",
+      "8,4",
+      "4,8",
+      "5,4"
+    ],
+    "answer": 3,
+    "explain": "I = mR²/2 = 5 × 0,09 / 2 = 0,225 kg·m². ε = 6Bt = 6 × 1 × 4 = 24 rad/s². M = I·ε = 0,225 × 24 = 5,4 N·m."
+  },
+  {
+    "id": "fiz_41",
+    "topic": "Elektr toki",
+    "points": 3,
+    "q": "Ko‘ndalang kesim yuzi 1 mm² bo‘lgan kumush o‘tkazgich qarshiligi 16 mΩ. Kumushning solishtirma elektr qarshiligi 1,6·10⁻⁸ Ω·m bo‘lsa, o‘tkazgich uzunligini aniqlang (m).",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": 0,
+    "explain": "S = 10⁻⁶ m², R = 0,016 Ω. l = R·S / ρ = (0,016 × 10⁻⁶) / (1,6·10⁻⁸) = 1 m."
+  },
+  {
+    "id": "fiz_42",
+    "topic": "Tebranishlar",
+    "points": 3,
+    "q": "Jismning tebranish amplitudasi 4 cm. Siljish x = A·cos(ωt) qonun bo‘yicha ro‘y bersa, qanday minimal vaqtdan so‘ng (s) siljish 2 cm ga teng bo‘ladi? Tebranish davri 1,2 s.",
+    "options": [
+      "0,2",
+      "0,5",
+      "1,2",
+      "0,8"
+    ],
+    "answer": 0,
+    "explain": "cos(ωt) = 0,5 ⇒ t = T/6 = 1,2 / 6 = 0,2 s."
+  },
+  {
+    "id": "fiz_43",
+    "topic": "Tebranishlar",
+    "points": 2,
+    "q": "Tebranayotgan jismning massasi 4 marta orttirilsa, prujinali mayatnikning xususiy tebranishlar davri qanday o‘zgaradi?",
+    "options": [
+      "4 marta ortadi",
+      "4 marta kamayadi",
+      "2 marta kamayadi",
+      "2 marta ortadi"
+    ],
+    "answer": 3,
+    "explain": "T = 2π√(m/k) ⇒ m 4 marta ortsa, T √4 = 2 marta ortadi."
+  },
+  {
+    "id": "fiz_44",
+    "topic": "Dinamika / Inersiya",
+    "points": 3,
+    "q": "Massasi m va radiusi R bo‘lgan diskning markazdan d = R/3 masofadan o‘tgan OO' o‘qiga nisbatan inersiya momentini aniqlang (rasm).",
+    "options": [
+      "11mR²/12",
+      "11mR²/18",
+      "1,5mR²",
+      "11mR²/9"
+    ],
+    "answer": 1,
+    "explain": "Shteyner: I = mR²/2 + m(R/3)² = mR²(1/2 + 1/9) = 11mR²/18."
+  }
+]
